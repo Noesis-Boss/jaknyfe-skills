@@ -1,8 +1,8 @@
 # Next New Thing — Repo Recommendations
 
-Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-11-29.
+Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-12-01.
 
-**Totals**: 41 INCLUDE · 309 TRIAL · 1246 SKIP · 32 pending eval
+**Totals**: 59 INCLUDE · 340 TRIAL · 1269 SKIP · 32 pending eval
 
 ## INCLUDE
 
@@ -14,6 +14,10 @@ Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-11-29.
   - Report: `reports/AWzzmrCPe-A.md` · Video: https://youtu.be/AWzzmrCPe-A · *Top 10 Repos explained: Archify, Omarchi, OpenMAIC, and more*
 - **morluto/rea** — Functionality: MCP/CLI toolchain that lets coding agents reverse-engineer existing software products down to native binaries, then generate 
   - Report: `reports/AiZ4HWBlLow.md` · Video: https://youtu.be/AiZ4HWBlLow · *Copy any software (free), clone viral videos, and more*
+- **tangency-labs/solidcraft** — Recommendation: **INCLUDE** — parametric CAD integrates with Zo automations (design-to-production workflows), publishing pipeline (technical
+  - Report: `reports/BLxbKiboZBA.md` · Video: https://youtu.be/BLxbKiboZBA · *solidcraft - GitHub Trending Today*
+- **cilium/ebpf** — <!-- For each repo: functionality (1-2 sentences), stats, and a recommendation:
+  - Report: `reports/BSC4q8fiGGQ.md` · Video: https://youtu.be/BSC4q8fiGGQ · *ebpf - GitHub Trending Today*
 - **[anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official)** — Functionality: Official Claude Code plugin directory (Python/manifest).
   - Report: `reports/BrBQRNIDRS8.md` · Video: https://youtu.be/BrBQRNIDRS8 · *Copy viral videos, change your TV’s OS, free MailChimp and all the top repos*
 - **[akitaonrails/ai-memory](https://github.com/akitaonrails/ai-memory)** — Functionality: Long-term memory for agent CLIs/handoffs.
@@ -24,6 +28,20 @@ Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-11-29.
   - Report: `reports/Gtfxe_hFDs4.md` · Video: https://youtu.be/Gtfxe_hFDs4 · *Claude turns artifacts into apps, Gemini computer use, OpenAI will pay you*
 - **Illyism/seo-skills** — <!-- For each repo: functionality (1-2 sentences), stats, and a recommendation:
   - Report: `reports/Gtfxe_hFDs4.md` · Video: https://youtu.be/Gtfxe_hFDs4 · *Claude turns artifacts into apps, Gemini computer use, OpenAI will pay you*
+- **opensetlabs/openset-llm** — Recommendation: **INCLUDE** — CPU LLM inference for Zo automations (local processing), trading bot (signal generation), publishing pipeline 
+  - Report: `reports/LNfNSnFnFJo.md` · Video: https://youtu.be/LNfNSnFnFJo · *GitHub Trending Today #62: WinRust, openset-llm, opengame, agy-fast, clipy, tdl-next, kido, swarm*
+- **nexu-io/opengame** — Recommendation: **INCLUDE** — Game development framework (TypeScript/Apache-2.0); integrates with: Zo automations (game dev workflows), publ
+  - Report: `reports/LNfNSnFnFJo.md` · Video: https://youtu.be/LNfNSnFnFJo · *GitHub Trending Today #62: WinRust, openset-llm, opengame, agy-fast, clipy, tdl-next, kido, swarm*
+- **INK-Q/agy-fast** — Recommendation: **INCLUDE** — MCP accelerator (TypeScript/MIT); integrates with: Zo automations (LLM optimization), trading bot (token effic
+  - Report: `reports/LNfNSnFnFJo.md` · Video: https://youtu.be/LNfNSnFnFJo · *GitHub Trending Today #62: WinRust, openset-llm, opengame, agy-fast, clipy, tdl-next, kido, swarm*
+- **sigoden/dufs** — 
+  - Report: `reports/OGkh_9HpYSM.md` · Video: https://youtu.be/OGkh_9HpYSM · *GitHub Trending Today - MangoDisk, dufs, ebpf & More | #179*
+- **brycewang-stanford/Auto-Empirical-Research-Skills** — 
+  - Report: `reports/OGkh_9HpYSM.md` · Video: https://youtu.be/OGkh_9HpYSM · *GitHub Trending Today - MangoDisk, dufs, ebpf & More | #179*
+- **PurpleDoubleD/locally-uncensored** — 
+  - Report: `reports/OGkh_9HpYSM.md` · Video: https://youtu.be/OGkh_9HpYSM · *GitHub Trending Today - MangoDisk, dufs, ebpf & More | #179*
+- **DetachHead/basedpyright** — 
+  - Report: `reports/OGkh_9HpYSM.md` · Video: https://youtu.be/OGkh_9HpYSM · *GitHub Trending Today - MangoDisk, dufs, ebpf & More | #179*
 - **bnb/awesome-developer-streams** — 
   - Report: `reports/PdtsQzwJCFU.md` · Video: https://youtu.be/PdtsQzwJCFU · *GitHub Trending Today - obsidian-copilot, tart, AutoRAG, BeamNG.Earth & More | #177*
 - **openai/tart** — 
@@ -36,6 +54,16 @@ Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-11-29.
   - Report: `reports/Q5V4h0LVzQI.md` · Video: https://youtu.be/Q5V4h0LVzQI · *GitHub Trending Today - picasso, immersive-translate, TRELLIS.2 & More | #144*
 - **[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)** — Functionality: Write HTML. Render video. Built for agents.
   - Report: `reports/Q5V4h0LVzQI.md` · Video: https://youtu.be/Q5V4h0LVzQI · *GitHub Trending Today - picasso, immersive-translate, TRELLIS.2 & More | #144*
+- **tangency-labs/solidcraft** — Recommendation: **INCLUDE** — parametric CAD integrates with Zo automations (design-to-production workflows), publishing pipeline (technical
+  - Report: `reports/Rihiis75YFU.md` · Video: https://youtu.be/Rihiis75YFU · *GitHub Trending Today - solidcraft, SimpMusic, tweakpane & More | #178*
+- **maxrave-dev/SimpMusic** — Recommendation: **INCLUDE** — media utility for Zo automations (background audio, content creation), publishing pipeline (podcast/music inte
+  - Report: `reports/Rihiis75YFU.md` · Video: https://youtu.be/Rihiis75YFU · *GitHub Trending Today - solidcraft, SimpMusic, tweakpane & More | #178*
+- **pixlcore/xyops** — Recommendation: **INCLUDE** — job scheduling server integrates with Zo automations (cron-like task scheduling), publishing pipeline (mainten
+  - Report: `reports/Rihiis75YFU.md` · Video: https://youtu.be/Rihiis75YFU · *GitHub Trending Today - solidcraft, SimpMusic, tweakpane & More | #178*
+- **off-grid-ai/OGAM** — Recommendation: **INCLUDE** — offline AI agent; integrates with Zo automations (local AI processing, no API keys needed), publishing pipelin
+  - Report: `reports/Rihiis75YFU.md` · Video: https://youtu.be/Rihiis75YFU · *GitHub Trending Today - solidcraft, SimpMusic, tweakpane & More | #178*
+- **OpenBMB/StaffDeck** — Recommendation: **INCLUDE** — employee platform with TypeScript; integrates with Zo automations (HR/task mgmt), trading bot (agent managemen
+  - Report: `reports/Rihiis75YFU.md` · Video: https://youtu.be/Rihiis75YFU · *GitHub Trending Today - solidcraft, SimpMusic, tweakpane & More | #178*
 - **[openai/codex](https://github.com/openai/codex)** — Functionality: Lightweight coding agent that runs in your terminal.
   - Report: `reports/TWCSvvTfJNU.md` · Video: https://youtu.be/TWCSvvTfJNU · *Top 10 Repos: 2,282 Claude plugins, free codex, & 8 more.*
 - **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** — Functionality: Self-improving personal agent runtime with memory, skills, and gateways. The video's 'Hermes Grockbot' harness is a prompt-bu
@@ -56,6 +84,8 @@ Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-11-29.
   - Report: `reports/aX8Y183qDpY.md` · Video: https://youtu.be/aX8Y183qDpY · *Top 10 Repos explained: ADHD, Ponytail, and more*
 - **[tt-a1i/archify](https://github.com/tt-a1i/archify)** — Functionality: An agent skill that turns system descriptions and workflow inputs into explorable architecture, sequence, data-flow, and life
   - Report: `reports/aX8Y183qDpY.md` · Video: https://youtu.be/aX8Y183qDpY · *Top 10 Repos explained: ADHD, Ponytail, and more*
+- **sigoden/dufs** — <!-- For each repo: functionality (1-2 sentences), stats, and a recommendation:
+  - Report: `reports/aiNAxKkNsik.md` · Video: https://youtu.be/aiNAxKkNsik · *dufs - GitHub Trending Today*
 - **[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)** — Functionality: HTML-to-video framework: write HTML compositions with GSAP animation, captions, and voiceover, then render MP4 via headless C
   - Report: `reports/drVA3wBEM6Y.md` · Video: https://youtu.be/drVA3wBEM6Y · *HyperFrames — It's Free And It Makes AI Videos With Code*
 - **[vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser)** — Functionality: Browser automation CLI for AI agents.
@@ -78,6 +108,8 @@ Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-11-29.
   - Report: `reports/oGSShssjn9c.md` · Video: https://youtu.be/oGSShssjn9c · *AI Agents Finally Share One Memory (Claude Mem Explained)*
 - **vercel-labs/agent-browser** — Recommendation: INCLUDE — Already installed at `/usr/local/bin/agent-browser`. Check the installed version against upstream and upgrade with
   - Report: `reports/pnZh5PAF3VE.md` · Video: https://youtu.be/pnZh5PAF3VE · *Open Source Grok Bot, copy any YouTube video, find anyone online.*
+- **maxrave-dev/SimpMusic** — Recommendation: **INCLUDE** — media utility for Zo automations (background audio, content creation), publishing pipeline (podcast/music inte
+  - Report: `reports/qaPSh8hmNw8.md` · Video: https://youtu.be/qaPSh8hmNw8 · *SimpMusic - GitHub Trending Today*
 - **vercel-labs/agent-browser** — Functionality: Rust CLI for headless browser control, DOM interaction, screenshots, and browser workflows for agents.
   - Report: `reports/qfRMHqh7tNI.md` · Video: https://youtu.be/qfRMHqh7tNI · *This Skill Gives Your AI Agent a Browser*
 - **[every-app/open-seo](https://github.com/every-app/open-seo)** — Open-source SEO/AEO platform positioned as an alternative to Semrush and Ahrefs.
@@ -86,6 +118,10 @@ Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-11-29.
   - Report: `reports/rPNKWE4GrWA.md` · Video: https://youtu.be/rPNKWE4GrWA · *Which Free AI Tools Can Actually Build a Business? A VC Decides*
 - **evidence-dev/evidence** — 
   - Report: `reports/tusLsOflWfI.md` · Video: https://youtu.be/tusLsOflWfI · *evidence - GitHub Trending Today*
+- **Marker-Inc-Korea/AutoRAG** — Recommendation: **INCLUDE** — core RAG infrastructure for Zo automations (file search, knowledge retrieval), publishing pipeline (content di
+  - Report: `reports/vb44GxEz0kc.md` · Video: https://youtu.be/vb44GxEz0kc · *AutoRAG - GitHub Trending Today*
+- **awesomemotive/wpvibe-ai-mcp** — 
+  - Report: `reports/vjq6QPuP5_Y.md` · Video: https://youtu.be/vjq6QPuP5_Y · *How to sell software in an AI world*
 - **[elvisun/newsjack](https://github.com/elvisun/newsjack)** — Functionality: Open-source agent skills (Claude Code-style SKILL.md packs plus a Go CLI) that turn an AI agent into a full PR team: it monit
   - Report: `reports/vsHEX2YVNHM.md` · Video: https://youtu.be/vsHEX2YVNHM · *NewsJack — This GitHub Repo Turns Your AI Into a PR Manager*
 
@@ -309,6 +345,12 @@ Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-11-29.
   - Report: `reports/Jv050l7y6ik.md` · Video: https://youtu.be/Jv050l7y6ik · *10 Repos conserve your token usage*
 - **feder-cr/jev (jevos)** — Local CPU-only yes/no, choice, and scoring decision tool, positioned as an open-source alternative to the Jev decision layer the video descr
   - Report: `reports/KU7FrnLBqSM.md` · Video: https://youtu.be/KU7FrnLBqSM · *The Smart Way to Use JEV in AI Agents*
+- **Lemxy/WinRust** — Recommendation: **TRIAL** — Windows shell in Rust; test with: Zo automations (desktop integration), publishing pipeline (screenshots).
+  - Report: `reports/LNfNSnFnFJo.md` · Video: https://youtu.be/LNfNSnFnFJo · *GitHub Trending Today #62: WinRust, openset-llm, opengame, agy-fast, clipy, tdl-next, kido, swarm*
+- **clipy-recorder/clipy** — Recommendation: **TRIAL** — AI screen recorder (Rust/Apache-2.0); test with: Zo automations (screen capture), publishing pipeline (content c
+  - Report: `reports/LNfNSnFnFJo.md` · Video: https://youtu.be/LNfNSnFnFJo · *GitHub Trending Today #62: WinRust, openset-llm, opengame, agy-fast, clipy, tdl-next, kido, swarm*
+- **logancyang/obsidian-copilot** — Recommendation: **TRIAL** — Obsidian agent runner (TypeScript/AGPL-3.0); test with: Zo automations (note-to-action pipeline), publishing pip
+  - Report: `reports/M25r3nUK5iI.md` · Video: https://youtu.be/M25r3nUK5iI · *obsidian-copilot - GitHub Trending Today*
 - **openclaw/openclaw** — The flagship open-source personal AI agent (OpenClaw 2.0) — a full OS-level agent runtime with shell access, chat-based delegation, and a 5,
   - Report: `reports/MaTkyO-8hZ0.md` · Video: https://youtu.be/MaTkyO-8hZ0 · *AI seller + phone for your agent + OpenClaw 2.0 boy-is-it-bad*
 - **THU-MAIC/OpenMAIC** — Open Multi-Agent Interactive Classroom: one prompt ("teach me quantum physics") spawns an AI teacher who lectures aloud, AI classmates that 
@@ -333,6 +375,34 @@ Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-11-29.
   - Report: `reports/NXt2BM-s4Ow.md` · Video: https://youtu.be/NXt2BM-s4Ow · *Text-to-CAD — Describe a Part, Get a Real 3D Model*
 - **[mvschwarz/openrig](https://github.com/mvschwarz/openrig)** — Functionality: Orchestrates multiple coding agents (Claude Code, Codex, Pi) as one persistent team with named roles, shared context, and han
   - Report: `reports/NnSpoJgSjZY.md` · Video: https://youtu.be/NnSpoJgSjZY · *OpenRig — Run All Your AI Coding Agents as One Team*
+- **harry0703/MangoDisk** — 
+  - Report: `reports/OGkh_9HpYSM.md` · Video: https://youtu.be/OGkh_9HpYSM · *GitHub Trending Today - MangoDisk, dufs, ebpf & More | #179*
+- **cilium/ebpf** — 
+  - Report: `reports/OGkh_9HpYSM.md` · Video: https://youtu.be/OGkh_9HpYSM · *GitHub Trending Today - MangoDisk, dufs, ebpf & More | #179*
+- **apertureless/vue-chartjs** — 
+  - Report: `reports/OGkh_9HpYSM.md` · Video: https://youtu.be/OGkh_9HpYSM · *GitHub Trending Today - MangoDisk, dufs, ebpf & More | #179*
+- **bentrevett/pytorch-seq2seq** — 
+  - Report: `reports/OGkh_9HpYSM.md` · Video: https://youtu.be/OGkh_9HpYSM · *GitHub Trending Today - MangoDisk, dufs, ebpf & More | #179*
+- **zenstory-ai/drama-skills** — 
+  - Report: `reports/OGkh_9HpYSM.md` · Video: https://youtu.be/OGkh_9HpYSM · *GitHub Trending Today - MangoDisk, dufs, ebpf & More | #179*
+- **PaperMC/Folia** — 
+  - Report: `reports/OGkh_9HpYSM.md` · Video: https://youtu.be/OGkh_9HpYSM · *GitHub Trending Today - MangoDisk, dufs, ebpf & More | #179*
+- **googleanalytics/google-analytics-mcp** — 
+  - Report: `reports/OGkh_9HpYSM.md` · Video: https://youtu.be/OGkh_9HpYSM · *GitHub Trending Today - MangoDisk, dufs, ebpf & More | #179*
+- **stryker-mutator/stryker-js** — 
+  - Report: `reports/OGkh_9HpYSM.md` · Video: https://youtu.be/OGkh_9HpYSM · *GitHub Trending Today - MangoDisk, dufs, ebpf & More | #179*
+- **yilewang/llm-for-zotero** — 
+  - Report: `reports/OGkh_9HpYSM.md` · Video: https://youtu.be/OGkh_9HpYSM · *GitHub Trending Today - MangoDisk, dufs, ebpf & More | #179*
+- **LukeZGD/Legacy-iOS-Kit** — 
+  - Report: `reports/OGkh_9HpYSM.md` · Video: https://youtu.be/OGkh_9HpYSM · *GitHub Trending Today - MangoDisk, dufs, ebpf & More | #179*
+- **Noniv/abyssal-garden** — 
+  - Report: `reports/OGkh_9HpYSM.md` · Video: https://youtu.be/OGkh_9HpYSM · *GitHub Trending Today - MangoDisk, dufs, ebpf & More | #179*
+- **spliit-app/spliit** — 
+  - Report: `reports/OGkh_9HpYSM.md` · Video: https://youtu.be/OGkh_9HpYSM · *GitHub Trending Today - MangoDisk, dufs, ebpf & More | #179*
+- **Hacking-the-Cloud/hackingthe.cloud** — 
+  - Report: `reports/OGkh_9HpYSM.md` · Video: https://youtu.be/OGkh_9HpYSM · *GitHub Trending Today - MangoDisk, dufs, ebpf & More | #179*
+- **google/starlark-go** — <!-- For each repo: functionality (1-2 sentences), stats, and a recommendation:
+  - Report: `reports/OGkh_9HpYSM.md` · Video: https://youtu.be/OGkh_9HpYSM · *GitHub Trending Today - MangoDisk, dufs, ebpf & More | #179*
 - **[altic-dev/FluidVoice](https://github.com/altic-dev/FluidVoice)** — Functionality: Fastest and only macOS Dictation app with on-device STT and custom trained AI enhancement model. Windows pre-build available!
   - Report: `reports/Oaq2w0wAZbc.md` · Video: https://youtu.be/Oaq2w0wAZbc · *GitHub Trending Today - FluidVoice, GLM-5, Qwen3-ASR & More | #140*
 - **[google-deepmind/gemma](https://github.com/google-deepmind/gemma)** — Functionality: Gemma open-weight LLM library, from Google DeepMind.
@@ -377,6 +447,32 @@ Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-11-29.
   - Report: `reports/Q5V4h0LVzQI.md` · Video: https://youtu.be/Q5V4h0LVzQI · *GitHub Trending Today - picasso, immersive-translate, TRELLIS.2 & More | #144*
 - **[multimodal-art-projection/YuE](https://github.com/multimodal-art-projection/YuE)** — Functionality: YuE2: frontier music generation with symbolic planning, zero-shot covers, and agentic music editing.
   - Report: `reports/QHgIY9KQJCk.md` · Video: https://youtu.be/QHgIY9KQJCk · *YuE - GitHub Trending Today*
+- **berzerk0/Probable-Wordlists** — Recommendation: **TRIAL** — test with: Zo automations (password strength testing), trading bot (credential security checks).
+  - Report: `reports/Rihiis75YFU.md` · Video: https://youtu.be/Rihiis75YFU · *GitHub Trending Today - solidcraft, SimpMusic, tweakpane & More | #178*
+- **perixtar/Tech-OA-Interview-Questions** — Recommendation: **TRIAL** — OA question bank; could inspire Zo interview prep tools but no direct integration.
+  - Report: `reports/Rihiis75YFU.md` · Video: https://youtu.be/Rihiis75YFU · *GitHub Trending Today - solidcraft, SimpMusic, tweakpane & More | #178*
+- **awesome-android-root/awesome-android-root** — Recommendation: **TRIAL** — root utility collection; interesting for Zo device automation research but limited direct value.
+  - Report: `reports/Rihiis75YFU.md` · Video: https://youtu.be/Rihiis75YFU · *GitHub Trending Today - solidcraft, SimpMusic, tweakpane & More | #178*
+- **gh0stzk/dotfiles** — Recommendation: **TRIAL** — window manager configs; could inspire Zo desktop automation setups.
+  - Report: `reports/Rihiis75YFU.md` · Video: https://youtu.be/Rihiis75YFU · *GitHub Trending Today - solidcraft, SimpMusic, tweakpane & More | #178*
+- **imagemin/imagemin** — Recommendation: **TRIAL** — image optimization; useful for publishing pipeline but limited Zo-specific value.
+  - Report: `reports/Rihiis75YFU.md` · Video: https://youtu.be/Rihiis75YFU · *GitHub Trending Today - solidcraft, SimpMusic, tweakpane & More | #178*
+- **cocopon/tweakpane** — Recommendation: **TRIAL** — parameter GUI; could inspire Zo automation control panels.
+  - Report: `reports/Rihiis75YFU.md` · Video: https://youtu.be/Rihiis75YFU · *GitHub Trending Today - solidcraft, SimpMusic, tweakpane & More | #178*
+- **trustno1-coder/VIctory-NVIDIA** — Recommendation: **TRIAL** — GPU optimization tool; interesting for trading bot GPU workloads but not direct Zo use.
+  - Report: `reports/Rihiis75YFU.md` · Video: https://youtu.be/Rihiis75YFU · *GitHub Trending Today - solidcraft, SimpMusic, tweakpane & More | #178*
+- **godotengine/godot-cpp** — Recommendation: **TRIAL** — Godot C++ bindings; could inspire Zo game development experiments.
+  - Report: `reports/Rihiis75YFU.md` · Video: https://youtu.be/Rihiis75YFU · *GitHub Trending Today - solidcraft, SimpMusic, tweakpane & More | #178*
+- **paulpacifico/shutter-encoder** — Recommendation: **TRIAL** — video compression; useful for publishing pipeline content creation.
+  - Report: `reports/Rihiis75YFU.md` · Video: https://youtu.be/Rihiis75YFU · *GitHub Trending Today - solidcraft, SimpMusic, tweakpane & More | #178*
+- **adr/madr** — Recommendation: **TRIAL** — ADR framework; could inspire Zo project documentation workflows.
+  - Report: `reports/Rihiis75YFU.md` · Video: https://youtu.be/Rihiis75YFU · *GitHub Trending Today - solidcraft, SimpMusic, tweakpane & More | #178*
+- **natemcmaster/CommandLineUtils** — Recommendation: **TRIAL** — C# CLI utils; limited value for Zo/Bun/TS environment.
+  - Report: `reports/Rihiis75YFU.md` · Video: https://youtu.be/Rihiis75YFU · *GitHub Trending Today - solidcraft, SimpMusic, tweakpane & More | #178*
+- **huggingface/picotron** — Recommendation: **TRIAL** — distributed training framework; interesting for research but not direct Zo use.
+  - Report: `reports/Rihiis75YFU.md` · Video: https://youtu.be/Rihiis75YFU · *GitHub Trending Today - solidcraft, SimpMusic, tweakpane & More | #178*
+- **streetturtle/awesome-wm-widgets** — Recommendation: **TRIAL** — window manager widgets; could inspire Zo desktop automation configs.
+  - Report: `reports/Rihiis75YFU.md` · Video: https://youtu.be/Rihiis75YFU · *GitHub Trending Today - solidcraft, SimpMusic, tweakpane & More | #178*
 - **XinaTian/MROffice** — Functionality: Open-source in-browser editors for docs, sheets, slides, PDF and code, plus an MCP server so Claude, Cursor and Codex can cre
   - Report: `reports/RuhuvsofJg8.md` · Video: https://youtu.be/RuhuvsofJg8 · *GitHub Trending Today #61: MROffice, Kernarium, opencomputer, riemann-hypothesis, airhand, songe*
 - **diggerhq/opencomputer** — Functionality: Open-source alternative to hosted agent sandboxes for running agent-generated code in isolated environments.
@@ -429,6 +525,8 @@ Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-11-29.
   - Report: `reports/WzrekAqDBP4.md` · Video: https://youtu.be/WzrekAqDBP4 · *GitHub Trending Today #53: omarchy-apple-dev, replica-skill, big-arrow-on-the-screen, fsearch, once*
 - **[strands-agents/box](https://github.com/strands-agents/box)** — Functionality: Sandbox that limits what an agent can execute, read, write and reach; Apache-2.0.
   - Report: `reports/WzrekAqDBP4.md` · Video: https://youtu.be/WzrekAqDBP4 · *GitHub Trending Today #53: omarchy-apple-dev, replica-skill, big-arrow-on-the-screen, fsearch, once*
+- **berzerk0/Probable-Wordlists** — Recommendation: **TRIAL** — test with: Zo automations (password strength testing), trading bot (credential security checks).
+  - Report: `reports/Y37jDRUUHiM.md` · Video: https://youtu.be/Y37jDRUUHiM · *Probable-Wordlists - GitHub Trending Today*
 - **[Conway-Research/automaton](https://github.com/Conway-Research/automaton)** — Functionality: Self-sovereign AI agent that funds its own compute, owns the machine it runs on, and self-replicates — stopping when it can n
   - Report: `reports/Yjew8fYFmvw.md` · Video: https://youtu.be/Yjew8fYFmvw · *GitHub Trending Today - APatch, automaton, DevOps-Guide & More | #169*
 - **[renatorib/react-powerplug](https://github.com/renatorib/react-powerplug)** — Functionality: Dependency-free renderless React components (toggle, counter, form handlers) that hand state and logic through render props, 
@@ -897,6 +995,7 @@ Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-11-29.
 - [meta/astryx](https://github.com/meta/astryx) — `reports/9oPorHRKsoY.md`
 - [pookjw/HermesEnabler](https://github.com/pookjw/HermesEnabler) — `reports/9oPorHRKsoY.md`
 - [DistinctZA/patina](https://github.com/DistinctZA/patina) — `reports/9oPorHRKsoY.md`
+- florent37/MaterialViewPager — `reports/AD8Awtvc-sI.md`
 - [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) — `reports/AWzzmrCPe-A.md`
 - [THU-MAIC/OpenMAIC](https://github.com/THU-MAIC/OpenMAIC) — `reports/AWzzmrCPe-A.md`
 - [JetBrains/go-modern-guidelines](https://github.com/JetBrains/go-modern-guidelines) — `reports/AWzzmrCPe-A.md`
@@ -945,6 +1044,7 @@ Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-11-29.
 - [boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5) — `reports/Cl8YA3bJNTg.md`
 - [storytold/wordcraft](https://github.com/storytold/wordcraft) — `reports/DD3ae8CXFZI.md`
 - Expertise.AI (hosted marketplace) — `reports/DgYc-pFGW1U.md`
+- aoaostar/legado — `reports/EChYDh0YjZ4.md`
 - [pbakaus/impeccable](https://github.com/pbakaus/impeccable) — `reports/EUavfcfHtu4.md`
 - [microsoft/playwright](https://github.com/microsoft/playwright) — `reports/F-_q6VIHMS8.md`
 - [PostHog/posthog](https://github.com/PostHog/posthog) — `reports/F-_q6VIHMS8.md`
@@ -985,6 +1085,7 @@ Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-11-29.
 - [fayazara/robot-heads](https://github.com/fayazara/robot-heads) — `reports/FDnll3ityJg.md`
 - [ed-donner/agents](https://github.com/ed-donner/agents) — `reports/FVR4kWTleFo.md`
 - [zapier/zapier-mcp](https://github.com/zapier/zapier-mcp) — `reports/GE5V7yl9kzc.md`
+- trustno1-coder/VIctory-NVIDIA — `reports/GWm8JUwrihQ.md`
 - [odysseus-dev/odysseus](https://github.com/odysseus-dev/odysseus) — `reports/GZtLsvklYBI.md`
 - [invoke-ai/InvokeAI](https://github.com/invoke-ai/InvokeAI) — `reports/GZtLsvklYBI.md`
 - [dyad-sh/dyad](https://github.com/dyad-sh/dyad) — `reports/GZtLsvklYBI.md`
@@ -1064,6 +1165,7 @@ Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-11-29.
 - [eseifert/altero](https://github.com/eseifert/altero) — `reports/Kyv9sHrxV_U.md`
 - [yuzicapp/yuzic](https://github.com/yuzicapp/yuzic) — `reports/Kyv9sHrxV_U.md`
 - [wbh604/UZI-Skill](https://github.com/wbh604/UZI-Skill) — `reports/LEn0T77_-RU.md`
+- beautifulrem/tdl-next — `reports/LNfNSnFnFJo.md`
 - [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) — `reports/LgoY2L80xxY.md`
 - X1 (x1.new) — `reports/M7cvI4155_E.md`
 - Identity — `reports/M7cvI4155_E.md`
@@ -1077,6 +1179,13 @@ Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-11-29.
 - Radar — `reports/MaTkyO-8hZ0.md`
 - [fail2ban/fail2ban](https://github.com/fail2ban/fail2ban) — `reports/NurkrP-touo.md`
 - morluto/rea — `reports/O5k0Wr7e-pE.md`
+- vi3k6i5/flashtext — `reports/OGkh_9HpYSM.md`
+- SagerNet/SagerNet — `reports/OGkh_9HpYSM.md`
+- xdash/FDE-the-Guidance-Book-of-Forward-Deployed-Engineer — `reports/OGkh_9HpYSM.md`
+- chaolucky18/xuexitongScript — `reports/OGkh_9HpYSM.md`
+- openmaptiles/openmaptiles — `reports/OGkh_9HpYSM.md`
+- xuhaoyang/ClashForAndroid — `reports/OGkh_9HpYSM.md`
+- ace-trump-tech/DeltaForce-OBS-Locker — `reports/OGkh_9HpYSM.md`
 - [altic-dev/FluidVoice](https://github.com/altic-dev/FluidVoice) — `reports/OHZiDdyoFLk.md`
 - [ClementTsang/bottom](https://github.com/ClementTsang/bottom) — `reports/Oaq2w0wAZbc.md`
 - [Ramotion/animated-tab-bar](https://github.com/Ramotion/animated-tab-bar) — `reports/Oaq2w0wAZbc.md`
@@ -1220,6 +1329,13 @@ Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-11-29.
 - [jeeliz/jeelizFaceFilter](https://github.com/jeeliz/jeelizFaceFilter) — `reports/Q5V4h0LVzQI.md`
 - [modernweb-dev/web](https://github.com/modernweb-dev/web) — `reports/Q5V4h0LVzQI.md`
 - [jlcodes99/cockpit-tools](https://github.com/jlcodes99/cockpit-tools) — `reports/REBGnMvrbA4.md`
+- aoaostar/legado — `reports/Rihiis75YFU.md`
+- florent37/MaterialViewPager — `reports/Rihiis75YFU.md`
+- adrianhajdin/banking — `reports/Rihiis75YFU.md`
+- Frost819/newBV — `reports/Rihiis75YFU.md`
+- NotProtonNot/NotProton — `reports/Rihiis75YFU.md`
+- eventflow/EventFlow — `reports/Rihiis75YFU.md`
+- AngelAuraMC/Amethyst-Android — `reports/Rihiis75YFU.md`
 - imxieyi/Kernarium — `reports/RuhuvsofJg8.md`
 - pierridotite/mobile-agent-testers — `reports/RuhuvsofJg8.md`
 - leanprover-community/riemann-hypothesis — `reports/RuhuvsofJg8.md`
@@ -1724,6 +1840,7 @@ Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-11-29.
 - [morluto/rea](https://github.com/morluto/rea) — `reports/rcQIAEdOA8Y.md`
 - [Byron/dua-cli](https://github.com/Byron/dua-cli) — `reports/tfhN43qOD5I.md`
 - Gathin23/cleanyourtv — `reports/tqpOfHS5-VY.md`
+- harry0703/MangoDisk — `reports/uUtl6DznV3I.md`
 - Omnisend (commercial SaaS, MCP integration) — `reports/uWnQLASl95U.md`
 - [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) — `reports/uZHMYykJMAw.md`
 - [krisgfx9/Wireless-Device-Battery-Monitor](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor) — `reports/uZHMYykJMAw.md`
@@ -1778,6 +1895,10 @@ Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-11-29.
 - [yadox666/The-Hackers-Hardware-Toolkit](https://github.com/yadox666/The-Hackers-Hardware-Toolkit) — `reports/vjWCfBPGy3Y.md`
 - [martin-ger/esp32_nat_router](https://github.com/martin-ger/esp32_nat_router) — `reports/vjWCfBPGy3Y.md`
 - [tandpfun/wardrobe](https://github.com/tandpfun/wardrobe) — `reports/vjWCfBPGy3Y.md`
+- awesomemotive/easy-digital-downloads — `reports/vjq6QPuP5_Y.md`
+- awesomemotive/all-in-one-seo-pack — `reports/vjq6QPuP5_Y.md`
+- awesomemotive/wp-crontrol — `reports/vjq6QPuP5_Y.md`
+- awesomemotive/WP-Mail-SMTP — `reports/vjq6QPuP5_Y.md`
 - [rivet-dev/open-orange](https://github.com/rivet-dev/open-orange) — `reports/vnq7Gq2ZxzY.md`
 - [serveroshq/panel](https://github.com/serveroshq/panel) — `reports/vnq7Gq2ZxzY.md`
 - [Sandflow-ai/sand3d](https://github.com/Sandflow-ai/sand3d) — `reports/vnq7Gq2ZxzY.md`
