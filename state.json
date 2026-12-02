@@ -3667,6 +3667,162 @@
       "auto_repos": [
         "florent37/MaterialViewPager"
       ]
+    },
+    "6-5ps7sh9wc": {
+      "title": "Your agent can scrape the web",
+      "published": "2026-12-01T22:11:34+00:00",
+      "channel": "The Next New Thing (Andrew Warner)",
+      "processed_at": "2026-12-02T12:32:19.958747+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/6-5ps7sh9wc.md",
+      "auto_repos": [
+        "firecrawl/firecrawl"
+      ]
+    },
+    "llbuIUcT_Mw": {
+      "title": "Claude Security \u2014 Run This Scan Before You Deploy",
+      "published": "2026-12-01T20:00:26+00:00",
+      "channel": "The Next New Thing (Andrew Warner)",
+      "processed_at": "2026-12-02T12:32:21.519371+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/llbuIUcT_Mw.md",
+      "auto_repos": [
+        "anthropics/claude-code-security-review"
+      ]
+    },
+    "lb_dPpamEIM": {
+      "title": "SoduWork - GitHub Trending Today",
+      "published": "2026-12-02T02:00:06+00:00",
+      "channel": "GitHub Trending Digest (@GitHubTrendingDigest)",
+      "processed_at": "2026-12-02T12:32:22.811315+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/lb_dPpamEIM.md",
+      "auto_repos": [
+        "mdiri-ai/SoduWork"
+      ]
+    },
+    "QjlO1ZlHFJw": {
+      "title": "camoufox - GitHub Trending Today",
+      "published": "2026-12-02T00:00:06+00:00",
+      "channel": "GitHub Trending Digest (@GitHubTrendingDigest)",
+      "processed_at": "2026-12-02T12:32:24.209222+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/QjlO1ZlHFJw.md",
+      "auto_repos": [
+        "daijro/camoufox"
+      ]
+    },
+    "2gvR78LndJs": {
+      "title": "Compositor - GitHub Trending Today",
+      "published": "2026-12-01T22:00:27+00:00",
+      "channel": "GitHub Trending Digest (@GitHubTrendingDigest)",
+      "processed_at": "2026-12-02T12:32:25.315131+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/2gvR78LndJs.md",
+      "auto_repos": [
+        "robbietilton/Compositor"
+      ]
+    },
+    "syeXwIpcnvE": {
+      "title": "GitHub Trending Today - camoufox, co-tracker, sqlalchemy & More | #180",
+      "published": "2026-12-01T20:00:15+00:00",
+      "channel": "GitHub Trending Digest (@GitHubTrendingDigest)",
+      "processed_at": "2026-12-02T12:32:38.233361+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/syeXwIpcnvE.md",
+      "auto_repos": [
+        "daijro/camoufox",
+        "shenweichen/DeepCTR",
+        "mdiri-ai/SoduWork",
+        "robbietilton/Compositor",
+        "kimlimjustin/xplorer",
+        "rust-lang/rustup",
+        "facebookresearch/co-tracker",
+        "agent-of-empires/agent-of-empires",
+        "Saffsanity/sill",
+        "google-deepmind/mujoco_menagerie",
+        "derv82/wifit3",
+        "noimank/tvbox",
+        "ericosiu/ai-marketing-skills",
+        "AhmadHassan-BTed/VisioCraft",
+        "biggerstar/wedecode",
+        "ikawrakow/ik_llama.cpp",
+        "zzzeek/sqlalchemy",
+        "guanguans/design-patterns-for-humans-cn",
+        "maziggy/bambuddy",
+        "ros/ros",
+        "NORMAL-EX/LetRecovery",
+        "Gentleman-Programming/gentle-shell",
+        "NYAN-x-CAT/AsyncRAT-C-Sharp"
+      ]
+    },
+    "DCJXGX-ow9Y": {
+      "title": "pytorch-seq2seq - GitHub Trending Today",
+      "published": "2026-12-01T17:00:11+00:00",
+      "channel": "GitHub Trending Digest (@GitHubTrendingDigest)",
+      "processed_at": "2026-12-02T12:32:39.393601+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/DCJXGX-ow9Y.md",
+      "auto_repos": [
+        "bentrevett/pytorch-seq2seq"
+      ]
+    },
+    "28gGnfuX9Mk": {
+      "title": "flashtext - GitHub Trending Today",
+      "published": "2026-12-01T15:00:24+00:00",
+      "channel": "GitHub Trending Digest (@GitHubTrendingDigest)",
+      "processed_at": "2026-12-02T12:32:40.574372+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/28gGnfuX9Mk.md",
+      "auto_repos": [
+        "vi3k6i5/flashtext"
+      ]
+    },
+    "LR-OitMX_pk": {
+      "title": "vue-chartjs - GitHub Trending Today",
+      "published": "2026-12-01T13:00:16+00:00",
+      "channel": "GitHub Trending Digest (@GitHubTrendingDigest)",
+      "processed_at": "2026-12-02T12:32:41.746364+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/LR-OitMX_pk.md",
+      "auto_repos": [
+        "apertureless/vue-chartjs"
+      ]
+    },
+    "KNv3RZgBJEo": {
+      "title": "GitHub Trending Weekly #62: unprompted, opencode-rune, yoji, Arke, clara, img-auto-parallax, cpui",
+      "published": "2026-12-01T14:43:51+00:00",
+      "channel": "Github Awesome (@GithubAwesome)",
+      "processed_at": "2026-12-02T12:32:59.392063+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/KNv3RZgBJEo.md",
+      "auto_repos": [
+        "mocasus/unprompted",
+        "anomalyco/opencode-rune",
+        "firecrawl/yoji",
+        "Koimsurai/Arke",
+        "sherwinvishesh/clara",
+        "antfu/img-auto-parallax",
+        "gelenmedya/rustyfiles",
+        "DEEIX-AI/cpui",
+        "finiteloop/truss",
+        "gokayfem/glsl-studies",
+        "dqev/rustorizer",
+        "DimitriFourny/fast-decomp",
+        "oxydizer/rediwm",
+        "gregbell/unlab",
+        "os6/x-minimal",
+        "Zabaca/peat",
+        "hinderling/splat-to-model",
+        "StarKnightt/golden-line",
+        "nickvasilescu/os1-her",
+        "emilnator/orbit",
+        "itsthecsguy/ratchet",
+        "jakubkrehel/outtrue",
+        "stepn1k/CapyBar",
+        "Athar-HQ/Athar",
+        "nagisanzenin/nonhuman",
+        "RinNguyens/vnlogos",
+        "rainyZhou2/eBPFTrace",
+        "chenyizhi123/Zeta0",
+        "Steller-Chen/VideoRSI-code",
+        "superultrainc/pods",
+        "brmmm3/zar-rs",
+        "Spilveru/mergeon",
+        "click6067-ship-it/token-tv",
+        "infino-ai/infino",
+        "hazemdawahi/fewer"
+      ]
     }
   }
 }

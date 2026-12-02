@@ -1,8 +1,8 @@
 # Next New Thing — Repo Recommendations
 
-Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-12-01.
+Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-12-02.
 
-**Totals**: 59 INCLUDE · 340 TRIAL · 1269 SKIP · 32 pending eval
+**Totals**: 59 INCLUDE · 340 TRIAL · 1269 SKIP · 98 pending eval
 
 ## INCLUDE
 
@@ -2082,11 +2082,21 @@ Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-12-01.
 
 ## Pending eval
 
+- `reports/28gGnfuX9Mk.md` — flashtext - GitHub Trending Today (1 unevaled)
+- `reports/2gvR78LndJs.md` — Compositor - GitHub Trending Today (1 unevaled)
+- `reports/6-5ps7sh9wc.md` — Your agent can scrape the web (1 unevaled)
 - `reports/9e-R6wRFfrI.md` — tart - GitHub Trending Today (1 unevaled)
+- `reports/DCJXGX-ow9Y.md` — pytorch-seq2seq - GitHub Trending Today (1 unevaled)
 - `reports/KFmAb60PLwE.md` — flowbite - GitHub Trending Today (1 unevaled)
+- `reports/KNv3RZgBJEo.md` — GitHub Trending Weekly #62: unprompted, opencode-rune, yoji, Arke, clara, img-auto-parallax, cpui (35 unevaled)
+- `reports/LR-OitMX_pk.md` — vue-chartjs - GitHub Trending Today (1 unevaled)
 - `reports/QhoQ9S9cUKI.md` — Ruflo —  Turn Claude Code Into a Whole AI Dev Team (1 unevaled)
+- `reports/QjlO1ZlHFJw.md` — camoufox - GitHub Trending Today (1 unevaled)
 - `reports/TGIcQrdjiwI.md` — fiora - GitHub Trending Today (1 unevaled)
 - `reports/Ugx44MYyZ44.md` — GitHub Trending Today - linuxpdf, ableton-mcp, DiffSinger & More | #175 (25 unevaled)
+- `reports/lb_dPpamEIM.md` — SoduWork - GitHub Trending Today (1 unevaled)
+- `reports/llbuIUcT_Mw.md` — Claude Security — Run This Scan Before You Deploy (1 unevaled)
+- `reports/syeXwIpcnvE.md` — GitHub Trending Today - camoufox, co-tracker, sqlalchemy & More | #180 (23 unevaled)
 - `reports/tUDMRFyo3js.md` — musicdl - GitHub Trending Today (1 unevaled)
 - `reports/xQq-l6MkUcs.md` — awesome-developer-streams - GitHub Trending Today (1 unevaled)
 - `reports/yCBeC1q9j28.md` — misterdownloadmanager - GitHub Trending Today (1 unevaled)

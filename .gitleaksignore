@@ -30,3 +30,7 @@ caa8e6372e3a942453565b02d1dd1ae1255a1a8f:void_daily.sh:generic-api-key:2
 # Push adds no new secrets. Rotation pending — see AGENTS.md Issue Log.
 
 # Gmail notification emails carry List-Unsubscribe tokens; kept local, not tracked.
+# YouTube transcript API public key (false positive - public key from jdepoix/youtube-transcript-api)
+e9613125b6f26f8348a9082caeff271b52d64891:reports/uUtl6DznV3I.md:gcp-api-key:22
+e9613125b6f26f8348a9082caeff271b52d64891:reports/AD8Awtvc-sI.md:gcp-api-key:22
+e9613125b6f26f8348a9082caeff271b52d64891:reports/vjq6QPuP5_Y.md:gcp-api-key:48
