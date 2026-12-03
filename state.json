@@ -3823,6 +3823,108 @@
         "infino-ai/infino",
         "hazemdawahi/fewer"
       ]
+    },
+    "Va7quaLm9PI": {
+      "title": "CLI-Anything \u2014 Turn Any Software Into a CLI Your AI Agent Can Use",
+      "published": "2026-12-02T21:45:34+00:00",
+      "channel": "The Next New Thing (Andrew Warner)",
+      "processed_at": "2026-12-03T12:42:00.469361+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/Va7quaLm9PI.md",
+      "auto_repos": [
+        "HKUDS/CLI-Anything"
+      ]
+    },
+    "Ja0FNDuiv_Y": {
+      "title": "Meet the man funding AI",
+      "published": "2026-12-02T18:58:52+00:00",
+      "channel": "The Next New Thing (Andrew Warner)",
+      "processed_at": "2026-12-03T12:42:01.126490+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/Ja0FNDuiv_Y.md",
+      "auto_repos": []
+    },
+    "ozPyz7QeAKw": {
+      "title": "xplorer - GitHub Trending Today",
+      "published": "2026-12-02T17:00:05+00:00",
+      "channel": "GitHub Trending Digest (@GitHubTrendingDigest)",
+      "processed_at": "2026-12-03T12:42:02.443489+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/ozPyz7QeAKw.md",
+      "auto_repos": [
+        "kimlimjustin/xplorer"
+      ]
+    },
+    "oxXNqDmkHKU": {
+      "title": "rustup - GitHub Trending Today",
+      "published": "2026-12-02T15:00:22+00:00",
+      "channel": "GitHub Trending Digest (@GitHubTrendingDigest)",
+      "processed_at": "2026-12-03T12:42:03.731438+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/oxXNqDmkHKU.md",
+      "auto_repos": [
+        "rust-lang/rustup"
+      ]
+    },
+    "NBq2umM9SeE": {
+      "title": "DeepCTR - GitHub Trending Today",
+      "published": "2026-12-02T13:00:00+00:00",
+      "channel": "GitHub Trending Digest (@GitHubTrendingDigest)",
+      "processed_at": "2026-12-03T12:42:04.814077+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/NBq2umM9SeE.md",
+      "auto_repos": [
+        "shenweichen/DeepCTR"
+      ]
+    },
+    "VQ5SGHEr8mg": {
+      "title": "Forma: A Rust 3D Modeler Where AI Agents Select Edges by Name",
+      "published": "2026-12-03T04:55:46+00:00",
+      "channel": "Github Awesome (@GithubAwesome)",
+      "processed_at": "2026-12-03T12:42:05.945912+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/VQ5SGHEr8mg.md",
+      "auto_repos": [
+        "wrong-nebula/forma"
+      ]
+    },
+    "L5yuFZNE1aU": {
+      "title": "GitHub Trending monthly #13\uff082026.11\uff09",
+      "published": "2026-12-02T13:06:14+00:00",
+      "channel": "Github Awesome (@GithubAwesome)",
+      "processed_at": "2026-12-03T12:42:21.679563+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/L5yuFZNE1aU.md",
+      "auto_repos": [
+        "libracoder/kiri",
+        "erkamyaman/rust-anything",
+        "ersinkoc/phonebox",
+        "simplexai-labs/linger",
+        "expo/exact",
+        "pithings/unkernel",
+        "EL4CTEO/fast-anything",
+        "AFK-surf/xnulinux",
+        "XinaTian/MROffice",
+        "alesha-pro/llm.asm",
+        "nexu-io/opengame",
+        "FrigadeHQ/yogurt",
+        "shanselman/gputaskman",
+        "RMvdesi/obsidian-prism",
+        "gary23w/f-ck_data_brokers",
+        "jamesondh/chimera-vocal-synth",
+        "s1dashu/quiet-md",
+        "sarpstar/cinecode",
+        "imxieyi/Kernarium",
+        "DeadInternetStudios/100x-engineer-skill",
+        "Noniv/abyssal-garden",
+        "INK-Q/agy-fast",
+        "sybil-solutions/inference-optimisation-skill",
+        "govijr/terminal-mac",
+        "pierridotite/mobile-agent-testers",
+        "DIYgod/pinky",
+        "Koimsurai/Arke",
+        "Leviidev/Henge",
+        "gelenmedya/rustyfiles",
+        "IainKay/ram-altman",
+        "Sandflow-ai/sand3d",
+        "JosssphZhou/poki",
+        "xikhar/papercraft",
+        "voyager-so/vork",
+        "os6/nospeaker"
+      ]
     }
   }
 }

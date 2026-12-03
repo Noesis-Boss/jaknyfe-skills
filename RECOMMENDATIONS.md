@@ -1,8 +1,8 @@
 # Next New Thing — Repo Recommendations
 
-Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-12-02.
+Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-12-03.
 
-**Totals**: 59 INCLUDE · 340 TRIAL · 1269 SKIP · 98 pending eval
+**Totals**: 65 INCLUDE · 353 TRIAL · 1290 SKIP · 98 pending eval
 
 ## INCLUDE
 
@@ -28,6 +28,16 @@ Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-12-02.
   - Report: `reports/Gtfxe_hFDs4.md` · Video: https://youtu.be/Gtfxe_hFDs4 · *Claude turns artifacts into apps, Gemini computer use, OpenAI will pay you*
 - **Illyism/seo-skills** — <!-- For each repo: functionality (1-2 sentences), stats, and a recommendation:
   - Report: `reports/Gtfxe_hFDs4.md` · Video: https://youtu.be/Gtfxe_hFDs4 · *Claude turns artifacts into apps, Gemini computer use, OpenAI will pay you*
+- **[libracoder/kiri](https://github.com/libracoder/kiri)** — Small, fast container runtime for macOS, Windows, and Linux with built-in free Ngrok alternative for exposing local services; runs container
+  - Report: `reports/L5yuFZNE1aU.md` · Video: https://youtu.be/L5yuFZNE1aU · *# libracoder/kiri — https://github.com/libracoder/kiri*
+- **[EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything)** — Profile apps, port only the 5% hot functions to Rust with coding agent, prove behavioral equivalence; supports Python, JS/TS, Ruby, Java, Ko
+  - Report: `reports/L5yuFZNE1aU.md` · Video: https://youtu.be/L5yuFZNE1aU · *# libracoder/kiri — https://github.com/libracoder/kiri*
+- **[shanselman/gputaskman](https://github.com/shanselman/gputaskman)** — GPU task manager for Windows, Linux, WSL; per-process VRAM, GPU activity, LLM model/KV-cache insights for NVIDIA, AMD, Intel, Huawei Ascend 
+  - Report: `reports/L5yuFZNE1aU.md` · Video: https://youtu.be/L5yuFZNE1aU · *# libracoder/kiri — https://github.com/libracoder/kiri*
+- **[INK-Q/agy-fast](https://github.com/INK-Q/agy-fast)** — Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE); cuts LLM turns (-34%), token quota (-31%), upload traffic (-40
+  - Report: `reports/L5yuFZNE1aU.md` · Video: https://youtu.be/L5yuFZNE1aU · *# libracoder/kiri — https://github.com/libracoder/kiri*
+- **[sybil-solutions/inference-optimisation-skill](https://github.com/sybil-solutions/inference-optimisation-skill)** — Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantiz
+  - Report: `reports/L5yuFZNE1aU.md` · Video: https://youtu.be/L5yuFZNE1aU · *# libracoder/kiri — https://github.com/libracoder/kiri*
 - **opensetlabs/openset-llm** — Recommendation: **INCLUDE** — CPU LLM inference for Zo automations (local processing), trading bot (signal generation), publishing pipeline 
   - Report: `reports/LNfNSnFnFJo.md` · Video: https://youtu.be/LNfNSnFnFJo · *GitHub Trending Today #62: WinRust, openset-llm, opengame, agy-fast, clipy, tdl-next, kido, swarm*
 - **nexu-io/opengame** — Recommendation: **INCLUDE** — Game development framework (TypeScript/Apache-2.0); integrates with: Zo automations (game dev workflows), publ
@@ -66,6 +76,8 @@ Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-12-02.
   - Report: `reports/Rihiis75YFU.md` · Video: https://youtu.be/Rihiis75YFU · *GitHub Trending Today - solidcraft, SimpMusic, tweakpane & More | #178*
 - **[openai/codex](https://github.com/openai/codex)** — Functionality: Lightweight coding agent that runs in your terminal.
   - Report: `reports/TWCSvvTfJNU.md` · Video: https://youtu.be/TWCSvvTfJNU · *Top 10 Repos: 2,282 Claude plugins, free codex, & 8 more.*
+- **[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)** — Generates CLIs for any software, codebase, or web API, making software agent-native so AI agents can operate software directly through comma
+  - Report: `reports/Va7quaLm9PI.md` · Video: https://youtu.be/Va7quaLm9PI · *# Agent eval*
 - **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** — Functionality: Self-improving personal agent runtime with memory, skills, and gateways. The video's 'Hermes Grockbot' harness is a prompt-bu
   - Report: `reports/WJv6a2R7HDg.md` · Video: https://youtu.be/WJv6a2R7HDg · *I Watched Hours of Fable 5.2 Demos. Here's What's Actually Useful.*
 - **affaan-m/ECC** — Functionality: A large collection of skills and workflows for coding agents, covering planning, TDD, security, research, memory, and review.
@@ -345,6 +357,26 @@ Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-12-02.
   - Report: `reports/Jv050l7y6ik.md` · Video: https://youtu.be/Jv050l7y6ik · *10 Repos conserve your token usage*
 - **feder-cr/jev (jevos)** — Local CPU-only yes/no, choice, and scoring decision tool, positioned as an open-source alternative to the Jev decision layer the video descr
   - Report: `reports/KU7FrnLBqSM.md` · Video: https://youtu.be/KU7FrnLBqSM · *The Smart Way to Use JEV in AI Agents*
+- **[erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything)** — Rewrite apps in Rust piece-by-piece, checked against original at every step; supports TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP
+  - Report: `reports/L5yuFZNE1aU.md` · Video: https://youtu.be/L5yuFZNE1aU · *# libracoder/kiri — https://github.com/libracoder/kiri*
+- **[simplexai-labs/linger](https://github.com/simplexai-labs/linger)** — Open-source personal AI agent running fully on local PC; model-harness co-design for efficient local inference; aims to break Big Tech grip 
+  - Report: `reports/L5yuFZNE1aU.md` · Video: https://youtu.be/L5yuFZNE1aU · *# libracoder/kiri — https://github.com/libracoder/kiri*
+- **[FrigadeHQ/yogurt](https://github.com/FrigadeHQ/yogurt)** — Private AI meeting notes running locally on Mac/Windows/Linux; no meeting bot; alternative to Granola, Otter, Fireflies. 4,129★, TypeScript,
+  - Report: `reports/L5yuFZNE1aU.md` · Video: https://youtu.be/L5yuFZNE1aU · *# libracoder/kiri — https://github.com/libracoder/kiri*
+- **[gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers)** — Free Python script sending opt-out/deletion requests to data brokers on your behalf; privacy automation. 4,238★, Python, MIT, pushed 2026-12
+  - Report: `reports/L5yuFZNE1aU.md` · Video: https://youtu.be/L5yuFZNE1aU · *# libracoder/kiri — https://github.com/libracoder/kiri*
+- **[sarpstar/cinecode](https://github.com/sarpstar/cinecode)** — Films made with code; AI coding agent writes script, builds every frame in code, designs sound, outputs MP4; short films, YouTube videos, ad
+  - Report: `reports/L5yuFZNE1aU.md` · Video: https://youtu.be/L5yuFZNE1aU · *# libracoder/kiri — https://github.com/libracoder/kiri*
+- **[DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill)** — Skill by former Cursor engineer that turns prompts into formally verified, production-ready code. 3,827★, JavaScript, MIT, pushed 2026-12-03
+  - Report: `reports/L5yuFZNE1aU.md` · Video: https://youtu.be/L5yuFZNE1aU · *# libracoder/kiri — https://github.com/libracoder/kiri*
+- **[pierridotite/mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers)** — 20 AI testers on 20 different phones in parallel on GitHub free runners; Claude Code agents on iOS Simulators and Android emulators finding 
+  - Report: `reports/L5yuFZNE1aU.md` · Video: https://youtu.be/L5yuFZNE1aU · *# libracoder/kiri — https://github.com/libracoder/kiri*
+- **[DIYgod/pinky](https://github.com/DIYgod/pinky)** — Let AI use your iPhone/Android phone with you in loop; any MCP agent from macOS/Windows/Linux or Pinky itself on phone. 2,997★, Go, Apache-2
+  - Report: `reports/L5yuFZNE1aU.md` · Video: https://youtu.be/L5yuFZNE1aU · *# libracoder/kiri — https://github.com/libracoder/kiri*
+- **[Sandflow-ai/sand3d](https://github.com/Sandflow-ai/sand3d)** — 3D modeling in Python, built for LLMs. 2,474★, HTML, Apache-2.0, pushed 2026-12-02, not archived.
+  - Report: `reports/L5yuFZNE1aU.md` · Video: https://youtu.be/L5yuFZNE1aU · *# libracoder/kiri — https://github.com/libracoder/kiri*
+- **[xikhar/papercraft](https://github.com/xikhar/papercraft)** — Agent skill to build games, interactive scenes, web pages, animations in handcrafted pop-up papercraft style. 2,692★, JavaScript, MIT, pushe
+  - Report: `reports/L5yuFZNE1aU.md` · Video: https://youtu.be/L5yuFZNE1aU · *# libracoder/kiri — https://github.com/libracoder/kiri*
 - **Lemxy/WinRust** — Recommendation: **TRIAL** — Windows shell in Rust; test with: Zo automations (desktop integration), publishing pipeline (screenshots).
   - Report: `reports/LNfNSnFnFJo.md` · Video: https://youtu.be/LNfNSnFnFJo · *GitHub Trending Today #62: WinRust, openset-llm, opengame, agy-fast, clipy, tdl-next, kido, swarm*
 - **clipy-recorder/clipy** — Recommendation: **TRIAL** — AI screen recorder (Rust/Apache-2.0); test with: Zo automations (screen capture), publishing pipeline (content c
@@ -369,6 +401,8 @@ Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-12-02.
   - Report: `reports/MaTkyO-8hZ0.md` · Video: https://youtu.be/MaTkyO-8hZ0 · *AI seller + phone for your agent + OpenClaw 2.0 boy-is-it-bad*
 - **[mattpocock/skills](https://github.com/mattpocock/skills)** — Agent skills pulled from Matt Pocock's `.agents` directory: "Grill Me" stress-tests a plan before you build, plus TDD, code review, domain m
   - Report: `reports/My4fBcm1vyQ.md` · Video: https://youtu.be/My4fBcm1vyQ · *Try Matt Pocock’s ‘Grill Me’ Skill Before Your Next AI Project*
+- **[shenweichen/DeepCTR](https://github.com/shenweichen/DeepCTR)** — Modular Python package of deep-learning based Click-Through Rate (CTR) models for recommendation systems and ad ranking, including Wide & De
+  - Report: `reports/NBq2umM9SeE.md` · Video: https://youtu.be/NBq2umM9SeE · *# shenweichen/DeepCTR*
 - **[Anil-matcha/AI-Youtube-Shorts-Generator](https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator)** — Functionality: Turns long videos (meetings, webinars) into vertical 9:16 shorts by using an LLM to pick highlights, Whisper for transcripts,
   - Report: `reports/NDo3b7R6gDM.md` · Video: https://youtu.be/NDo3b7R6gDM · *Turn Meeting Videos Into Shorts for Free With This AI Tool*
 - **earthtojake/text-to-cad** — Gives a coding agent the ability to generate real parametric 3D CAD models from text descriptions.
@@ -515,6 +549,8 @@ Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-12-02.
   - Report: `reports/Uk_gHHUPidU.md` · Video: https://youtu.be/Uk_gHHUPidU · *GitHub Trending Today - agentsview, opentalking, Pixal3D & More | #142*
 - **[Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify)** — Indexes a codebase — source, docs, SQL schemas, configs, PDFs — into a queryable knowledge graph using local deterministic AST parsing, with
   - Report: `reports/V0YugHvjs5Y.md` · Video: https://youtu.be/V0YugHvjs5Y · *This Tool Gives AI a Map of Your Codebase*
+- **[wrong-nebula/forma](https://github.com/wrong-nebula/forma)** — Pure-Rust 3D B-rep modeling engine, CLI, and MCP server — a headless Blender rewrite built for AI agents; operations chained via pipe langua
+  - Report: `reports/VQ5SGHEr8mg.md` · Video: https://youtu.be/VQ5SGHEr8mg · *# wrong-nebula/forma*
 - **[pbakaus/impeccable](https://github.com/pbakaus/impeccable)** — Functionality: Design vocabulary for coding agents: polish and bolder steer generated UI, critique and audit review it, and it flags generic
   - Report: `reports/WJv6a2R7HDg.md` · Video: https://youtu.be/WJv6a2R7HDg · *I Watched Hours of Fable 5.2 Demos. Here's What's Actually Useful.*
 - **[mvschwarz/openrig](https://github.com/mvschwarz/openrig)** — Functionality: Builds persistent agent teams from YAML roles and shared work.
@@ -693,6 +729,8 @@ Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-12-02.
   - Report: `reports/nrxB2WWBBi4.md` · Video: https://youtu.be/nrxB2WWBBi4 · *GitHub Trending Today #60: oink, lastbook, pybot, unkernel, PrintLab, superbot, yab, roomy, TinyDrop*
 - **[joshpuckett/allo](https://github.com/joshpuckett/allo)** — Functionality: Free, open-source typeface.
   - Report: `reports/nrxB2WWBBi4.md` · Video: https://youtu.be/nrxB2WWBBi4 · *GitHub Trending Today #60: oink, lastbook, pybot, unkernel, PrintLab, superbot, yab, roomy, TinyDrop*
+- **[kimlimjustin/xplorer](https://github.com/kimlimjustin/xplorer)** — Customizable, modern file manager built with TypeScript/Electron for developers, featuring dual-pane navigation, tabs, themes, and plugin ex
+  - Report: `reports/ozPyz7QeAKw.md` · Video: https://youtu.be/ozPyz7QeAKw · *# kimlimjustin/xplorer*
 - **`openclaw/openclaw`** — Functionality: An open-source personal AI agent that can operate across local computers, browsers, messaging channels, and connected tools. 
   - Report: `reports/pkwnJcETgfE.md` · Video: https://youtu.be/pkwnJcETgfE · *Amazing: FREE AI Agent from Meta*
 - **`zapier/zapier-platform`** — Functionality: Zapier’s JavaScript toolkit for building custom integrations and actions. It could support a narrow connector needed by the p
@@ -1164,6 +1202,26 @@ Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-12-02.
 - [man15h/holm](https://github.com/man15h/holm) — `reports/Kyv9sHrxV_U.md`
 - [eseifert/altero](https://github.com/eseifert/altero) — `reports/Kyv9sHrxV_U.md`
 - [yuzicapp/yuzic](https://github.com/yuzicapp/yuzic) — `reports/Kyv9sHrxV_U.md`
+- [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) — `reports/L5yuFZNE1aU.md`
+- [expo/exact](https://github.com/expo/exact) — `reports/L5yuFZNE1aU.md`
+- [pithings/unkernel](https://github.com/pithings/unkernel) — `reports/L5yuFZNE1aU.md`
+- [AFK-surf/xnulinux](https://github.com/AFK-surf/xnulinux) — `reports/L5yuFZNE1aU.md`
+- [XinaTian/MROffice](https://github.com/XinaTian/MROffice) — `reports/L5yuFZNE1aU.md`
+- [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) — `reports/L5yuFZNE1aU.md`
+- [nexu-io/opengame](https://github.com/nexu-io/opengame) — `reports/L5yuFZNE1aU.md`
+- [RMvdesi/obsidian-prism](https://github.com/RMvdesi/obsidian-prism) — `reports/L5yuFZNE1aU.md`
+- [jamesondh/chimera-vocal-synth](https://github.com/jamesondh/chimera-vocal-synth) — `reports/L5yuFZNE1aU.md`
+- [s1dashu/quiet-md](https://github.com/s1dashu/quiet-md) — `reports/L5yuFZNE1aU.md`
+- [imxieyi/Kernarium](https://github.com/imxieyi/Kernarium) — `reports/L5yuFZNE1aU.md`
+- [Noniv/abyssal-garden](https://github.com/Noniv/abyssal-garden) — `reports/L5yuFZNE1aU.md`
+- [govijr/terminal-mac](https://github.com/govijr/terminal-mac) — `reports/L5yuFZNE1aU.md`
+- [Koimsurai/Arke](https://github.com/Koimsurai/Arke) — `reports/L5yuFZNE1aU.md`
+- [Leviidev/Henge](https://github.com/Leviidev/Henge) — `reports/L5yuFZNE1aU.md`
+- [gelenmedya/rustyfiles](https://github.com/gelenmedya/rustyfiles) — `reports/L5yuFZNE1aU.md`
+- [IainKay/ram-altman](https://github.com/IainKay/ram-altman) — `reports/L5yuFZNE1aU.md`
+- [JosssphZhou/poki](https://github.com/JosssphZhou/poki) — `reports/L5yuFZNE1aU.md`
+- [voyager-so/vork](https://github.com/voyager-so/vork) — `reports/L5yuFZNE1aU.md`
+- [os6/nospeaker](https://github.com/os6/nospeaker) — `reports/L5yuFZNE1aU.md`
 - [wbh604/UZI-Skill](https://github.com/wbh604/UZI-Skill) — `reports/LEn0T77_-RU.md`
 - beautifulrem/tdl-next — `reports/LNfNSnFnFJo.md`
 - [Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) — `reports/LgoY2L80xxY.md`
@@ -1813,6 +1871,7 @@ Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-12-02.
 - [diego3g/craft](https://github.com/diego3g/craft) — `reports/nrxB2WWBBi4.md`
 - [shurshun/count-in](https://github.com/shurshun/count-in) — `reports/nrxB2WWBBi4.md`
 - [brianbell-x/codehygiene](https://github.com/brianbell-x/codehygiene) — `reports/nrxB2WWBBi4.md`
+- [rust-lang/rustup](https://github.com/rust-lang/rustup) — `reports/oxXNqDmkHKU.md`
 - NYLLON-SOFTWARE/ember-cloudflare — `reports/pnZh5PAF3VE.md`
 - sherlock-project/sherlock — `reports/pnZh5PAF3VE.md`
 - anthropics/skills — `reports/pnZh5PAF3VE.md`
