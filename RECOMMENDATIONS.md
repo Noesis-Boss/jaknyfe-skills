@@ -1,8 +1,8 @@
 # Next New Thing — Repo Recommendations
 
-Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-12-03.
+Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-12-04.
 
-**Totals**: 65 INCLUDE · 353 TRIAL · 1290 SKIP · 98 pending eval
+**Totals**: 65 INCLUDE · 353 TRIAL · 1290 SKIP · 133 pending eval
 
 ## INCLUDE
 
@@ -2141,18 +2141,23 @@ Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-12-03.
 
 ## Pending eval
 
+- `reports/1wPkJWjJ8fI.md` — Gemini can see, Claude on your wrist, and all the top ai launches (7 unevaled)
 - `reports/28gGnfuX9Mk.md` — flashtext - GitHub Trending Today (1 unevaled)
 - `reports/2gvR78LndJs.md` — Compositor - GitHub Trending Today (1 unevaled)
 - `reports/6-5ps7sh9wc.md` — Your agent can scrape the web (1 unevaled)
 - `reports/9e-R6wRFfrI.md` — tart - GitHub Trending Today (1 unevaled)
+- `reports/CWYTiYLCDx4.md` — GitHub Trending Today - HAMi, gpt4o-image-prompts, OpenLineage & More | #181 (25 unevaled)
 - `reports/DCJXGX-ow9Y.md` — pytorch-seq2seq - GitHub Trending Today (1 unevaled)
 - `reports/KFmAb60PLwE.md` — flowbite - GitHub Trending Today (1 unevaled)
 - `reports/KNv3RZgBJEo.md` — GitHub Trending Weekly #62: unprompted, opencode-rune, yoji, Arke, clara, img-auto-parallax, cpui (35 unevaled)
+- `reports/LNegEe--_oA.md` — video_vip - GitHub Trending Today (1 unevaled)
 - `reports/LR-OitMX_pk.md` — vue-chartjs - GitHub Trending Today (1 unevaled)
 - `reports/QhoQ9S9cUKI.md` — Ruflo —  Turn Claude Code Into a Whole AI Dev Team (1 unevaled)
 - `reports/QjlO1ZlHFJw.md` — camoufox - GitHub Trending Today (1 unevaled)
 - `reports/TGIcQrdjiwI.md` — fiora - GitHub Trending Today (1 unevaled)
 - `reports/Ugx44MYyZ44.md` — GitHub Trending Today - linuxpdf, ableton-mcp, DiffSinger & More | #175 (25 unevaled)
+- `reports/eAQ2sDyVHTE.md` — dsh-market - GitHub Trending Today (1 unevaled)
+- `reports/lDRE5EtY2hs.md` — snow-shot - GitHub Trending Today (1 unevaled)
 - `reports/lb_dPpamEIM.md` — SoduWork - GitHub Trending Today (1 unevaled)
 - `reports/llbuIUcT_Mw.md` — Claude Security — Run This Scan Before You Deploy (1 unevaled)
 - `reports/syeXwIpcnvE.md` — GitHub Trending Today - camoufox, co-tracker, sqlalchemy & More | #180 (23 unevaled)

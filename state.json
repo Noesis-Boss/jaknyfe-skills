@@ -3925,6 +3925,86 @@
         "voyager-so/vork",
         "os6/nospeaker"
       ]
+    },
+    "1wPkJWjJ8fI": {
+      "title": "Gemini can see, Claude on your wrist, and all the top ai launches",
+      "published": "2026-12-03T21:21:57+00:00",
+      "channel": "The Next New Thing (Andrew Warner)",
+      "processed_at": "2026-12-04T12:31:07.276461+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/1wPkJWjJ8fI.md",
+      "auto_repos": []
+    },
+    "JVWAYSl7fKI": {
+      "title": "Gateway X Launch",
+      "published": "2026-12-03T13:39:51+00:00",
+      "channel": "The Next New Thing (Andrew Warner)",
+      "processed_at": "2026-12-04T12:31:08.633611+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/JVWAYSl7fKI.md",
+      "auto_repos": []
+    },
+    "LNegEe--_oA": {
+      "title": "video_vip - GitHub Trending Today",
+      "published": "2026-12-04T02:00:37+00:00",
+      "channel": "GitHub Trending Digest (@GitHubTrendingDigest)",
+      "processed_at": "2026-12-04T12:31:09.819721+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/LNegEe--_oA.md",
+      "auto_repos": [
+        "88lin/video_vip"
+      ]
+    },
+    "lDRE5EtY2hs": {
+      "title": "snow-shot - GitHub Trending Today",
+      "published": "2026-12-04T00:00:32+00:00",
+      "channel": "GitHub Trending Digest (@GitHubTrendingDigest)",
+      "processed_at": "2026-12-04T12:31:11.140442+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/lDRE5EtY2hs.md",
+      "auto_repos": [
+        "mg-chao/snow-shot"
+      ]
+    },
+    "eAQ2sDyVHTE": {
+      "title": "dsh-market - GitHub Trending Today",
+      "published": "2026-12-03T22:00:36+00:00",
+      "channel": "GitHub Trending Digest (@GitHubTrendingDigest)",
+      "processed_at": "2026-12-04T12:31:12.385910+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/eAQ2sDyVHTE.md",
+      "auto_repos": [
+        "dsh-market/dsh-market"
+      ]
+    },
+    "CWYTiYLCDx4": {
+      "title": "GitHub Trending Today - HAMi, gpt4o-image-prompts, OpenLineage & More | #181",
+      "published": "2026-12-03T20:00:02+00:00",
+      "channel": "GitHub Trending Digest (@GitHubTrendingDigest)",
+      "processed_at": "2026-12-04T12:31:22.299342+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/CWYTiYLCDx4.md",
+      "auto_repos": [
+        "mg-chao/snow-shot",
+        "dsh-market/dsh-market",
+        "Chanda-Abdul/Several-Coding-Patterns-for-Solving-Data-Structures-and-Algorithms-Problems-during-Interviews",
+        "88lin/video_vip",
+        "FlashML-org/FreeVideo",
+        "bowenliang123/dsh-context",
+        "imskyleen/animate-ui",
+        "MetaCubeX/metacubexd",
+        "brunosimon/folio-2019",
+        "interconnectit/Search-Replace-DB",
+        "Project-HAMi/HAMi",
+        "dembrandt/dembrandt",
+        "the-moonwitch/Cozette",
+        "xstongxue/best-skills",
+        "songguoxs/gpt4o-image-prompts",
+        "chaseai-yt/claudex-loop",
+        "voidauth/voidauth",
+        "mikufoxxx/Wenku8_Flutter",
+        "michaelliao/awesome-python3-webapp",
+        "stellarkey/912_project",
+        "airockchip/rknn_model_zoo",
+        "go-musicfox/go-musicfox",
+        "OpenLineage/OpenLineage",
+        "holepunchto/hypercore",
+        "cipher387/API-s-for-OSINT"
+      ]
     }
   }
 }
