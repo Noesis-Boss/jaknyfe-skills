@@ -1,8 +1,8 @@
 # Next New Thing — Repo Recommendations
 
-Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-12-06.
+Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-12-07.
 
-**Totals**: 82 INCLUDE · 388 TRIAL · 1317 SKIP · 143 pending eval
+**Totals**: 82 INCLUDE · 388 TRIAL · 1317 SKIP · 191 pending eval
 
 ## INCLUDE
 
@@ -2282,24 +2282,32 @@ Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-12-06.
 - `reports/CWYTiYLCDx4.md` — GitHub Trending Today - HAMi, gpt4o-image-prompts, OpenLineage & More | #181 (25 unevaled)
 - `reports/DCJXGX-ow9Y.md` — pytorch-seq2seq - GitHub Trending Today (1 unevaled)
 - `reports/ERFoCtECkfQ.md` — SkillEvaluator - GitHub Trending Today (1 unevaled)
+- `reports/EzkR9kgjabc.md` — GitHub Trending Today - gravitino, gpui, monero-gui & More | #184 (7 unevaled)
 - `reports/JO7ACa4eGYg.md` — rust-anything - GitHub Trending Today (1 unevaled)
+- `reports/JqcIRHKElMc.md` — iodine - GitHub Trending Today (1 unevaled)
 - `reports/KFmAb60PLwE.md` — flowbite - GitHub Trending Today (1 unevaled)
 - `reports/KNv3RZgBJEo.md` — GitHub Trending Weekly #62: unprompted, opencode-rune, yoji, Arke, clara, img-auto-parallax, cpui (35 unevaled)
 - `reports/LNSAZpRV9Ns.md` — windmill - GitHub Trending Today (1 unevaled)
 - `reports/LNegEe--_oA.md` — video_vip - GitHub Trending Today (1 unevaled)
 - `reports/LR-OitMX_pk.md` — vue-chartjs - GitHub Trending Today (1 unevaled)
+- `reports/OQSoyClWaAs.md` — GitHub Trending Weekly #63: keystone, scarlet, tui, vibeOS, Lyra, pixelcore, weavon, gora, walle (35 unevaled)
 - `reports/QhoQ9S9cUKI.md` — Ruflo —  Turn Claude Code Into a Whole AI Dev Team (1 unevaled)
 - `reports/QjlO1ZlHFJw.md` — camoufox - GitHub Trending Today (1 unevaled)
 - `reports/TGIcQrdjiwI.md` — fiora - GitHub Trending Today (1 unevaled)
 - `reports/Ugx44MYyZ44.md` — GitHub Trending Today - linuxpdf, ableton-mcp, DiffSinger & More | #175 (25 unevaled)
 - `reports/UvB2XpnCzUI.md` — leak-check - GitHub Trending Today (1 unevaled)
+- `reports/aLtJ2kCVe8w.md` — android-ad-cleaner - GitHub Trending Today (1 unevaled)
 - `reports/eAQ2sDyVHTE.md` — dsh-market - GitHub Trending Today (1 unevaled)
+- `reports/lArGdeGSflw.md` — cphalcon - GitHub Trending Today (1 unevaled)
 - `reports/lDRE5EtY2hs.md` — snow-shot - GitHub Trending Today (1 unevaled)
 - `reports/lb_dPpamEIM.md` — SoduWork - GitHub Trending Today (1 unevaled)
 - `reports/llbuIUcT_Mw.md` — Claude Security — Run This Scan Before You Deploy (1 unevaled)
 - `reports/oFNw3cOGRUg.md` — forma - GitHub Trending Today (1 unevaled)
 - `reports/qF9BcF-4S3c.md` — Several-Coding-Patterns-for-Solving-Data-Structures-and-Algorithms-Problems-during-Interviews - GitH (1 unevaled)
+- `reports/qozW7U24DK0.md` — academic-humanizer - GitHub Trending Today (1 unevaled)
 - `reports/syeXwIpcnvE.md` — GitHub Trending Today - camoufox, co-tracker, sqlalchemy & More | #180 (23 unevaled)
 - `reports/tUDMRFyo3js.md` — musicdl - GitHub Trending Today (1 unevaled)
 - `reports/xQq-l6MkUcs.md` — awesome-developer-streams - GitHub Trending Today (1 unevaled)
 - `reports/yCBeC1q9j28.md` — misterdownloadmanager - GitHub Trending Today (1 unevaled)
+- `reports/yGFqcRrJfEk.md` — atlas - GitHub Trending Today (1 unevaled)
+- `reports/yypxk1Nncvk.md` — pixelfx - GitHub Trending Today (1 unevaled)
