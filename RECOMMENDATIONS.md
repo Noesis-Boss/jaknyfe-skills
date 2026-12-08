@@ -1,11 +1,19 @@
 # Next New Thing — Repo Recommendations
 
-Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-12-07.
+Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-12-08.
 
-**Totals**: 106 INCLUDE · 424 TRIAL · 1395 SKIP · 74 pending eval
+**Totals**: 117 INCLUDE · 442 TRIAL · 1431 SKIP · 74 pending eval
 
 ## INCLUDE
 
+- **mdiri-ai/SoduWork** — Functionality: AI-native engine for teams and agents — multi-harness, multi-agent, self-hosted. Focus on orchestrating agent workflows at sc
+  - Report: `reports/0n9wH-crdNg.md` · Video: https://youtu.be/0n9wH-crdNg · *35 Self-hosted Projects on Github: jcorp-nomad, HolyArrs, agentes-chat, SoduWork, PrintGuard, kyoo*
+- **w01fb0ss/PiBot** — Functionality: Local-first AI agent team on your computer (macOS/Windows/Linux). Group chats, Claude Code & Codex as bots, computer use, bro
+  - Report: `reports/0n9wH-crdNg.md` · Video: https://youtu.be/0n9wH-crdNg · *35 Self-hosted Projects on Github: jcorp-nomad, HolyArrs, agentes-chat, SoduWork, PrintGuard, kyoo*
+- **haziqahmedqasmi/PeakCut** — Functionality: AI clipping for long videos/live streams — captioned 9:16 clips for Shorts, Reels, TikTok. Self-hosted with own AI key or hos
+  - Report: `reports/0n9wH-crdNg.md` · Video: https://youtu.be/0n9wH-crdNg · *35 Self-hosted Projects on Github: jcorp-nomad, HolyArrs, agentes-chat, SoduWork, PrintGuard, kyoo*
+- **tmatens/compose-lint** — Functionality: Security-focused linter for Docker Compose files. Catches dangerous misconfigurations before production. Grounded in OWASP an
+  - Report: `reports/0n9wH-crdNg.md` · Video: https://youtu.be/0n9wH-crdNg · *35 Self-hosted Projects on Github: jcorp-nomad, HolyArrs, agentes-chat, SoduWork, PrintGuard, kyoo*
 - [dataforseo/mcp-server-typescript](https://github.com/dataforseo/mcp-server-typescript) — 
   - Report: `reports/1I7-OvFQxBk.md` · Video: https://youtu.be/1I7-OvFQxBk · *$570K/Year in a Month: One Guy + Claude Runs a 30-Client Agency*
 - **vi3k6i5/flashtext** — 
@@ -46,6 +54,8 @@ Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-12-07.
   - Report: `reports/BLxbKiboZBA.md` · Video: https://youtu.be/BLxbKiboZBA · *solidcraft - GitHub Trending Today*
 - **cilium/ebpf** — <!-- For each repo: functionality (1-2 sentences), stats, and a recommendation:
   - Report: `reports/BSC4q8fiGGQ.md` · Video: https://youtu.be/BSC4q8fiGGQ · *ebpf - GitHub Trending Today*
+- **elie222/rakazo** — Functionality: Open-source Grok Bot alternative. Choose your own model and sandbox. Build your own bots with memory, routines, virtual compu
+  - Report: `reports/BYvJ0RocK8A.md` · Video: https://youtu.be/BYvJ0RocK8A · *rakazo - GitHub Trending Today*
 - [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) — Functionality: Official Claude Code plugin directory (Python/manifest).
   - Report: `reports/BrBQRNIDRS8.md` · Video: https://youtu.be/BrBQRNIDRS8 · *Copy viral videos, change your TV’s OS, free MailChimp and all the top repos*
 - [akitaonrails/ai-memory](https://github.com/akitaonrails/ai-memory) — Functionality: Long-term memory for agent CLIs/handoffs.
@@ -130,8 +140,16 @@ Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-12-07.
   - Report: `reports/Rihiis75YFU.md` · Video: https://youtu.be/Rihiis75YFU · *GitHub Trending Today - solidcraft, SimpMusic, tweakpane & More | #178*
 - **OpenBMB/StaffDeck** — Recommendation: **INCLUDE** — employee platform with TypeScript; integrates with Zo automations (HR/task mgmt), trading bot (agent managemen
   - Report: `reports/Rihiis75YFU.md` · Video: https://youtu.be/Rihiis75YFU · *GitHub Trending Today - solidcraft, SimpMusic, tweakpane & More | #178*
+- **elie222/rakazo** — Functionality: Open-source Grok Bot alternative. Choose your own model and sandbox.
+  - Report: `reports/S58ugcLkUlY.md` · Video: https://youtu.be/S58ugcLkUlY · *GitHub Trending Today - Probable-Wordlists, LatentSync, InvenTree & More | #185*
+- **ZJU-REAL/Easel** — Functionality: An open-source AI agent for social media — discover trends, create content, publish everywhere, and learn what works across X
+  - Report: `reports/S58ugcLkUlY.md` · Video: https://youtu.be/S58ugcLkUlY · *GitHub Trending Today - Probable-Wordlists, LatentSync, InvenTree & More | #185*
+- **SchemaStore/schemastore** — Functionality: A collection of JSON schema files including full API.
+  - Report: `reports/S58ugcLkUlY.md` · Video: https://youtu.be/S58ugcLkUlY · *GitHub Trending Today - Probable-Wordlists, LatentSync, InvenTree & More | #185*
 - [openai/codex](https://github.com/openai/codex) — Functionality: Lightweight coding agent that runs in your terminal.
   - Report: `reports/TWCSvvTfJNU.md` · Video: https://youtu.be/TWCSvvTfJNU · *Top 10 Repos: 2,282 Claude plugins, free codex, & 8 more.*
+- **inventree/InvenTree** — Functionality: Open Source Inventory Management System that helps track parts, stock levels, and build orders with a powerful REST API and p
+  - Report: `reports/WCC_MEpxVpY.md` · Video: https://youtu.be/WCC_MEpxVpY · *InvenTree - GitHub Trending Today*
 - [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) — Functionality: Self-improving personal agent runtime with memory, skills, and gateways. The video's 'Hermes Grockbot' harness is a prompt-bu
   - Report: `reports/WJv6a2R7HDg.md` · Video: https://youtu.be/WJv6a2R7HDg · *I Watched Hours of Fable 5.2 Demos. Here's What's Actually Useful.*
 - **stablyai/orca** — 
@@ -156,12 +174,16 @@ Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-12-07.
   - Report: `reports/aiNAxKkNsik.md` · Video: https://youtu.be/aiNAxKkNsik · *dufs - GitHub Trending Today*
 - **monid-ai/monid** — 
   - Report: `reports/bhLFlM9g2Kw.md` · Video: https://youtu.be/bhLFlM9g2Kw · *monid - GitHub Trending Today*
+- **berzerk0/Probable-Wordlists** — Functionality: Version 2 is live! Wordlists sorted by probability originally created for password generation and testing — make sure your pa
+  - Report: `reports/bqkuj5Cl8Us.md` · Video: https://youtu.be/bqkuj5Cl8Us · *Probable-Wordlists - GitHub Trending Today*
 - [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) — Functionality: HTML-to-video framework: write HTML compositions with GSAP animation, captions, and voiceover, then render MP4 via headless C
   - Report: `reports/drVA3wBEM6Y.md` · Video: https://youtu.be/drVA3wBEM6Y · *HyperFrames — It's Free And It Makes AI Videos With Code*
 - [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) — Functionality: Browser automation CLI for AI agents.
   - Report: `reports/ehab5PtgRo8.md` · Video: https://youtu.be/ehab5PtgRo8 · *Why is everyone using these?*
 - **vectorize-io/hindsight** — Hindsight is an open-source AI memory system that remembers you across agent sessions — it stores, retrieves, and surfaces past context so a
   - Report: `reports/fC-qxqdFp4Y.md` · Video: https://youtu.be/fC-qxqdFp4Y · *Hindsight — The AI Memory That Remembers You Across Sessions*
+- **RinDig/icm-architect** — Functionality: Agent architecture framework that designs processes into folder structures — numbered folders carry sequencing, hierarchy sco
+  - Report: `reports/fV9zyuYMpPI.md` · Video: https://youtu.be/fV9zyuYMpPI · *icm-architect - GitHub Trending Today*
 - **affaan-m/ECC** — Functionality: Agent-harness collection covering skills, memory, security, and research-first development.
   - Report: `reports/hlOk-EFUITQ.md` · Video: https://youtu.be/hlOk-EFUITQ · *Top Repos + Fame, Traffic & Agents*
 - [elvisun/newsjack](https://github.com/elvisun/newsjack) — Functionality: Open-source agent skills (SKILL.md packs plus a Go CLI) that turn an AI agent into a full PR team: news monitoring for pitcha
@@ -247,6 +269,22 @@ Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-12-07.
   - Report: `reports/-rcNy4nN2lM.md` · Video: https://youtu.be/-rcNy4nN2lM · *Open Source projects guaranteed to grow your business*
 - **daijro/camoufox** — Functionality: A patched Firefox browser designed to make automated sessions resemble ordinary browser traffic. It could provide a local bro
   - Report: `reports/0SDz3rjZBC4.md` · Video: https://youtu.be/0SDz3rjZBC4 · *Amazon and others want to block your agents.*
+- **agentes-chat/agentes-chat** — Functionality: Self-hosted Slack alternative with AI agents as first-class channel members. Supports Claude, ChatGPT/Codex, Gemini, Grok. MC
+  - Report: `reports/0n9wH-crdNg.md` · Video: https://youtu.be/0n9wH-crdNg · *35 Self-hosted Projects on Github: jcorp-nomad, HolyArrs, agentes-chat, SoduWork, PrintGuard, kyoo*
+- **nicotsx/zerobyte** — Functionality: Backup automation for self-hosters, built on restic. Manages backup schedules, retention, encryption, and monitoring.
+  - Report: `reports/0n9wH-crdNg.md` · Video: https://youtu.be/0n9wH-crdNg · *35 Self-hosted Projects on Github: jcorp-nomad, HolyArrs, agentes-chat, SoduWork, PrintGuard, kyoo*
+- **GyulyVGC/sniffnet** — Functionality: Network traffic monitor with comfortable UI. Cross-platform, Rust-based, detailed connection inspection.
+  - Report: `reports/0n9wH-crdNg.md` · Video: https://youtu.be/0n9wH-crdNg · *35 Self-hosted Projects on Github: jcorp-nomad, HolyArrs, agentes-chat, SoduWork, PrintGuard, kyoo*
+- **ankurmans/caldrin-search-oss** — Functionality: SEO and AI-visibility platform with MCP server. Self-host on Cloudflare with your own provider keys.
+  - Report: `reports/0n9wH-crdNg.md` · Video: https://youtu.be/0n9wH-crdNg · *35 Self-hosted Projects on Github: jcorp-nomad, HolyArrs, agentes-chat, SoduWork, PrintGuard, kyoo*
+- **replit/amuse** — Functionality: Self-hosted personal AI agent with research, live browser, reminders, small apps. Approval-before-action. Runs locally with O
+  - Report: `reports/0n9wH-crdNg.md` · Video: https://youtu.be/0n9wH-crdNg · *35 Self-hosted Projects on Github: jcorp-nomad, HolyArrs, agentes-chat, SoduWork, PrintGuard, kyoo*
+- **IliasHad/orcah-studio** — Functionality: Local-first video knowledge base. Multi-modal indexing (YOLO, DeepFace, Whisper), semantic search via natural language, Docke
+  - Report: `reports/0n9wH-crdNg.md` · Video: https://youtu.be/0n9wH-crdNg · *35 Self-hosted Projects on Github: jcorp-nomad, HolyArrs, agentes-chat, SoduWork, PrintGuard, kyoo*
+- **Jatin-Roopchandani/LORE** — Functionality: AI reader for your e-books — turns books into knowledge graph, answers with every sentence cited, no spoilers past your chapt
+  - Report: `reports/0n9wH-crdNg.md` · Video: https://youtu.be/0n9wH-crdNg · *35 Self-hosted Projects on Github: jcorp-nomad, HolyArrs, agentes-chat, SoduWork, PrintGuard, kyoo*
+- **matthart1983/netwatch** — Functionality: Network diagnostics in terminal — inspect traffic, connections, network behavior. Rust-based, cross-platform.
+  - Report: `reports/0n9wH-crdNg.md` · Video: https://youtu.be/0n9wH-crdNg · *35 Self-hosted Projects on Github: jcorp-nomad, HolyArrs, agentes-chat, SoduWork, PrintGuard, kyoo*
 - [Shpigford/knockoff](https://github.com/Shpigford/knockoff) — 
   - Report: `reports/1I7-OvFQxBk.md` · Video: https://youtu.be/1I7-OvFQxBk · *$570K/Year in a Month: One Guy + Claude Runs a 30-Client Agency*
 - [dataforseo/PythonClient](https://github.com/dataforseo/PythonClient) — 
@@ -651,6 +689,8 @@ Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-12-07.
   - Report: `reports/Oaq2w0wAZbc.md` · Video: https://youtu.be/Oaq2w0wAZbc · *GitHub Trending Today - FluidVoice, GLM-5, Qwen3-ASR & More | #140*
 - **huggingface/alignment-handbook** — 
   - Report: `reports/P6YZ1ifjtBc.md` · Video: https://youtu.be/P6YZ1ifjtBc · *alignment-handbook - GitHub Trending Today*
+- **WorldFlowAI/everything-claude-code** — Functionality: Production-ready Claude Code toolkit bundling agents, skills, hooks, commands, and rules from 10 months of real product work.
+  - Report: `reports/PNv6rgUS9Fw.md` · Video: https://youtu.be/PNv6rgUS9Fw · *everything-claude-code - GitHub Trending Today*
 - [multimodal-art-projection/YuE](https://github.com/multimodal-art-projection/YuE) — Functionality: YuE2: frontier music generation with symbolic planning, zero-shot covers, and agentic music editing.
   - Report: `reports/PSWm7roiKic.md` · Video: https://youtu.be/PSWm7roiKic · *GitHub Trending Today - YuE, nvidia-docker, television, openvla & More | #170*
 - [rlaope/oh-my-hermes](https://github.com/rlaope/oh-my-hermes) — Functionality: All in one plugin for Hermes Agent ⚚ the coding intelligence, a long-term memory system and model optimized workflow packages
@@ -727,6 +767,22 @@ Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-12-07.
   - Report: `reports/RweiB44H1n0.md` · Video: https://youtu.be/RweiB44H1n0 · *Astra 6.2, Google’s world creator, ChatGPT spends money, and more*
 - [uiverify/uiverify](https://github.com/uiverify/uiverify) — Visual-testing CLI for agents with Vitest and Playwright SDKs and agent skills for verifying UI changes.
   - Report: `reports/RweiB44H1n0.md` · Video: https://youtu.be/RweiB44H1n0 · *Astra 6.2, Google’s world creator, ChatGPT spends money, and more*
+- **berzerk0/Probable-Wordlists** — Functionality: Version 2 is live! Wordlists sorted by probability originally created for password generation and testing - make sure your pa
+  - Report: `reports/S58ugcLkUlY.md` · Video: https://youtu.be/S58ugcLkUlY · *GitHub Trending Today - Probable-Wordlists, LatentSync, InvenTree & More | #185*
+- **inventree/InvenTree** — Functionality: Open Source Inventory Management System. Track parts, stock levels, and build orders with powerful REST API and plugin system
+  - Report: `reports/S58ugcLkUlY.md` · Video: https://youtu.be/S58ugcLkUlY · *GitHub Trending Today - Probable-Wordlists, LatentSync, InvenTree & More | #185*
+- **bytedance/LatentSync** — Functionality: Taming Stable Diffusion for Lip Sync! Sync mouth movements to Stable Diffusion generated videos.
+  - Report: `reports/S58ugcLkUlY.md` · Video: https://youtu.be/S58ugcLkUlY · *GitHub Trending Today - Probable-Wordlists, LatentSync, InvenTree & More | #185*
+- **VoltAgent/awesome-claude-design** — Functionality: Awesome Claude Design: 68 ready-to-use design system inspirations in DESIGN.md format. Drop one in, scaffold a full UI in one
+  - Report: `reports/S58ugcLkUlY.md` · Video: https://youtu.be/S58ugcLkUlY · *GitHub Trending Today - Probable-Wordlists, LatentSync, InvenTree & More | #185*
+- **obsidian-tasks-group/obsidian-tasks** — Functionality: Task management for the Obsidian knowledge base.
+  - Report: `reports/S58ugcLkUlY.md` · Video: https://youtu.be/S58ugcLkUlY · *GitHub Trending Today - Probable-Wordlists, LatentSync, InvenTree & More | #185*
+- **BlackHatDevX/openspot-music-app** — Functionality: OpenSpot is a free, open-source music app that lets you stream and download high-quality tracks across all your devices. With
+  - Report: `reports/S58ugcLkUlY.md` · Video: https://youtu.be/S58ugcLkUlY · *GitHub Trending Today - Probable-Wordlists, LatentSync, InvenTree & More | #185*
+- **bergside/design-md-chrome** — Functionality: Chrome extension to extract styles from any website and generate DESIGN.md files and design skills for AI based on TypeUI.
+  - Report: `reports/S58ugcLkUlY.md` · Video: https://youtu.be/S58ugcLkUlY · *GitHub Trending Today - Probable-Wordlists, LatentSync, InvenTree & More | #185*
+- **flyfish-dev/file-viewer** — Functionality: Preview 275+ file formats in the browser: Office, PDF, OFD, CAD, 3D, archives. Pure frontend, no server conversion. Vue / Rea
+  - Report: `reports/S58ugcLkUlY.md` · Video: https://youtu.be/S58ugcLkUlY · *GitHub Trending Today - Probable-Wordlists, LatentSync, InvenTree & More | #185*
 - [jmanico/grim-prompter](https://github.com/jmanico/grim-prompter) — Functionality: Threat-modeling pass for AI coding agents against a repo.
   - Report: `reports/S8g5nwZN9as.md` · Video: https://youtu.be/S8g5nwZN9as · *GitHub Trending Weekly #56: Kero, ub-mode, dossier, OXR, Strata, motty, floorplan, OpenDuet, bygga*
 - [nicobailon/skill-diet](https://github.com/nicobailon/skill-diet) — Functionality: Agent skill that keeps other skills lean and correct, with a checklist for every edit and tests; MIT.
@@ -913,6 +969,8 @@ Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-12-07.
   - Report: `reports/kus5P1211_g.md` · Video: https://youtu.be/kus5P1211_g · *Hot: Agents get computers & fun annotation & free designs & more*
 - **mdiri-ai/SoduWork** — 
   - Report: `reports/lb_dPpamEIM.md` · Video: https://youtu.be/lb_dPpamEIM · *SoduWork - GitHub Trending Today*
+- **debpalash/voicestudio** — Functionality: Open-source voice cloning and text-to-speech tool that runs locally on your machine, supporting 646 languages with no account
+  - Report: `reports/m5K7lzHuTRw.md` · Video: https://youtu.be/m5K7lzHuTRw · *VoiceStudio  — Clone Your Voice for Free on Your Own Computer*
 - [Balanov/latch](https://github.com/Balanov/latch) — Functionality: One HTTPS contract for an agent to request a quote, get a human approval on the exact fingerprint, then commit and receive a 
   - Report: `reports/nXxM1lrr6o4.md` · Video: https://youtu.be/nXxM1lrr6o4 · *GitHub Trending Today #58: herdr-app, Raven, rerun, cinecode, terminal-mac, latch, gputaskman*
 - [Balanov/equal](https://github.com/Balanov/equal) — Functionality: Records real API traffic once, then replays it offline as a local sandbox and OpenAPI spec.
@@ -1117,6 +1175,29 @@ Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-12-07.
 - [Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon) — `reports/-s4rbKbrO0w.md`
 - [pollen-robotics/microduck](https://github.com/pollen-robotics/microduck) — `reports/0CexicXSXW0.md`
 - [pollen-robotics/microduck_rl](https://github.com/pollen-robotics/microduck_rl) — `reports/0CexicXSXW0.md`
+- Jstudner/jcorp-nomad — `reports/0n9wH-crdNg.md`
+- HolyArrs/HolyArrs — `reports/0n9wH-crdNg.md`
+- oliverbravery/PrintGuard — `reports/0n9wH-crdNg.md`
+- Goblinmine/homelab-diagram — `reports/0n9wH-crdNg.md`
+- egoist/tinytraffic — `reports/0n9wH-crdNg.md`
+- OpenTodoApp/OpenTodo — `reports/0n9wH-crdNg.md`
+- zoriya/Kyoo — `reports/0n9wH-crdNg.md`
+- tristenlammi/Promptly — `reports/0n9wH-crdNg.md`
+- allaboutduncan/clu-comics — `reports/0n9wH-crdNg.md`
+- maathimself/mailflow — `reports/0n9wH-crdNg.md`
+- byrdsandbytes/beatnik-pi — `reports/0n9wH-crdNg.md`
+- lklynet/aurral — `reports/0n9wH-crdNg.md`
+- floccusaddon/floccus — `reports/0n9wH-crdNg.md`
+- bballdavis/Riviamigo — `reports/0n9wH-crdNg.md`
+- terry90/soulbeet — `reports/0n9wH-crdNg.md`
+- Leandro-Juan/paladio — `reports/0n9wH-crdNg.md`
+- ericerkz/kept — `reports/0n9wH-crdNg.md`
+- davidondrej/superbot — `reports/0n9wH-crdNg.md`
+- jarynclouatre/qobuz-librarian — `reports/0n9wH-crdNg.md`
+- AcruxCore/AcruxCore — `reports/0n9wH-crdNg.md`
+- everydashcam/everydashcam — `reports/0n9wH-crdNg.md`
+- stadid/webcontrol — `reports/0n9wH-crdNg.md`
+- nanosamurai/nanosamurai — `reports/0n9wH-crdNg.md`
 - [AppGram/agentnotch](https://github.com/AppGram/agentnotch) — `reports/1JTyPNeD9dk.md`
 - ayghri/i-have-adhd — `reports/1fHsIveXRa8.md`
 - bilawalsidhu/gods-eye-view — `reports/1fHsIveXRa8.md`
@@ -1393,6 +1474,7 @@ Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-12-07.
 - [unixzii/SimRun](https://github.com/unixzii/SimRun) — `reports/FDnll3ityJg.md`
 - [fayazara/robot-heads](https://github.com/fayazara/robot-heads) — `reports/FDnll3ityJg.md`
 - [ed-donner/agents](https://github.com/ed-donner/agents) — `reports/FVR4kWTleFo.md`
+- AFK-surf/xnulinux — `reports/G5Nuw8UuRx4.md`
 - [zapier/zapier-mcp](https://github.com/zapier/zapier-mcp) — `reports/GE5V7yl9kzc.md`
 - trustno1-coder/VIctory-NVIDIA — `reports/GWm8JUwrihQ.md`
 - [odysseus-dev/odysseus](https://github.com/odysseus-dev/odysseus) — `reports/GZtLsvklYBI.md`
@@ -1733,6 +1815,16 @@ Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-12-07.
 - sshkeda/minecraft-server-on-orange-cloud — `reports/RuhuvsofJg8.md`
 - [elie222/rakazo](https://github.com/elie222/rakazo) — `reports/RweiB44H1n0.md`
 - [lludo/ScreenClip](https://github.com/lludo/ScreenClip) — `reports/RweiB44H1n0.md`
+- permissionlesstech/bitchat-android — `reports/S58ugcLkUlY.md`
+- zerx-lab/FluxDown — `reports/S58ugcLkUlY.md`
+- toyxyz/toyxyz_RGBMocap — `reports/S58ugcLkUlY.md`
+- jamesondh/chimera-vocal-synth — `reports/S58ugcLkUlY.md`
+- kepano/flexoki — `reports/S58ugcLkUlY.md`
+- geuis/helium-css — `reports/S58ugcLkUlY.md`
+- henryboldi/felony — `reports/S58ugcLkUlY.md`
+- TheCruZ/kdmapper — `reports/S58ugcLkUlY.md`
+- guoguibing/librec — `reports/S58ugcLkUlY.md`
+- szerhusenBC/jwt-spring-security-demo — `reports/S58ugcLkUlY.md`
 - [egoist/kero](https://github.com/egoist/kero) — `reports/S8g5nwZN9as.md`
 - [unclebob/ub-mode](https://github.com/unclebob/ub-mode) — `reports/S8g5nwZN9as.md`
 - [AienTech/dossier](https://github.com/AienTech/dossier) — `reports/S8g5nwZN9as.md`
@@ -2025,6 +2117,8 @@ Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-12-07.
 - [blendi-remade/prompt2rig](https://github.com/blendi-remade/prompt2rig) — `reports/d2ShJhqjqcM.md`
 - [reek/anti-adblock-killer](https://github.com/reek/anti-adblock-killer) — `reports/dlS6gk830mI.md`
 - bilawalsidhu/gods-eye-view — `reports/f1-sphdBqJY.md`
+- Viktor (viktor.com) — `reports/f1bPC1MCRWY.md`
+- lacostenycoder/open-viktor-manus — `reports/f1bPC1MCRWY.md`
 - [storytold/artcraft](https://github.com/storytold/artcraft) — `reports/gNSUW_rjYqY.md`
 - [anthropics/financial-services](https://github.com/anthropics/financial-services) — `reports/grh6GjYLyyI.md`
 - anthropics/claude-code — `reports/hlOk-EFUITQ.md`
