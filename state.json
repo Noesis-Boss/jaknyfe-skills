@@ -4568,6 +4568,123 @@
         "matthart1983/netwatch",
         "tmatens/compose-lint"
       ]
+    },
+    "g019p6TKQEk": {
+      "title": "Playbook: Profit from Open Source",
+      "published": "2026-12-08T19:31:12+00:00",
+      "channel": "The Next New Thing (Andrew Warner)",
+      "processed_at": "2026-12-09T12:31:44.184552+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/g019p6TKQEk.md",
+      "auto_repos": [
+        "elie222/inbox-zero",
+        "elie222/rakazo",
+        "elie222/botdirectory.ai",
+        "elie222/learn-from-open-source"
+      ]
+    },
+    "NPpauGVSdVg": {
+      "title": "Atlas  \u2014 Find Out Which AI Agent Broke Your Code",
+      "published": "2026-12-08T19:15:15+00:00",
+      "channel": "The Next New Thing (Andrew Warner)",
+      "processed_at": "2026-12-09T12:31:46.361284+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/NPpauGVSdVg.md",
+      "auto_repos": [
+        "tryatlas/atlas"
+      ]
+    },
+    "Hzx5FVnGq0c": {
+      "title": "video-subtitle-remover - GitHub Trending Today",
+      "published": "2026-12-09T02:00:01+00:00",
+      "channel": "GitHub Trending Digest (@GitHubTrendingDigest)",
+      "processed_at": "2026-12-09T12:31:48.026101+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/Hzx5FVnGq0c.md",
+      "auto_repos": [
+        "YaoFANGUK/video-subtitle-remover"
+      ]
+    },
+    "txPhteoDQJU": {
+      "title": "no-ai-slop - GitHub Trending Today",
+      "published": "2026-12-09T00:00:08+00:00",
+      "channel": "GitHub Trending Digest (@GitHubTrendingDigest)",
+      "processed_at": "2026-12-09T12:31:49.645983+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/txPhteoDQJU.md",
+      "auto_repos": [
+        "petergyang/no-ai-slop"
+      ]
+    },
+    "hjjDyRagVzQ": {
+      "title": "Strata - GitHub Trending Today",
+      "published": "2026-12-08T22:00:23+00:00",
+      "channel": "GitHub Trending Digest (@GitHubTrendingDigest)",
+      "processed_at": "2026-12-09T12:31:51.178072+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/hjjDyRagVzQ.md",
+      "auto_repos": [
+        "Niko1221/Strata"
+      ]
+    },
+    "yognjGAgsDQ": {
+      "title": "GitHub Trending Today - firefox, video-subtitle-remover, FreeHand & More | #186",
+      "published": "2026-12-08T20:00:39+00:00",
+      "channel": "GitHub Trending Digest (@GitHubTrendingDigest)",
+      "processed_at": "2026-12-09T12:32:03.397188+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/yognjGAgsDQ.md",
+      "auto_repos": [
+        "mozilla-firefox/firefox",
+        "petergyang/no-ai-slop",
+        "mizorewww/laya-mlx",
+        "YaoFANGUK/video-subtitle-remover",
+        "midudev/libros-programacion-gratis",
+        "nomcopter/react-mosaic",
+        "dimensionalOS/dimos",
+        "igorescobar/jQuery-Mask-Plugin",
+        "google-antigravity/antigravity-sdk-python",
+        "agentscope-ai/ReMe",
+        "AgnesAI-Labs/agnes-harness",
+        "nixzhu/dev-blog",
+        "0xsyr0/OSCP",
+        "ui-layouts/uilayouts",
+        "andreknieriem/open-headunit",
+        "kth-competitive-programming/kactl",
+        "FB208/OpenBidKit_Yibiao",
+        "Armur-Ai/Pentest-Swarm-AI",
+        "coddingtonbear/obsidian-local-rest-api",
+        "Niko1221/Strata",
+        "microsoft/FreeHand",
+        "mflux-community/mflux",
+        "Exorust/TorchLeet",
+        "2ship2harkinian/2ship2harkinian",
+        "aunetx/blur-my-shell"
+      ]
+    },
+    "8I3aGR7YE-k": {
+      "title": "FluxDown - GitHub Trending Today",
+      "published": "2026-12-08T17:00:06+00:00",
+      "channel": "GitHub Trending Digest (@GitHubTrendingDigest)",
+      "processed_at": "2026-12-09T12:32:04.836143+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/8I3aGR7YE-k.md",
+      "auto_repos": [
+        "zerx-lab/FluxDown"
+      ]
+    },
+    "Om5XEs6i6rI": {
+      "title": "Page not found \u00b7 GitHub \u00b7 GitHub - GitHub Trending Today",
+      "published": "2026-12-08T15:00:27+00:00",
+      "channel": "GitHub Trending Digest (@GitHubTrendingDigest)",
+      "processed_at": "2026-12-09T12:32:06.563015+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/Om5XEs6i6rI.md",
+      "auto_repos": [
+        "SamidyFR/monochrome"
+      ]
+    },
+    "9VcHlNOthAI": {
+      "title": "bitchat-android - GitHub Trending Today",
+      "published": "2026-12-08T13:00:07+00:00",
+      "channel": "GitHub Trending Digest (@GitHubTrendingDigest)",
+      "processed_at": "2026-12-09T12:32:07.903013+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/9VcHlNOthAI.md",
+      "auto_repos": [
+        "permissionlesstech/bitchat-android"
+      ]
     }
   }
 }

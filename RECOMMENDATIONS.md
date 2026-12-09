@@ -1,8 +1,8 @@
 # Next New Thing — Repo Recommendations
 
-Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-12-08.
+Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-12-09.
 
-**Totals**: 117 INCLUDE · 442 TRIAL · 1431 SKIP · 74 pending eval
+**Totals**: 117 INCLUDE · 442 TRIAL · 1431 SKIP · 109 pending eval
 
 ## INCLUDE
 
@@ -2566,24 +2566,32 @@ Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-12-08.
 
 - `reports/1Ck0WaDi6vQ.md` — GitHub Trending Today - windmill, MalwareSourceCode, rx & More | #183 (3 unevaled)
 - `reports/2MMC65-cYmk.md` — MalwareSourceCode - GitHub Trending Today (1 unevaled)
+- `reports/8I3aGR7YE-k.md` — FluxDown - GitHub Trending Today (1 unevaled)
+- `reports/9VcHlNOthAI.md` — bitchat-android - GitHub Trending Today (1 unevaled)
 - `reports/9e-R6wRFfrI.md` — tart - GitHub Trending Today (1 unevaled)
 - `reports/AWzzmrCPe-A.md` — Top 10 Repos explained: Archify, Omarchi, OpenMAIC, and more (1 unevaled)
 - `reports/CWYTiYLCDx4.md` — GitHub Trending Today - HAMi, gpt4o-image-prompts, OpenLineage & More | #181 (25 unevaled)
 - `reports/ERFoCtECkfQ.md` — SkillEvaluator - GitHub Trending Today (1 unevaled)
 - `reports/EzkR9kgjabc.md` — GitHub Trending Today - gravitino, gpui, monero-gui & More | #184 (1 unevaled)
 - `reports/F-_q6VIHMS8.md` — How to have Claude run your company (2 unevaled)
+- `reports/Hzx5FVnGq0c.md` — video-subtitle-remover - GitHub Trending Today (1 unevaled)
 - `reports/JO7ACa4eGYg.md` — rust-anything - GitHub Trending Today (1 unevaled)
 - `reports/KFmAb60PLwE.md` — flowbite - GitHub Trending Today (1 unevaled)
 - `reports/LNSAZpRV9Ns.md` — windmill - GitHub Trending Today (1 unevaled)
 - `reports/LNegEe--_oA.md` — video_vip - GitHub Trending Today (1 unevaled)
+- `reports/NPpauGVSdVg.md` — Atlas  — Find Out Which AI Agent Broke Your Code (1 unevaled)
 - `reports/QhoQ9S9cUKI.md` — Ruflo —  Turn Claude Code Into a Whole AI Dev Team (1 unevaled)
 - `reports/TGIcQrdjiwI.md` — fiora - GitHub Trending Today (1 unevaled)
 - `reports/Ugx44MYyZ44.md` — GitHub Trending Today - linuxpdf, ableton-mcp, DiffSinger & More | #175 (25 unevaled)
 - `reports/UvB2XpnCzUI.md` — leak-check - GitHub Trending Today (1 unevaled)
 - `reports/eAQ2sDyVHTE.md` — dsh-market - GitHub Trending Today (1 unevaled)
+- `reports/g019p6TKQEk.md` — Playbook: Profit from Open Source (4 unevaled)
+- `reports/hjjDyRagVzQ.md` — Strata - GitHub Trending Today (1 unevaled)
 - `reports/lDRE5EtY2hs.md` — snow-shot - GitHub Trending Today (1 unevaled)
 - `reports/oFNw3cOGRUg.md` — forma - GitHub Trending Today (1 unevaled)
 - `reports/qF9BcF-4S3c.md` — Several-Coding-Patterns-for-Solving-Data-Structures-and-Algorithms-Problems-during-Interviews - GitH (1 unevaled)
 - `reports/tUDMRFyo3js.md` — musicdl - GitHub Trending Today (1 unevaled)
+- `reports/txPhteoDQJU.md` — no-ai-slop - GitHub Trending Today (1 unevaled)
 - `reports/xQq-l6MkUcs.md` — awesome-developer-streams - GitHub Trending Today (1 unevaled)
 - `reports/yCBeC1q9j28.md` — misterdownloadmanager - GitHub Trending Today (1 unevaled)
+- `reports/yognjGAgsDQ.md` — GitHub Trending Today - firefox, video-subtitle-remover, FreeHand & More | #186 (25 unevaled)
