@@ -1,229 +1,252 @@
 #!/usr/bin/env python3
-"""Regenerate RECOMMENDATIONS.md index from per-video eval reports.
+"""Regenerate RECOMMENDATIONS.md from per-video eval reports.
 
-Parses reports/*.md (skipping digest-*), extracts per-repo verdicts from
-all eval formats found in the reports (### sections with Recommendation /
-Verdict lines, and bullet items with inline or Verdict verdicts), and
-writes a linked index with GitHub repo links, report paths, and YouTube
-video links. Rerun after each eval batch.
+The reports accumulated several verdict formats over time.  This parser is
+deliberately evidence-preserving: it records every explicit
+INCLUDE/TRIAL/SKIP verdict it can tie to an owner/repo, deduplicates repeated
+eval blocks to one report/repo/verdict entry, and flags repos that also
+received a different verdict instead of silently picking a winner.
+
+Per-video reports are the source of truth.  Digests summarize those reports
+and are not re-parsed, which also keeps the watcher's own transcript
+dependency out of the featured-repo index (see AGENTS.md, 2026-10-26).
+Pending means an auto-extracted repo with no explicit verdict in its report.
 """
+import json
 import re
 import sys
+from collections import Counter, defaultdict
+from datetime import date
 from pathlib import Path
 
 SKILL = Path(__file__).resolve().parent.parent
 REPORTS = SKILL / "reports"
 OUT = SKILL / "RECOMMENDATIONS.md"
-CHANNEL = "UCNZEktrsM5oJZ-MK4jKPMOQ"
+STATE = SKILL / "state.json"
 
 VERDICTS = ("INCLUDE", "TRIAL", "SKIP")
-V = r"(INCLUDE|TRIAL|SKIP|N/A-repo)"
+REPO = r"[A-Za-z0-9](?:[A-Za-z0-9_.-]*[A-Za-z0-9_-])?/[A-Za-z0-9_.-]+"
+# A transcript-error artifact / the watcher's dependency, never a featured
+# repo merely because a digest or error body mentions it.
+EXCLUDED = {"jdepoix/youtube-transcript-api", "owner/repo"}
+
+LABEL = re.compile(
+    r"\b(?:Recommendation|Verdict|Fit)(?:\s*\(episode\))?"
+    r"(?:\*\*)?\s*:\s*(?:\*\*\s*)*(INCLUDE|TRIAL|SKIP)\b"
+)
+INLINE = re.compile(r"(?:—|–|->|→)\s*(?:\*\*)?\s*(INCLUDE|TRIAL|SKIP)\b")
+TEMPLATE = "INCLUDE (install/adapt now) / TRIAL"
 
 
-def _find_verdict(blob: str):
-    m = re.search(rf"Recommendation:\s*\**\s*{V}\b", blob)
-    if m:
-        return m.group(1)
-    m = re.search(rf"\*\*Recommendation:\s*\**\s*{V}\b", blob)
-    if m:
-        return m.group(1)
-    m = re.search(rf"\*\*Verdict:\*{{0,2}}\s*{V}\b", blob)
-    if m:
-        return m.group(1)
-    m = re.search(rf"^\s*-?\s*Recommendation:\s*\**\s*{V}\b", blob, re.M)
-    if m:
-        return m.group(1)
+def _clean(repo):
+    return repo.rstrip(".,):;*`").removesuffix(".git")
+
+
+def _repo_in(text):
+    match = re.search(r"github\.com/(" + REPO + r")", text)
+    if match:
+        return _clean(match.group(1))
+    for pattern in (r"\*\*(" + REPO + r")\*\*", r"`(" + REPO + r")`",
+                    r"\[(" + REPO + r")\]"):
+        match = re.search(pattern, text)
+        if match:
+            return _clean(match.group(1))
     return None
 
 
-def _inline_verdict(rest: str):
-    m = re.search(rf"(?:—|->|→)\s*\**\s*{V}\b", rest)
-    return m.group(1) if m else None
+def _candidate(line):
+    """Repo named structurally by a heading or at the start of a bullet.
+
+    URLs buried in Functionality prose are intentionally not candidates:
+    they are often alternatives or forks, not the repo being evaluated.
+    """
+    line = line.strip()
+    if re.match(r"^#{2,4}\s+", line):
+        repo = _repo_in(line)
+        if repo:
+            return repo
+        match = re.search(r"^#{2,4}\s+(?:\d+[.)]\s*)?(" + REPO + r")\b", line)
+        return _clean(match.group(1)) if match else None
+    match = re.match(
+        r"^(?:(?:[-*]|\d+[.)])\s+)?(?:\*\*(" + REPO + r")\*\*|\[("
+        + REPO + r")\]|`(" + REPO + r")`)", line)
+    if match:
+        return _clean(next(group for group in match.groups() if group))
+    return None
 
 
-def _clean_name(raw: str) -> str:
-    name = re.sub(r"\*{1,2}", "", raw).strip()
-    name = re.sub(r"^\d+\.\s*", "", name)
-    if " — " in name:
-        name = name.split(" — ")[0].strip()
-    return name.strip()
-
-
-def _gh_url(text: str):
-    m = re.search(r"https://github\.com/[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", text)
-    return m.group(0).rstrip(".,)") if m else None
-
-
-def _desc(blob: str) -> str:
-    for ln in blob.split("\n"):
-        ln = ln.strip().lstrip("-").strip()
-        if not ln:
+def _auto_repos(lines):
+    """Auto-extracted repos and their one-line descriptions, by lower name."""
+    repos = {}
+    in_block = False
+    current = None
+    for line in lines:
+        if re.match(r"^## Auto-extracted repos\s*$", line):
+            in_block, current = True, None
             continue
-        if ln.startswith("**Functionality:**"):
-            return ln.replace("**Functionality:**", "").strip()
-        if not ln.startswith(("*", "!", "#")):
-            return ln
-    return ""
-
-
-def _add(items, name, verdict, url, desc):
-    key = name.lower()
-    existing = items.get(key)
-    if existing:
-        if (not existing.get("url")) and url:
-            existing["url"] = url
-        if existing["verdict"] == "PENDING" and verdict != "PENDING":
-            existing["verdict"] = verdict
-        return
-    items[key] = {"name": name, "verdict": verdict or "PENDING",
-                  "url": url or "", "desc": desc[:140]}
-
-
-def parse_report(path: Path):
-    text = path.read_text(errors="replace")
-    m = re.match(r"#\s*(.+)", text)
-    title = m.group(1).strip() if m else path.stem
-    title = re.sub(r"^New:\s*", "", title)
-
-    items = {}
-
-    # --- ### section-based items (### name — https://github.com/...) ---
-    for sec in re.split(r"\n###\s+", text)[1:]:
-        lines = sec.split("\n")
-        name = _clean_name(lines[0].strip())
-        if not name or name.startswith(("http", "!")):
+        if in_block and re.match(r"^## ", line):
+            in_block, current = False, None
             continue
-        blob = re.split(r"(?m)^## ", "\n".join(lines[1:]))[0]
-        header = lines[0].strip()
-        verdict = _find_verdict(blob) or _inline_verdict(header)
-        if verdict == "N/A-repo" or "N/A-repo" in header or name.endswith(":") or name == "owner/repo" or name.startswith(("N/A", "Not identified")):
+        if not in_block:
             continue
-        _add(items, name, verdict, _gh_url(lines[0]) or _gh_url("\n".join(blob.split("\n")[:4])), _desc(blob))
+        if re.match(r"^- \*\*", line):
+            repo = _candidate(line)
+            current = repo.lower() if repo else None
+            if repo and current not in EXCLUDED:
+                repos.setdefault(current, {"name": repo, "desc": ""})
+            else:
+                current = None
+        elif current and not repos[current]["desc"]:
+            desc = line.strip().lstrip("-").strip()
+            if desc and not desc.startswith("http"):
+                repos[current]["desc"] = desc[:180]
+    return repos
 
-    # --- bullet-based items inside "## Eval" sections ---
-    for eval_block in re.split(r"(?m)^## Eval\s*$", text)[1:]:
-        eval_block = re.split(r"(?m)^## ", eval_block)[0]
-        parts = re.split(r"(?m)^- \*\*((?!(?:Functionality|Fit|Verdict|Signals|Recommendation|Note|Notes|Why|Desc|Description|Reason)\b)[^*\n]+?)\*\*(.*)$", eval_block)
-        # parts: [pre, name1, rest1, blob1, name2, rest2, blob2, ...]
-        LABELS = ("Functionality:", "Fit:", "Verdict:", "Signals:", "Recommendation:", "Why:")
-        cur = None
-        for i in range(1, len(parts) - 2, 3):
-            name_raw, rest, blob = parts[i], parts[i + 1], parts[i + 2]
-            name = _clean_name(name_raw)
-            if not name:
-                continue
-            if name.endswith(tuple(LABELS)) and cur is not None:
-                cur[2] += name_raw + rest + blob + "\n"
-                continue
-            cur = [name, rest, blob]
-            verdict = _inline_verdict(rest) or _find_verdict(rest) or _find_verdict(blob)
-            if verdict == "N/A-repo":
-                _add(items, name, verdict, _gh_url(rest) or _gh_url(blob), _desc(blob))
-                continue
-            url = _gh_url(rest) or _gh_url(blob)
-            if "/" not in name and not url and not verdict:
-                continue
-            _add(items, name, verdict, url, _desc(blob))
 
-    # Older reports place one repository per bold bullet directly in Agent eval.
-    agent_eval = text.split("## Agent eval", 1)[1] if "## Agent eval" in text else ""
-    agent_eval = re.split(r"(?m)^## ", agent_eval)[0]
-    parts = re.split(r"(?m)^- \*\*((?!(?:Functionality|Fit|Verdict|Signals|Recommendation|Note|Notes|Why|Desc|Description|Reason)\b)[^*\n]+?)\*\*(.*)$", agent_eval)
-    for i in range(1, len(parts) - 2, 3):
-        name_raw, rest, blob = parts[i], parts[i + 1], parts[i + 2]
-        name = _clean_name(name_raw)
-        verdict = _inline_verdict(rest) or _find_verdict(rest) or _find_verdict(blob)
-        if verdict == "N/A-repo":
-            _add(items, name, verdict, _gh_url(rest) or _gh_url(blob), _desc(blob))
+def parse_text(text, vid, title=""):
+    lines = text.splitlines()
+    if not title:
+        match = re.search(r"(?m)^#\s*(.+)", text)
+        title = re.sub(r"^New:\s*", "", match.group(1).strip()) if match else vid
+    autos = _auto_repos(lines)
+    found = {}  # (repo lower, verdict) -> entry; repeated blocks collapse
+
+    def add(repo, verdict, line_no):
+        if not repo or repo.lower() in EXCLUDED:
+            return
+        key = (repo.lower(), verdict)
+        if key not in found:
+            found[key] = {
+                "name": autos.get(repo.lower(), {}).get("name", repo),
+                "verdict": verdict,
+                "url": f"https://github.com/{repo}",
+                "desc": autos.get(repo.lower(), {}).get("desc", ""),
+                "line": line_no,
+            }
+
+    i = 0
+    while i < len(lines):
+        line = lines[i]
+        if TEMPLATE in line:
+            i += 1
             continue
-        url = _gh_url(rest) or _gh_url(blob)
-        if name and ("/" in name or url or verdict):
-            _add(items, name, verdict, url, _desc(blob))
-
-    auto_block = ""
-    if "## Auto-extracted repos" in text:
-        auto_block = text.split("## Auto-extracted repos", 1)[1].split("## Agent eval", 1)[0]
-    for match in re.finditer(r"(?m)^- \*\*([^*]+)\*\*[^\n]*\n((?:[ \t]+- [^\n]*\n?)*)", auto_block):
-        name = _clean_name(match.group(1))
-        blob = match.group(0)
-        url = _gh_url(blob)
-        if not url and re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", name):
-            url = f"https://github.com/{name}"
-        if any((url and item.get("url") == url) or item["name"].lower() == name.lower() for item in items.values()):
+        grouped = re.match(r"^#{2,4}\s+(INCLUDE|TRIAL|SKIP)\s*$", line.strip())
+        if grouped:
+            j = i + 1
+            while j < len(lines) and not re.match(r"^#{2,4}\s+", lines[j]):
+                add(_candidate(lines[j]), grouped.group(1), j + 1)
+                j += 1
+            i = j
             continue
-        _add(items, name, None, url, _desc(blob))
 
-    repos = [x for x in items.values() if x["verdict"] != "N/A-repo" and not x["name"].startswith(("N/A", "Not identified"))]
-    pending = any(x["verdict"] == "PENDING" for x in repos)
-    return {"vid": path.stem, "title": title, "repos": repos, "pending": pending}
+        label = LABEL.search(line)
+        if label:
+            verdict = label.group(1)
+            repo = _candidate(line) or _repo_in(line.split(verdict, 1)[0])
+            if not repo:
+                # Verdict lines normally sit under their repo heading/bullet.
+                # Sixty lines also covers single-repo reports whose eval
+                # follows the auto-extracted block and template comment.
+                for j in range(i - 1, max(-1, i - 60), -1):
+                    repo = _candidate(lines[j])
+                    if repo:
+                        break
+            add(repo, verdict, i + 1)
+        elif re.match(r"^\s*(?:[-*]|\d+[.)]|#{2,4})\s+", line):
+            inline = INLINE.search(line)
+            if inline:
+                # Inline verdicts must name their own repo.  Otherwise a
+                # no-repo product bullet ending "-> SKIP" would inherit
+                # whichever repo happened to precede it.
+                add(_candidate(line), inline.group(1), i + 1)
+        i += 1
+
+    evaluated = {repo for repo, _ in found}
+    pending = [autos[key] for key in sorted(autos) if key not in evaluated]
+    return {"vid": vid, "title": title, "repos": list(found.values()),
+            "pending_repos": pending}
+
+
+def parse_report(path, title=""):
+    return parse_text(path.read_text(errors="replace"), path.stem, title)
 
 
 def main():
+    state = {}
+    if STATE.exists():
+        try:
+            state = json.loads(STATE.read_text()).get("processed", {})
+        except (ValueError, OSError):
+            state = {}
     rows = []
-    for p in sorted(REPORTS.glob("*.md")):
-        if p.stem.startswith("digest-"):
+    for path in sorted(REPORTS.glob("*.md")):
+        if path.stem.startswith("digest-"):
             continue
-        rows.append(parse_report(p))
+        rows.append(parse_report(path, state.get(path.stem, {}).get("title", "")))
 
-    counts = {"INCLUDE": 0, "TRIAL": 0, "SKIP": 0, "PENDING": 0}
-    for r in rows:
-        for repo in r["repos"]:
-            counts[repo["verdict"]] = counts.get(repo["verdict"], 0) + 1
+    counts = Counter(repo["verdict"] for row in rows for repo in row["repos"])
+    pending_count = sum(len(row["pending_repos"]) for row in rows)
+    unique = {v: len({r["name"].lower() for row in rows for r in row["repos"]
+                       if r["verdict"] == v}) for v in VERDICTS}
+    verdicts_by_repo = defaultdict(set)
+    for row in rows:
+        for repo in row["repos"]:
+            verdicts_by_repo[repo["name"].lower()].add(repo["verdict"])
 
-    def item_line(r, repo):
-        name = repo["name"]
-        url = repo["url"]
-        report = f"reports/{r['vid']}.md"
-        video = f"https://youtu.be/{r['vid']}"
-        label = f"**[{name}]({url})**" if url else f"**{name}**"
-        return (f"- {label} — {repo['desc']}\n"
-                f"  - Report: `{report}` · Video: {video} · *{r['title']}*")
+    def conflict(repo):
+        others = sorted(verdicts_by_repo[repo["name"].lower()] - {repo["verdict"]})
+        return f" · also {', '.join(others)} elsewhere" if others else ""
 
     lines = [
         "# Next New Thing — Repo Recommendations",
         "",
-        f"Auto-generated from `reports/` by `scripts/summary.py`. Last run: {__import__('datetime').date.today().isoformat()}.",
+        f"Auto-generated from `reports/` by `scripts/summary.py`. Last run: {date.today().isoformat()}.",
         "",
-        f"**Totals**: {counts['INCLUDE']} INCLUDE · {counts['TRIAL']} TRIAL · {counts['SKIP']} SKIP · {counts['PENDING']} pending eval",
+        f"**Totals**: {counts['INCLUDE']} INCLUDE · {counts['TRIAL']} TRIAL · "
+        f"{counts['SKIP']} SKIP · {pending_count} pending eval",
+        "",
+        "Totals are report/repo/verdict entries from "
+        f"{len(rows)} per-video reports; repeated eval blocks are deduplicated. "
+        f"Unique repos: {unique['INCLUDE']} INCLUDE · {unique['TRIAL']} TRIAL · "
+        f"{unique['SKIP']} SKIP. A repo can appear under more than one verdict "
+        "when reports disagreed; those entries are flagged. Digests are "
+        "summaries, not a second source of truth. Pending means auto-extracted "
+        "with no explicit verdict in that report.",
         "",
     ]
-    for verdict in ("INCLUDE", "TRIAL"):
-        lines.append(f"## {verdict}")
-        lines.append("")
-        any_row = False
-        for r in rows:
-            for repo in r["repos"]:
-                if repo["verdict"] != verdict:
-                    continue
-                any_row = True
-                lines.append(item_line(r, repo))
-        if not any_row:
+
+    for verdict in VERDICTS:
+        lines += [f"## {verdict}", ""]
+        entries = [(repo, row) for row in rows for repo in row["repos"]
+                   if repo["verdict"] == verdict]
+        entries.sort(key=lambda item: (item[0]["name"].lower(), item[1]["vid"]))
+        if not entries:
             lines.append("_(none)_")
+        for repo, row in entries:
+            desc = f" — {repo['desc']}" if repo["desc"] else ""
+            lines.append(f"- [{repo['name']}]({repo['url']}){desc}{conflict(repo)}")
+            lines.append(
+                f"  - Report: `reports/{row['vid']}.md` · "
+                f"Video: https://youtu.be/{row['vid']} · *{row['title']}*")
         lines.append("")
 
-    lines.append("## SKIP")
+    lines += ["## Pending eval", ""]
+    pending_rows = [row for row in rows if row["pending_repos"]]
+    if not pending_rows:
+        lines.append("_(none)_")
+    for row in pending_rows:
+        names = ", ".join(
+            f"[{repo['name']}](https://github.com/{repo['name']})"
+            for repo in row["pending_repos"])
+        lines.append(
+            f"- `reports/{row['vid']}.md` — {row['title']} "
+            f"({len(row['pending_repos'])} unevaled): {names}")
     lines.append("")
-    for r in rows:
-        for repo in r["repos"]:
-            if repo["verdict"] != "SKIP":
-                continue
-            name = repo["name"]
-            url = repo["url"]
-            label = f"[{name}]({url})" if url else name
-            lines.append(f"- {label} — `reports/{r['vid']}.md`")
-    lines.append("")
-
-    pend = [r for r in rows if r["pending"] or any(x["verdict"] == "PENDING" for x in r["repos"])]
-    if pend:
-        lines.append("## Pending eval")
-        lines.append("")
-        for r in pend:
-            np = sum(1 for x in r["repos"] if x["verdict"] == "PENDING")
-            lines.append(f"- `reports/{r['vid']}.md` — {r['title']} ({np} unevaled)")
-        lines.append("")
 
     OUT.write_text("\n".join(lines))
-    print(f"Wrote {OUT} — {len(rows)} videos, INCLUDE={counts['INCLUDE']} TRIAL={counts['TRIAL']} SKIP={counts['SKIP']} PENDING={counts['PENDING']}")
+    print(f"Wrote {OUT} — {len(rows)} videos, INCLUDE={counts['INCLUDE']} "
+          f"TRIAL={counts['TRIAL']} SKIP={counts['SKIP']} PENDING={pending_count} "
+          f"(unique INCLUDE={unique['INCLUDE']} TRIAL={unique['TRIAL']} SKIP={unique['SKIP']})")
     return 0
 
 
