@@ -1,13 +1,15 @@
 # Next New Thing — Repo Recommendations
 
-Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-12-11.
+Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-12-12.
 
-**Totals**: 157 INCLUDE · 532 TRIAL · 1489 SKIP · 48 pending eval
+**Totals**: 167 INCLUDE · 545 TRIAL · 1508 SKIP · 48 pending eval
 
-Totals are report/repo/verdict entries from 309 per-video reports; repeated eval blocks are deduplicated. Unique repos: 122 INCLUDE · 429 TRIAL · 1319 SKIP. A repo can appear under more than one verdict when reports disagreed; those entries are flagged. Digests are summaries, not a second source of truth. Pending means auto-extracted with no explicit verdict in that report.
+Totals are report/repo/verdict entries from 314 per-video reports; repeated eval blocks are deduplicated. Unique repos: 128 INCLUDE · 442 TRIAL · 1336 SKIP. A repo can appear under more than one verdict when reports disagreed; those entries are flagged. Digests are summaries, not a second source of truth. Pending means auto-extracted with no explicit verdict in that report.
 
 ## INCLUDE
 
+- [54yyyu/zotero-mcp](https://github.com/54yyyu/zotero-mcp) — Zotero MCP: Connects your Zotero research library with Claude and other AI assistants via the Model Context Protocol to discuss papers, get summaries, analyze citations, and more.
+  - Report: `reports/J8fZ_pF-ZQE.md` · Video: https://youtu.be/J8fZ_pF-ZQE · *GitHub Trending Today - zotero-mcp, RT-DETR, workers-sdk & More | #187*
 - [Aaryan1524/Visualize](https://github.com/Aaryan1524/Visualize) — An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts a
   - Report: `reports/i8VAbArMi8Y.md` · Video: https://youtu.be/i8VAbArMi8Y · *GitHub Trending Today #64: Visualize, Game-Anything, mimvox, OpenUU, formal-papers, sleepytoken*
 - [affaan-m/ECC](https://github.com/affaan-m/ECC) — The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. · also TRIAL elsewhere
@@ -44,7 +46,7 @@ Totals are report/repo/verdict entries from 309 per-video reports; repeated eval
   - Report: `reports/Z0xEtyaEg24.md` · Video: https://youtu.be/Z0xEtyaEg24 · *GitHub Trending Weekly #61: deslop-please, vorssaint-utils, RainGen-RainGenerator, xnulinux, cookout*
 - [baidu/Unlimited-SVG](https://github.com/baidu/Unlimited-SVG) — Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything
   - Report: `reports/9aQR0JD-lVA.md` · Video: https://youtu.be/9aQR0JD-lVA · *GitHub Trending Today #63: Editroom, h3-ncnn-vulkan, vsrustium, anymachine, forma, Unlimited-SVG*
-- [berzerk0/Probable-Wordlists](https://github.com/berzerk0/Probable-Wordlists) · also TRIAL elsewhere
+- [berzerk0/Probable-Wordlists](https://github.com/berzerk0/Probable-Wordlists) · also SKIP, TRIAL elsewhere
   - Report: `reports/bqkuj5Cl8Us.md` · Video: https://youtu.be/bqkuj5Cl8Us · *Probable-Wordlists - GitHub Trending Today*
 - [bnb/awesome-developer-streams](https://github.com/bnb/awesome-developer-streams) — 👩🏿‍💻👨🏾‍💻👩🏼‍💻👨🏽‍💻👩🏻‍💻 Awesome Developers, Streaming
   - Report: `reports/PdtsQzwJCFU.md` · Video: https://youtu.be/PdtsQzwJCFU · *GitHub Trending Today - obsidian-copilot, tart, AutoRAG, BeamNG.Earth & More | #177*
@@ -62,6 +64,8 @@ Totals are report/repo/verdict entries from 309 per-video reports; repeated eval
   - Report: `reports/BSC4q8fiGGQ.md` · Video: https://youtu.be/BSC4q8fiGGQ · *ebpf - GitHub Trending Today*
 - [cipher387/API-s-for-OSINT](https://github.com/cipher387/API-s-for-OSINT) — List of API's for gathering information about phone numbers, addresses, domains etc
   - Report: `reports/CWYTiYLCDx4.md` · Video: https://youtu.be/CWYTiYLCDx4 · *GitHub Trending Today - HAMi, gpt4o-image-prompts, OpenLineage & More | #181*
+- [cloudflare/workers-sdk](https://github.com/cloudflare/workers-sdk) — ⛅️ Home to Wrangler, the CLI for Cloudflare Workers®
+  - Report: `reports/J8fZ_pF-ZQE.md` · Video: https://youtu.be/J8fZ_pF-ZQE · *GitHub Trending Today - zotero-mcp, RT-DETR, workers-sdk & More | #187*
 - [coollabsio/coolify](https://github.com/coollabsio/coolify) — An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services  · also SKIP, TRIAL elsewhere
   - Report: `reports/qM7dlXtgZwU.md` · Video: https://youtu.be/qM7dlXtgZwU · *Open Source: Adobe, browser gets past blocks, Apple’s design style, and more*
 - [daijro/camoufox](https://github.com/daijro/camoufox) — 🦊 Anti-detect browser · also TRIAL elsewhere
@@ -144,6 +148,8 @@ Totals are report/repo/verdict entries from 309 per-video reports; repeated eval
   - Report: `reports/Gtfxe_hFDs4.md` · Video: https://youtu.be/Gtfxe_hFDs4 · *Claude turns artifacts into apps, Gemini computer use, OpenAI will pay you*
 - [imskyleen/animate-ui](https://github.com/imskyleen/animate-ui) — Fully animated, open-source component distribution built with React, TypeScript, Tailwind CSS, Motion, and Shadcn CLI. Browse a list of components you can install, modify, and use 
   - Report: `reports/CWYTiYLCDx4.md` · Video: https://youtu.be/CWYTiYLCDx4 · *GitHub Trending Today - HAMi, gpt4o-image-prompts, OpenLineage & More | #181*
+- [Infisical/infisical](https://github.com/Infisical/infisical) — Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
+  - Report: `reports/bDYtjHJbGGo.md` · Video: https://youtu.be/bDYtjHJbGGo · *Easy local AI on any computer*
 - [INK-Q/agy-fast](https://github.com/INK-Q/agy-fast) — Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or di · also TRIAL elsewhere
   - Report: `reports/L5yuFZNE1aU.md` · Video: https://youtu.be/L5yuFZNE1aU · *GitHub Trending monthly #13（2026.11）*
 - [INK-Q/agy-fast](https://github.com/INK-Q/agy-fast) · also TRIAL elsewhere
@@ -156,6 +162,10 @@ Totals are report/repo/verdict entries from 309 per-video reports; repeated eval
   - Report: `reports/9aQR0JD-lVA.md` · Video: https://youtu.be/9aQR0JD-lVA · *GitHub Trending Today #63: Editroom, h3-ncnn-vulkan, vsrustium, anymachine, forma, Unlimited-SVG*
 - [libracoder/kiri](https://github.com/libracoder/kiri) — A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative · also SKIP elsewhere
   - Report: `reports/L5yuFZNE1aU.md` · Video: https://youtu.be/L5yuFZNE1aU · *GitHub Trending monthly #13（2026.11）*
+- [lidge-jun/opencodex](https://github.com/lidge-jun/opencodex) — Universal provider proxy for OpenAI Codex & Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama…) with Codex CLI, App, SDK, and Claude Code · also TRIAL elsewhere
+  - Report: `reports/J8fZ_pF-ZQE.md` · Video: https://youtu.be/J8fZ_pF-ZQE · *GitHub Trending Today - zotero-mcp, RT-DETR, workers-sdk & More | #187*
+- [lidge-jun/opencodex](https://github.com/lidge-jun/opencodex) — Universal provider proxy for OpenAI Codex & Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama…) with Codex CLI, App, SDK, and Claude Code · also TRIAL elsewhere
+  - Report: `reports/k22Lv-DO8lQ.md` · Video: https://youtu.be/k22Lv-DO8lQ · *opencodex - GitHub Trending Today*
 - [lukendeasy/open-diagram](https://github.com/lukendeasy/open-diagram) — Python building blocks for dense architecture diagrams that check their own layout
   - Report: `reports/Z0xEtyaEg24.md` · Video: https://youtu.be/Z0xEtyaEg24 · *GitHub Trending Weekly #61: deslop-please, vorssaint-utils, RainGen-RainGenerator, xnulinux, cookout*
 - [Marker-Inc-Korea/AutoRAG](https://github.com/Marker-Inc-Korea/AutoRAG) — Your Personal Librarian Agent. Ask anything on your computer, organize files, remember important info and files.
@@ -194,9 +204,9 @@ Totals are report/repo/verdict entries from 309 per-video reports; repeated eval
   - Report: `reports/LNfNSnFnFJo.md` · Video: https://youtu.be/LNfNSnFnFJo · *GitHub Trending Today #62: WinRust, openset-llm, opengame, agy-fast, clipy, tdl-next, kido, swarm*
 - [nightly-labs/openbot](https://github.com/nightly-labs/openbot) — A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent c · also TRIAL elsewhere
   - Report: `reports/MUsKsEQMz94.md` · Video: https://youtu.be/MUsKsEQMz94 · *GitHub Trending Today - apkstart, openbot, twikit, SkillEvaluator & More | #182*
-- [Niko1221/Strata](https://github.com/Niko1221/Strata) — Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware. · also SKIP elsewhere
+- [Niko1221/Strata](https://github.com/Niko1221/Strata) — Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware. · also SKIP, TRIAL elsewhere
   - Report: `reports/hjjDyRagVzQ.md` · Video: https://youtu.be/hjjDyRagVzQ · *Strata - GitHub Trending Today*
-- [Niko1221/Strata](https://github.com/Niko1221/Strata) — Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware. · also SKIP elsewhere
+- [Niko1221/Strata](https://github.com/Niko1221/Strata) — Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware. · also SKIP, TRIAL elsewhere
   - Report: `reports/yognjGAgsDQ.md` · Video: https://youtu.be/yognjGAgsDQ · *GitHub Trending Today - firefox, video-subtitle-remover, FreeHand & More | #186*
 - [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) · also SKIP, TRIAL elsewhere
   - Report: `reports/WJv6a2R7HDg.md` · Video: https://youtu.be/WJv6a2R7HDg · *I Watched Hours of Fable 5.2 Demos. Here's What's Actually Useful.*
@@ -259,6 +269,10 @@ Totals are report/repo/verdict entries from 309 per-video reports; repeated eval
 - [stablyai/orca](https://github.com/stablyai/orca) — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. · also SKIP elsewhere
   - Report: `reports/35BfZ2nhPVE.md` · Video: https://youtu.be/35BfZ2nhPVE · *GitHub Trending Today - evidence, Integuru, tdesign, pymobiledevice3 & More | #176*
 - [stablyai/orca](https://github.com/stablyai/orca) — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. · also SKIP elsewhere
+  - Report: `reports/B5tROqRj034.md` · Video: https://youtu.be/B5tROqRj034 · *orca - GitHub Trending Today*
+- [stablyai/orca](https://github.com/stablyai/orca) — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. · also SKIP elsewhere
+  - Report: `reports/J8fZ_pF-ZQE.md` · Video: https://youtu.be/J8fZ_pF-ZQE · *GitHub Trending Today - zotero-mcp, RT-DETR, workers-sdk & More | #187*
+- [stablyai/orca](https://github.com/stablyai/orca) — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. · also SKIP elsewhere
   - Report: `reports/JjXA1CC4fmY.md` · Video: https://youtu.be/JjXA1CC4fmY · *orca - GitHub Trending Today*
 - [stablyai/orca](https://github.com/stablyai/orca) — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. · also SKIP elsewhere
   - Report: `reports/MUsKsEQMz94.md` · Video: https://youtu.be/MUsKsEQMz94 · *GitHub Trending Today - apkstart, openbot, twikit, SkillEvaluator & More | #182*
@@ -278,6 +292,8 @@ Totals are report/repo/verdict entries from 309 per-video reports; repeated eval
   - Report: `reports/oGSShssjn9c.md` · Video: https://youtu.be/oGSShssjn9c · *AI Agents Finally Share One Memory (Claude Mem Explained)*
 - [themesberg/flowbite](https://github.com/themesberg/flowbite) — Open-source UI component library and front-end development framework based on Tailwind CSS
   - Report: `reports/KFmAb60PLwE.md` · Video: https://youtu.be/KFmAb60PLwE · *flowbite - GitHub Trending Today*
+- [thesysdev/openui](https://github.com/thesysdev/openui) — The Open Standard for Generative UI · also TRIAL elsewhere
+  - Report: `reports/bDYtjHJbGGo.md` · Video: https://youtu.be/bDYtjHJbGGo · *Easy local AI on any computer*
 - [tmatens/compose-lint](https://github.com/tmatens/compose-lint) — Security-focused linter for Docker Compose files. Catches dangerous misconfigurations before they reach production. Grounded in OWASP and CIS Docker Benchmark.
   - Report: `reports/0n9wH-crdNg.md` · Video: https://youtu.be/0n9wH-crdNg · *35 Self-hosted Projects on Github: jcorp-nomad, HolyArrs, agentes-chat, SoduWork, PrintGuard, kyoo*
 - [tryatlas/atlas](https://github.com/tryatlas/atlas) · also SKIP elsewhere
@@ -305,7 +321,11 @@ Totals are report/repo/verdict entries from 309 per-video reports; repeated eval
 - [vi3k6i5/flashtext](https://github.com/vi3k6i5/flashtext) — Extract Keywords from sentence or Replace keywords in sentences. · also SKIP elsewhere
   - Report: `reports/28gGnfuX9Mk.md` · Video: https://youtu.be/28gGnfuX9Mk · *flashtext - GitHub Trending Today*
 - [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) — A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI. · also TRIAL elsewhere
+  - Report: `reports/bDYtjHJbGGo.md` · Video: https://youtu.be/bDYtjHJbGGo · *Easy local AI on any computer*
+- [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) — A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI. · also TRIAL elsewhere
   - Report: `reports/qM7dlXtgZwU.md` · Video: https://youtu.be/qM7dlXtgZwU · *Open Source: Adobe, browser gets past blocks, Apple’s design style, and more*
+- [vshulcz/deja-vu](https://github.com/vshulcz/deja-vu) — Zero-cloud local memory for 53 coding agents. Indexes session logs on disk, 590-token MCP schema, sub-ms search.
+  - Report: `reports/bDYtjHJbGGo.md` · Video: https://youtu.be/bDYtjHJbGGo · *Easy local AI on any computer*
 - [w01fb0ss/PiBot](https://github.com/w01fb0ss/PiBot) — Tell Pi what you need: a local-first AI agent team works on your own computer (macOS, Windows, Linux) and asks before anything risky, even from your phone. Group chats, Claude Code
   - Report: `reports/0n9wH-crdNg.md` · Video: https://youtu.be/0n9wH-crdNg · *35 Self-hosted Projects on Github: jcorp-nomad, HolyArrs, agentes-chat, SoduWork, PrintGuard, kyoo*
 - [weightspacelabs/theta](https://github.com/weightspacelabs/theta) — Theta - a foundation model of neural networks
@@ -403,6 +423,8 @@ Totals are report/repo/verdict entries from 309 per-video reports; repeated eval
   - Report: `reports/Oaq2w0wAZbc.md` · Video: https://youtu.be/Oaq2w0wAZbc · *GitHub Trending Today - FluidVoice, GLM-5, Qwen3-ASR & More | #140*
 - [amzxyz/rime-wanxiang](https://github.com/amzxyz/rime-wanxiang) — 「万象拼音」：把算法留在幕后，把纯粹还给指尖，用更优质的数据，接管你的候选。 · also SKIP elsewhere
   - Report: `reports/TrRAZO0r1Xc.md` · Video: https://youtu.be/TrRAZO0r1Xc · *rime-wanxiang - GitHub Trending Today*
+- [andrewyng/openworker](https://github.com/andrewyng/openworker) — (no description)
+  - Report: `reports/bDYtjHJbGGo.md` · Video: https://youtu.be/bDYtjHJbGGo · *Easy local AI on any computer*
 - [andylizf/open-daytona](https://github.com/andylizf/open-daytona) — Self-hosted sandboxes for agent RL on Slurm clusters: rootless gVisor, no Docker, no root, driven by the unmodified Daytona Python SDK.
   - Report: `reports/OQSoyClWaAs.md` · Video: https://youtu.be/OQSoyClWaAs · *GitHub Trending Weekly #63: keystone, scarlet, tui, vibeOS, Lyra, pixelcore, weavon, gora, walle*
 - [anefzaoui/misterdownloadmanager](https://github.com/anefzaoui/misterdownloadmanager) — misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux
@@ -479,17 +501,19 @@ Totals are report/repo/verdict entries from 309 per-video reports; repeated eval
   - Report: `reports/20tIkdPmhgQ.md` · Video: https://youtu.be/20tIkdPmhgQ · *GitHub Trending Weekly #57: hop, coop-anything, nectarlink, omnidiff, t3code, blaze, DuoDesk, shim*
 - [baptisteArno/typebot.io](https://github.com/baptisteArno/typebot.io) — 💬 Typebot is a powerful chatbot builder that you can self-host.
   - Report: `reports/kMPyFWFqX5I.md` · Video: https://youtu.be/kMPyFWFqX5I · *9 shocking repos that make money*
+- [beautifulrem/forge-neo-remi](https://github.com/beautifulrem/forge-neo-remi) — A faster, Gradio-free AI image workbench built on Forge Neo with broader model support.
+  - Report: `reports/J8fZ_pF-ZQE.md` · Video: https://youtu.be/J8fZ_pF-ZQE · *GitHub Trending Today - zotero-mcp, RT-DETR, workers-sdk & More | #187*
 - [bentrevett/pytorch-seq2seq](https://github.com/bentrevett/pytorch-seq2seq) — Tutorials on implementing a few sequence-to-sequence (seq2seq) models with PyTorch and TorchText.
   - Report: `reports/DCJXGX-ow9Y.md` · Video: https://youtu.be/DCJXGX-ow9Y · *pytorch-seq2seq - GitHub Trending Today*
 - [bentrevett/pytorch-seq2seq](https://github.com/bentrevett/pytorch-seq2seq) — Tutorials on implementing a few sequence-to-sequence (seq2seq) models with PyTorch and TorchText.
   - Report: `reports/OGkh_9HpYSM.md` · Video: https://youtu.be/OGkh_9HpYSM · *GitHub Trending Today - MangoDisk, dufs, ebpf & More | #179*
 - [bergside/design-md-chrome](https://github.com/bergside/design-md-chrome)
   - Report: `reports/S58ugcLkUlY.md` · Video: https://youtu.be/S58ugcLkUlY · *GitHub Trending Today - Probable-Wordlists, LatentSync, InvenTree & More | #185*
-- [berzerk0/Probable-Wordlists](https://github.com/berzerk0/Probable-Wordlists) — Version 2 is live! Wordlists sorted by probability originally created for password generation and testing - make sure your passwords aren't popular! · also INCLUDE elsewhere
+- [berzerk0/Probable-Wordlists](https://github.com/berzerk0/Probable-Wordlists) — Version 2 is live! Wordlists sorted by probability originally created for password generation and testing - make sure your passwords aren't popular! · also INCLUDE, SKIP elsewhere
   - Report: `reports/Rihiis75YFU.md` · Video: https://youtu.be/Rihiis75YFU · *GitHub Trending Today - solidcraft, SimpMusic, tweakpane & More | #178*
-- [berzerk0/Probable-Wordlists](https://github.com/berzerk0/Probable-Wordlists) · also INCLUDE elsewhere
+- [berzerk0/Probable-Wordlists](https://github.com/berzerk0/Probable-Wordlists) · also INCLUDE, SKIP elsewhere
   - Report: `reports/S58ugcLkUlY.md` · Video: https://youtu.be/S58ugcLkUlY · *GitHub Trending Today - Probable-Wordlists, LatentSync, InvenTree & More | #185*
-- [berzerk0/Probable-Wordlists](https://github.com/berzerk0/Probable-Wordlists) — Version 2 is live! Wordlists sorted by probability originally created for password generation and testing - make sure your passwords aren't popular! · also INCLUDE elsewhere
+- [berzerk0/Probable-Wordlists](https://github.com/berzerk0/Probable-Wordlists) — Version 2 is live! Wordlists sorted by probability originally created for password generation and testing - make sure your passwords aren't popular! · also INCLUDE, SKIP elsewhere
   - Report: `reports/Y37jDRUUHiM.md` · Video: https://youtu.be/Y37jDRUUHiM · *Probable-Wordlists - GitHub Trending Today*
 - [bestruirui/octopus](https://github.com/bestruirui/octopus) — One Hub All LLMs For You | 为个人打造的 LLM API 聚合网关
   - Report: `reports/Oaq2w0wAZbc.md` · Video: https://youtu.be/Oaq2w0wAZbc · *GitHub Trending Today - FluidVoice, GLM-5, Qwen3-ASR & More | #140*
@@ -559,6 +583,8 @@ Totals are report/repo/verdict entries from 309 per-video reports; repeated eval
   - Report: `reports/7rVTo_sy4Po.md` · Video: https://youtu.be/7rVTo_sy4Po · *Replace ElevenLabs, Jira, Slack & Granola for Your AI Agents (Free on GitHub)*
 - [d60/twikit](https://github.com/d60/twikit) — Twitter API Scraper | Without an API key | Twitter Internal API | Free | Twitter scraper | Twitter Bot
   - Report: `reports/MUsKsEQMz94.md` · Video: https://youtu.be/MUsKsEQMz94 · *GitHub Trending Today - apkstart, openbot, twikit, SkillEvaluator & More | #182*
+- [dagucloud/dagu](https://github.com/dagucloud/dagu) — Self-hostable workflow orchestrator for teams whose main work isn't orchestration. Declarative YAML over your scripts, SSH commands, containers, etc; keep workflows separate from b
+  - Report: `reports/J8fZ_pF-ZQE.md` · Video: https://youtu.be/J8fZ_pF-ZQE · *GitHub Trending Today - zotero-mcp, RT-DETR, workers-sdk & More | #187*
 - [daijro/camoufox](https://github.com/daijro/camoufox) — 🦊 Anti-detect browser · also INCLUDE elsewhere
   - Report: `reports/0SDz3rjZBC4.md` · Video: https://youtu.be/0SDz3rjZBC4 · *Get your agent past Web blocks!*
 - [daijro/camoufox](https://github.com/daijro/camoufox) — 🦊 Anti-detect browser · also INCLUDE elsewhere
@@ -601,6 +627,8 @@ Totals are report/repo/verdict entries from 309 per-video reports; repeated eval
   - Report: `reports/Jv050l7y6ik.md` · Video: https://youtu.be/Jv050l7y6ik · *10 Repos conserve your token usage*
 - [Developing-Gamer/agent-sim](https://github.com/Developing-Gamer/agent-sim) — iOS simulators for AI agents, on Linux. The agent layer for x86Sim.
   - Report: `reports/Z0xEtyaEg24.md` · Video: https://youtu.be/Z0xEtyaEg24 · *GitHub Trending Weekly #61: deslop-please, vorssaint-utils, RainGen-RainGenerator, xnulinux, cookout*
+- [dgunning/edgartools](https://github.com/dgunning/edgartools) — Read and analyze SEC EDGAR filings in Python. 10-K, 8-K, XBRL financials, Form 3/4/5, 13F, ADV — clean API, well-typed, MIT-licensed.
+  - Report: `reports/J8fZ_pF-ZQE.md` · Video: https://youtu.be/J8fZ_pF-ZQE · *GitHub Trending Today - zotero-mcp, RT-DETR, workers-sdk & More | #187*
 - [diegosouzapw/OmniRoute](https://github.com/diegosouzapw/OmniRoute) — Never stop coding. Free MIT AI gateway: one endpoint, 352 providers (150+ free), 1200+ models Kimi, Claude, GPT, Gemini, GLM, DeepSeek, MiniMax. Works with Claude Code, Codex, Curs
   - Report: `reports/Jv050l7y6ik.md` · Video: https://youtu.be/Jv050l7y6ik · *10 Repos conserve your token usage*
 - [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) — Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
@@ -751,6 +779,8 @@ Totals are report/repo/verdict entries from 309 per-video reports; repeated eval
   - Report: `reports/uZHMYykJMAw.md` · Video: https://youtu.be/uZHMYykJMAw · *GitHub Trending Weekly #60: rust-anything, trnrt, datacat, obscura, tamserve, zigzag, openwren*
 - [Hacking-the-Cloud/hackingthe.cloud](https://github.com/Hacking-the-Cloud/hackingthe.cloud) — An encyclopedia for offensive and defensive security knowledge in cloud native technologies.
   - Report: `reports/OGkh_9HpYSM.md` · Video: https://youtu.be/OGkh_9HpYSM · *GitHub Trending Today - MangoDisk, dufs, ebpf & More | #179*
+- [HanaokaYuzu/Gemini-API](https://github.com/HanaokaYuzu/Gemini-API) — ✨ Reverse-engineered Python API for Google Gemini web app
+  - Report: `reports/J8fZ_pF-ZQE.md` · Video: https://youtu.be/J8fZ_pF-ZQE · *GitHub Trending Today - zotero-mcp, RT-DETR, workers-sdk & More | #187*
 - [harry0703/MangoDisk](https://github.com/harry0703/MangoDisk) — Safety-first disk cleaner and space analyzer for macOS, Windows and Linux, with duplicate cleanup, app uninstall, startup management, system optimization, and maintenance. · also SKIP elsewhere
   - Report: `reports/OGkh_9HpYSM.md` · Video: https://youtu.be/OGkh_9HpYSM · *GitHub Trending Today - MangoDisk, dufs, ebpf & More | #179*
 - [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) — 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow. · also SKIP elsewhere
@@ -839,6 +869,8 @@ Totals are report/repo/verdict entries from 309 per-video reports; repeated eval
   - Report: `reports/nrxB2WWBBi4.md` · Video: https://youtu.be/nrxB2WWBBi4 · *GitHub Trending Today #60: oink, lastbook, pybot, unkernel, PrintLab, superbot, yab, roomy, TinyDrop*
 - [JosssphZhou/poki](https://github.com/JosssphZhou/poki) — Poki uses your iPhone like you do. An open-source agent app that runs on your iPhone, reads the screen, and taps, types and swipes in real apps with your own model account. · also SKIP elsewhere
   - Report: `reports/L5yuFZNE1aU.md` · Video: https://youtu.be/L5yuFZNE1aU · *GitHub Trending monthly #13（2026.11）*
+- [jundot/omlx](https://github.com/jundot/omlx) — LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar
+  - Report: `reports/bDYtjHJbGGo.md` · Video: https://youtu.be/bDYtjHJbGGo · *Easy local AI on any computer*
 - [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) — Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 V
   - Report: `reports/-od42nAhUjo.md` · Video: https://youtu.be/-od42nAhUjo · *Free customers from ChatGPT, Claude manages your money, & the best ai releases*
 - [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) — Reverse-engineer any video, shot by shot: filmed, AI-generated or coded, and how to remake it. Breakdowns in the open VIDEO.md format. 逆向一切视频，逐个镜头看是拍的、AI 生成的还是代码做的，再告诉你怎么复刻；拆解结果按 V
@@ -869,6 +901,8 @@ Totals are report/repo/verdict entries from 309 per-video reports; repeated eval
   - Report: `reports/21xCNskON2M.md` · Video: https://youtu.be/21xCNskON2M · *GitHub Trending Today - flashinfer, PixiEditor, TypeWords & More | #143*
 - [krispuckett/rounds](https://github.com/krispuckett/rounds) — A local canvas of everything your Claude Code sessions make.
   - Report: `reports/Z0xEtyaEg24.md` · Video: https://youtu.be/Z0xEtyaEg24 · *GitHub Trending Weekly #61: deslop-please, vorssaint-utils, RainGen-RainGenerator, xnulinux, cookout*
+- [langbot-app/LangBot](https://github.com/langbot-app/LangBot) — AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Ma
+  - Report: `reports/bDYtjHJbGGo.md` · Video: https://youtu.be/bDYtjHJbGGo · *Easy local AI on any computer*
 - [languagetool-org/languagetool](https://github.com/languagetool-org/languagetool) — Style and Grammar Checker for 25+ Languages · also SKIP elsewhere
   - Report: `reports/rVoAyD2Zrfs.md` · Video: https://youtu.be/rVoAyD2Zrfs · *10 GitHub repos that will save you money*
 - [larksuite/cli](https://github.com/larksuite/cli) — The official Lark/飞书 CLI tool, maintained by the larksuite team — built for humans and AI Agents. Covers core business domains including Messenger, Docs, Base, Sheets, Calendar, Ma
@@ -879,7 +913,7 @@ Totals are report/repo/verdict entries from 309 per-video reports; repeated eval
   - Report: `reports/LNfNSnFnFJo.md` · Video: https://youtu.be/LNfNSnFnFJo · *GitHub Trending Today #62: WinRust, openset-llm, opengame, agy-fast, clipy, tdl-next, kido, swarm*
 - [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) — Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages
   - Report: `reports/-6SHbxdXMRU.md` · Video: https://youtu.be/-6SHbxdXMRU · *Copy any app, Claude does SEO, and the top 10 repos*
-- [lidge-jun/opencodex](https://github.com/lidge-jun/opencodex) — Universal provider proxy for OpenAI Codex & Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama…) with Codex CLI, App, SDK, and Claude Code
+- [lidge-jun/opencodex](https://github.com/lidge-jun/opencodex) — Universal provider proxy for OpenAI Codex & Claude Code — use any LLM (Claude, Gemini, Grok, DeepSeek, Ollama…) with Codex CLI, App, SDK, and Claude Code · also INCLUDE elsewhere
   - Report: `reports/Q5V4h0LVzQI.md` · Video: https://youtu.be/Q5V4h0LVzQI · *GitHub Trending Today - picasso, immersive-translate, TRELLIS.2 & More | #144*
 - [liyupi/sql-generator](https://github.com/liyupi/sql-generator) — 结构化复杂 SQL 生成器（SQL Generator）是由程序员鱼皮开源的纯前端在线工具，支持用 JSON 模板以类似函数调用与嵌套传参的方式编写结构化语句并一键生成完整的复杂 SQL，也可作为通用重复代码生成器使用。项目面向大数据离线分析、Hive 与 Spark 数仓开发及日常 MySQL 查询场景，内置静态参数替换、参数透传、括号嵌套子查询解析与可视
   - Report: `reports/EzkR9kgjabc.md` · Video: https://youtu.be/EzkR9kgjabc · *GitHub Trending Today - gravitino, gpui, monero-gui & More | #184*
@@ -893,6 +927,10 @@ Totals are report/repo/verdict entries from 309 per-video reports; repeated eval
   - Report: `reports/OGkh_9HpYSM.md` · Video: https://youtu.be/OGkh_9HpYSM · *GitHub Trending Today - MangoDisk, dufs, ebpf & More | #179*
 - [lxe/phoneuse](https://github.com/lxe/phoneuse) — See and operate an unmodified iPhone from a Linux PC: AirPlay mirror in, Bluetooth HID mouse/keyboard out, plus a CLI and skill for agents.
   - Report: `reports/zHZPb7wdQuk.md` · Video: https://youtu.be/zHZPb7wdQuk · *GitHub Trending Weekly #58: rune, nsh, openjutsu, Henge, mygo-music, vork, devvm, satmux, airpointer*
+- [lyuwenyu/RT-DETR](https://github.com/lyuwenyu/RT-DETR) — [CVPR 2024] Official RT-DETR (RTDETR paddle pytorch), Real-Time DEtection TRansformer, DETRs Beat YOLOs on Real-time Object Detection. 🔥 🔥 🔥
+  - Report: `reports/J8fZ_pF-ZQE.md` · Video: https://youtu.be/J8fZ_pF-ZQE · *GitHub Trending Today - zotero-mcp, RT-DETR, workers-sdk & More | #187*
+- [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) — Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
+  - Report: `reports/bDYtjHJbGGo.md` · Video: https://youtu.be/bDYtjHJbGGo · *Easy local AI on any computer*
 - [mankidev/antialgorithm](https://github.com/mankidev/antialgorithm) — Claude Code skill that steers the model away from its first, most average pick in creative work: names, ideas, posters, UI.
   - Report: `reports/uZHMYykJMAw.md` · Video: https://youtu.be/uZHMYykJMAw · *GitHub Trending Weekly #60: rust-anything, trnrt, datacat, obscura, tamserve, zigzag, openwren*
 - [matinmonshizadeh/animation-handbook](https://github.com/matinmonshizadeh/animation-handbook) — 176 web animation techniques, each a live demo with plain settings and a ready-made prompt for your AI assistant. No dependencies, no build step.
@@ -935,6 +973,8 @@ Totals are report/repo/verdict entries from 309 per-video reports; repeated eval
   - Report: `reports/1Ck0WaDi6vQ.md` · Video: https://youtu.be/1Ck0WaDi6vQ · *GitHub Trending Today - windmill, MalwareSourceCode, rx & More | #183*
 - [microsoft/FreeHand](https://github.com/microsoft/FreeHand) — An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time. Preset workf
   - Report: `reports/yognjGAgsDQ.md` · Video: https://youtu.be/yognjGAgsDQ · *GitHub Trending Today - firefox, video-subtitle-remover, FreeHand & More | #186*
+- [microsoft/mxc](https://github.com/microsoft/mxc) — Policy-driven, layered isolation and containment
+  - Report: `reports/J8fZ_pF-ZQE.md` · Video: https://youtu.be/J8fZ_pF-ZQE · *GitHub Trending Today - zotero-mcp, RT-DETR, workers-sdk & More | #187*
 - [microsoft/TokenEconomizer](https://github.com/microsoft/TokenEconomizer) — Experience-Driven Black-Box Cost Control for Coding Agents
   - Report: `reports/PeJqgL1NW0c.md` · Video: https://youtu.be/PeJqgL1NW0c · *GitHub Trending Today #57: unslop, tv-detox, TwinDesk, florilegium, global-law, switch, Venture*
 - [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) — Open-source Grok Bot alternative with a virtual machine that bots can use · also SKIP elsewhere
@@ -1003,6 +1043,8 @@ Totals are report/repo/verdict entries from 309 per-video reports; repeated eval
   - Report: `reports/Rihiis75YFU.md` · Video: https://youtu.be/Rihiis75YFU · *GitHub Trending Today - solidcraft, SimpMusic, tweakpane & More | #178*
 - [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) — Ghidra is a software reverse engineering (SRE) framework · also SKIP elsewhere
   - Report: `reports/avZKjaaD2Zo.md` · Video: https://youtu.be/avZKjaaD2Zo · *Ghidra  — AI Agents Can Now Use the NSA’s Ghidra to Open a Vault*
+- [nextest-rs/nextest](https://github.com/nextest-rs/nextest) — A next-generation test runner for Rust.
+  - Report: `reports/J8fZ_pF-ZQE.md` · Video: https://youtu.be/J8fZ_pF-ZQE · *GitHub Trending Today - zotero-mcp, RT-DETR, workers-sdk & More | #187*
 - [nexu-io/open-design](https://github.com/nexu-io/open-design) — The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your tea · also INCLUDE elsewhere
   - Report: `reports/qM7dlXtgZwU.md` · Video: https://youtu.be/qM7dlXtgZwU · *Open Source: Adobe, browser gets past blocks, Apple’s design style, and more*
 - [nexu-io/opengame](https://github.com/nexu-io/opengame) — The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-gam · also INCLUDE, SKIP elsewhere
@@ -1017,6 +1059,8 @@ Totals are report/repo/verdict entries from 309 per-video reports; repeated eval
   - Report: `reports/Ng0g6j5qNuQ.md` · Video: https://youtu.be/Ng0g6j5qNuQ · *openbot - GitHub Trending Today*
 - [nihui/h3-ncnn-vulkan](https://github.com/nihui/h3-ncnn-vulkan) — ncnn implementation of MiniMax-H3 for video and stereo audio generation from text, keyframes or multimodal references
   - Report: `reports/9aQR0JD-lVA.md` · Video: https://youtu.be/9aQR0JD-lVA · *GitHub Trending Today #63: Editroom, h3-ncnn-vulkan, vsrustium, anymachine, forma, Unlimited-SVG*
+- [Niko1221/Strata](https://github.com/Niko1221/Strata) — Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware. · also INCLUDE, SKIP elsewhere
+  - Report: `reports/bDYtjHJbGGo.md` · Video: https://youtu.be/bDYtjHJbGGo · *Easy local AI on any computer*
 - [nilbuild/stick-scene](https://github.com/nilbuild/stick-scene) — Skill to draw stick figure animated visuals
   - Report: `reports/uZHMYykJMAw.md` · Video: https://youtu.be/uZHMYykJMAw · *GitHub Trending Weekly #60: rust-anything, trnrt, datacat, obscura, tamserve, zigzag, openwren*
 - [nomcopter/react-mosaic](https://github.com/nomcopter/react-mosaic) — A React tiling window manager
@@ -1071,6 +1115,8 @@ Totals are report/repo/verdict entries from 309 per-video reports; repeated eval
   - Report: `reports/jIs9BCi2I1A.md` · Video: https://youtu.be/jIs9BCi2I1A · *ODS - GitHub Trending Today*
 - [Osmantic/ODS](https://github.com/Osmantic/ODS) — ODS V3 Pre-Release: Public testing and refinement ahead of the official V3 launch. Turn your PC, Mac, or Linux box into a private AI server.
   - Report: `reports/zP43y0wJzhg.md` · Video: https://youtu.be/zP43y0wJzhg · *GitHub Trending Today - dua-cli, AirCard, ODS & More | #167*
+- [overtrue/pinyin](https://github.com/overtrue/pinyin) — 🇨🇳 基于词库的中文转拼音优质解决方案
+  - Report: `reports/J8fZ_pF-ZQE.md` · Video: https://youtu.be/J8fZ_pF-ZQE · *GitHub Trending Today - zotero-mcp, RT-DETR, workers-sdk & More | #187*
 - [oxc-project/tsrs](https://github.com/oxc-project/tsrs) — Rust port of the TypeScript 7 type checker · also SKIP elsewhere
   - Report: `reports/35BfZ2nhPVE.md` · Video: https://youtu.be/35BfZ2nhPVE · *GitHub Trending Today - evidence, Integuru, tdesign, pymobiledevice3 & More | #176*
 - [p10node/office-engine](https://github.com/p10node/office-engine) — View & edit DOCX, XLSX, PPTX in the browser. Progressive loading, formulas, real-time collab, saves to original format.
@@ -1273,7 +1319,7 @@ Totals are report/repo/verdict entries from 309 per-video reports; repeated eval
   - Report: `reports/9aQR0JD-lVA.md` · Video: https://youtu.be/9aQR0JD-lVA · *GitHub Trending Today #63: Editroom, h3-ncnn-vulkan, vsrustium, anymachine, forma, Unlimited-SVG*
 - [therandomsecurityguy/signet](https://github.com/therandomsecurityguy/signet) — The seal of approval for agents and skills: a graph-first semantic governance registry with signed, transparency-logged publication trust.
   - Report: `reports/RuhuvsofJg8.md` · Video: https://youtu.be/RuhuvsofJg8 · *GitHub Trending Today #61: MROffice, Kernarium, opencomputer, riemann-hypothesis, airhand, songe*
-- [thesysdev/openui](https://github.com/thesysdev/openui) — The Open Standard for Generative UI
+- [thesysdev/openui](https://github.com/thesysdev/openui) — The Open Standard for Generative UI · also INCLUDE elsewhere
   - Report: `reports/tqpOfHS5-VY.md` · Video: https://youtu.be/tqpOfHS5-VY · *Make your AI agent pay for itself (and this week's biggest AI news)*
 - [theunwindfront/safepaste-ai-extension](https://github.com/theunwindfront/safepaste-ai-extension)
   - Report: `reports/Gtfxe_hFDs4.md` · Video: https://youtu.be/Gtfxe_hFDs4 · *Claude turns artifacts into apps, Gemini computer use, OpenAI will pay you*
@@ -1778,6 +1824,8 @@ Totals are report/repo/verdict entries from 309 per-video reports; repeated eval
   - Report: `reports/-Jxf0YkTGbA.md` · Video: https://youtu.be/-Jxf0YkTGbA · *GitHub Trending Today - crm, artemis, Spider_XHS & More | #168*
 - [berkantay/gpucanvas](https://github.com/berkantay/gpucanvas) — Put thousands of live DOM nodes on an infinite canvas: the GPU draws them, an editor selects, moves and resizes them, shaders and transitions run on them, and an AI agent can read 
   - Report: `reports/vnq7Gq2ZxzY.md` · Video: https://youtu.be/vnq7Gq2ZxzY · *GitHub Trending Weekly #59: open-orange, obsidian-skills, sand3d, yogurt, agentes-chat, zigzag*
+- [berzerk0/Probable-Wordlists](https://github.com/berzerk0/Probable-Wordlists) — Version 2 is live! Wordlists sorted by probability originally created for password generation and testing - make sure your passwords aren't popular! · also INCLUDE, TRIAL elsewhere
+  - Report: `reports/J8fZ_pF-ZQE.md` · Video: https://youtu.be/J8fZ_pF-ZQE · *GitHub Trending Today - zotero-mcp, RT-DETR, workers-sdk & More | #187*
 - [bhoult/correlation](https://github.com/bhoult/correlation) — Do stock correlations predict the market? 66 pre-registered tests, the data, and a triple pendulum that explains why not.  If you have an idea you want me to try, submit it as a PR
   - Report: `reports/ab2e5811SN0.md` · Video: https://youtu.be/ab2e5811SN0 · *GitHub Trending Today #56: learnharness, tstack, iFixAi, hallmark, project-maya, neuron-explorer*
 - [biggerstar/wedecode](https://github.com/biggerstar/wedecode) — 全自动化，微信小程序反编译 wxapkg 包 源代码还原工具, 线上代码安全审计，支持 Windows, Macos, Linux
@@ -1792,6 +1840,8 @@ Totals are report/repo/verdict entries from 309 per-video reports; repeated eval
   - Report: `reports/vz7nLocDtEE.md` · Video: https://youtu.be/vz7nLocDtEE · *New AI video editor, make money with vibe coded apps, and more of this week’s ai news*
 - [bisque-cloud/presenter](https://github.com/bisque-cloud/presenter) — Agent Skill: author a narrated presentation and publish it to a shareable watch URL. Local, free narration via bisque-voice.
   - Report: `reports/BrBQRNIDRS8.md` · Video: https://youtu.be/BrBQRNIDRS8 · *Copy viral videos, change your TV’s OS, free MailChimp and all the top repos*
+- [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) — Autonomous Hacking Agent for Red Team
+  - Report: `reports/bDYtjHJbGGo.md` · Video: https://youtu.be/bDYtjHJbGGo · *Easy local AI on any computer*
 - [blader/humanizer](https://github.com/blader/humanizer) — Agent skill that removes signs of AI-generated writing from text
   - Report: `reports/aX8Y183qDpY.md` · Video: https://youtu.be/aX8Y183qDpY · *Top 10 Repos explained: ADHD, Ponytail, and more*
 - [blendi-remade/prompt2rig](https://github.com/blendi-remade/prompt2rig) — Type a motion, watch a rigged character perform it: fast video model + GVHMR + live Mixamo retargeting
@@ -1876,6 +1926,10 @@ Totals are report/repo/verdict entries from 309 per-video reports; repeated eval
   - Report: `reports/PYgTElh4CSk.md` · Video: https://youtu.be/PYgTElh4CSk · *GitHub Trending Weekly #54: git-ai, sill, Filee, Tracely-ai, Snitch, web-ocean, earshot, net-merge*
 - [cboxdoerfer/fsearch](https://github.com/cboxdoerfer/fsearch) — A fast file search utility for Unix-like systems based on GTK3
   - Report: `reports/BNHeFv31HNA.md` · Video: https://youtu.be/BNHeFv31HNA · *GitHub Trending Today - PhysX, ShortGPT, docker-agent & More | #171*
+- [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) — dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。
+  - Report: `reports/J8fZ_pF-ZQE.md` · Video: https://youtu.be/J8fZ_pF-ZQE · *GitHub Trending Today - zotero-mcp, RT-DETR, workers-sdk & More | #187*
+- [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go) — dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。
+  - Report: `reports/VKoPK7gI7mQ.md` · Video: https://youtu.be/VKoPK7gI7mQ · *dsh-Go - GitHub Trending Today*
 - [cdk-team/CDK](https://github.com/cdk-team/CDK) — 📦  Make security testing of K8s, Docker, and Containerd easier. · also TRIAL elsewhere
   - Report: `reports/35BfZ2nhPVE.md` · Video: https://youtu.be/35BfZ2nhPVE · *GitHub Trending Today - evidence, Integuru, tdesign, pymobiledevice3 & More | #176*
 - [Chanda-Abdul/Several-Coding-Patterns-for-Solving-Data-Structures-and-Algorithms-Problems-during-Interviews](https://github.com/Chanda-Abdul/Several-Coding-Patterns-for-Solving-Data-Structures-and-Algorithms-Problems-during-Interviews) — Several Coding Patterns for Solving Data Structures and Algorithms Problems during Interviews
@@ -2088,6 +2142,10 @@ Totals are report/repo/verdict entries from 309 per-video reports; repeated eval
   - Report: `reports/PSWm7roiKic.md` · Video: https://youtu.be/PSWm7roiKic · *GitHub Trending Today - YuE, nvidia-docker, television, openvla & More | #170*
 - [DistinctZA/patina](https://github.com/DistinctZA/patina) — Free, open-source dual-pane file manager for macOS. A fast, keyboard-friendly Finder alternative built with Rust and Tauri.
   - Report: `reports/9oPorHRKsoY.md` · Video: https://youtu.be/9oPorHRKsoY · *Open Source: docusign, grok bot, chatgpt and the top repos of the week*
+- [DistinctZA/patina](https://github.com/DistinctZA/patina) — Free, open-source dual-pane file manager for macOS. A fast, keyboard-friendly Finder alternative built with Rust and Tauri.
+  - Report: `reports/bDYtjHJbGGo.md` · Video: https://youtu.be/bDYtjHJbGGo · *Easy local AI on any computer*
+- [divinelabio/Argus](https://github.com/divinelabio/Argus) — The Ultimate Information Gathering Toolkit
+  - Report: `reports/J8fZ_pF-ZQE.md` · Video: https://youtu.be/J8fZ_pF-ZQE · *GitHub Trending Today - zotero-mcp, RT-DETR, workers-sdk & More | #187*
 - [DIYgod/pinky](https://github.com/DIYgod/pinky) — Let AI use your iPhone or Android phone, with you in the loop: any MCP agent from macOS, Windows or Linux, or Pinky itself, right on the phone. · also TRIAL elsewhere
   - Report: `reports/L5yuFZNE1aU.md` · Video: https://youtu.be/L5yuFZNE1aU · *GitHub Trending monthly #13（2026.11）*
 - [djyde/dalibre](https://github.com/djyde/dalibre) — A lightweight Calibre alternative
@@ -2120,6 +2178,10 @@ Totals are report/repo/verdict entries from 309 per-video reports; repeated eval
   - Report: `reports/zHZPb7wdQuk.md` · Video: https://youtu.be/zHZPb7wdQuk · *GitHub Trending Weekly #58: rune, nsh, openjutsu, Henge, mygo-music, vork, devvm, satmux, airpointer*
 - [dqhieu/Silica](https://github.com/dqhieu/Silica) — (no description)
   - Report: `reports/vnq7Gq2ZxzY.md` · Video: https://youtu.be/vnq7Gq2ZxzY · *GitHub Trending Weekly #59: open-orange, obsidian-skills, sand3d, yogurt, agentes-chat, zigzag*
+- [drdavis/b2b-author-toolkit](https://github.com/drdavis/b2b-author-toolkit) — A Claude Code + Obsidian system for consultants, founders and executives writing a B2B book: your voice, your interviews, every quote checked.
+  - Report: `reports/bDYtjHJbGGo.md` · Video: https://youtu.be/bDYtjHJbGGo · *Easy local AI on any computer*
+- [drdavis/ProjectKanban](https://github.com/drdavis/ProjectKanban) — (no description)
+  - Report: `reports/bDYtjHJbGGo.md` · Video: https://youtu.be/bDYtjHJbGGo · *Easy local AI on any computer*
 - [DreamyLab30/Filmimic](https://github.com/DreamyLab30/Filmimic) — Real-time film emulation for Unreal Engine: 21 looks, grain, halation, lens effects, Blueprint controls and reusable presets.
   - Report: `reports/S8g5nwZN9as.md` · Video: https://youtu.be/S8g5nwZN9as · *GitHub Trending Weekly #56: Kero, ub-mode, dossier, OXR, Strata, motty, floorplan, OpenDuet, bygga*
 - [drost-ai/tinker-ai-skill](https://github.com/drost-ai/tinker-ai-skill) — Agent Skill for fine-tuning an agentic model on your own Claude Code sessions with Tinker. Works in Claude Code, Codex and OpenCode.
@@ -2140,6 +2202,8 @@ Totals are report/repo/verdict entries from 309 per-video reports; repeated eval
   - Report: `reports/kqn_mSjSWMs.md` · Video: https://youtu.be/kqn_mSjSWMs · *GitHub’s top: Copy any app, create gorgeous videos, 3d print anything & more*
 - [DuarteSantos8/openGym](https://github.com/DuarteSantos8/openGym) — Open-source gym & body-weight tracker, now in the App Store (iPhone + Apple Watch) and as an Android APK. Plan routines, log workouts, see which muscles are trained, import from St
   - Report: `reports/yL-VTWZNwWE.md` · Video: https://youtu.be/yL-VTWZNwWE · *OpenGym — This Free Gym Tracker Keeps Your Health Data on Your Phone*
+- [dulaiduwang003/Pavise-Game](https://github.com/dulaiduwang003/Pavise-Game) — Open-source Windows game resource manager. Suppresses background processes, gives games exclusive CPU cores, steers device interrupts off game cores, applies per-game GPU driver, m
+  - Report: `reports/J8fZ_pF-ZQE.md` · Video: https://youtu.be/J8fZ_pF-ZQE · *GitHub Trending Today - zotero-mcp, RT-DETR, workers-sdk & More | #187*
 - [Duneholy/ctrl_wheel](https://github.com/Duneholy/ctrl_wheel) — Enhanced Ctrl+V for handling Markdown files and LLM responses.
   - Report: `reports/9aQR0JD-lVA.md` · Video: https://youtu.be/9aQR0JD-lVA · *GitHub Trending Today #63: Editroom, h3-ncnn-vulkan, vsrustium, anymachine, forma, Unlimited-SVG*
 - [dyad-sh/dyad](https://github.com/dyad-sh/dyad) — Local, open-source AI app builder for power users ✨ v0 / Lovable / Replit / Bolt alternative 🌟 Star if you like it!
@@ -2666,6 +2730,8 @@ Totals are report/repo/verdict entries from 309 per-video reports; repeated eval
   - Report: `reports/zP43y0wJzhg.md` · Video: https://youtu.be/zP43y0wJzhg · *GitHub Trending Today - dua-cli, AirCard, ODS & More | #167*
 - [jackson-cmd/claude-multi-desktop](https://github.com/jackson-cmd/claude-multi-desktop) — Run multiple Claude Desktop accounts at the same time on Mac: separate sign-ins, custom icons, one shared Claude Code setup, and sessions that message each other across accounts. b
   - Report: `reports/RuhuvsofJg8.md` · Video: https://youtu.be/RuhuvsofJg8 · *GitHub Trending Today #61: MROffice, Kernarium, opencomputer, riemann-hypothesis, airhand, songe*
+- [jacobcowanr/InfinityKeys](https://github.com/jacobcowanr/InfinityKeys) — Local AI gateway and encrypted API key vault. One key for coding agents, automatic LLM provider failover, Ollama and MCP. Mac, Windows, Linux.
+  - Report: `reports/bDYtjHJbGGo.md` · Video: https://youtu.be/bDYtjHJbGGo · *Easy local AI on any computer*
 - [jakegut/resume](https://github.com/jakegut/resume) — LaTeX template for my personal resume
   - Report: `reports/Uk_gHHUPidU.md` · Video: https://youtu.be/Uk_gHHUPidU · *GitHub Trending Today - agentsview, opentalking, Pixal3D & More | #142*
 - [Jakeschincariol/day-trader-skill](https://github.com/Jakeschincariol/day-trader-skill) — 11 Claude skills for day trading: scan thousands of charts, track breaking news, time every entry and exit, and replay every outcome before you risk a dollar.
@@ -2700,6 +2766,8 @@ Totals are report/repo/verdict entries from 309 per-video reports; repeated eval
   - Report: `reports/Q5V4h0LVzQI.md` · Video: https://youtu.be/Q5V4h0LVzQI · *GitHub Trending Today - picasso, immersive-translate, TRELLIS.2 & More | #144*
 - [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin)
   - Report: `reports/1wPkJWjJ8fI.md` · Video: https://youtu.be/1wPkJWjJ8fI · *Gemini can see, Claude on your wrist, and all the top ai launches*
+- [jesdga95/basalt](https://github.com/jesdga95/basalt) — Local inference engine optimized for NVIDIA Blackwell
+  - Report: `reports/bDYtjHJbGGo.md` · Video: https://youtu.be/bDYtjHJbGGo · *Easy local AI on any computer*
 - [JetBrains/go-modern-guidelines](https://github.com/JetBrains/go-modern-guidelines) — Help AI coding agents write modern Go
   - Report: `reports/AWzzmrCPe-A.md` · Video: https://youtu.be/AWzzmrCPe-A · *Top 10 Repos explained: Archify, Omarchi, OpenMAIC, and more*
 - [JetBrains/thinkrail](https://github.com/JetBrains/thinkrail) — ThinkRail is the agentic IDE that gets better every time you use it
@@ -2922,6 +2990,8 @@ Totals are report/repo/verdict entries from 309 per-video reports; repeated eval
   - Report: `reports/S8g5nwZN9as.md` · Video: https://youtu.be/S8g5nwZN9as · *GitHub Trending Weekly #56: Kero, ub-mode, dossier, OXR, Strata, motty, floorplan, OpenDuet, bygga*
 - [lucasmarkes/hairline](https://github.com/lucasmarkes/hairline) — Isometric line figures that answer the pointer. For React and for anything with a DOM.
   - Report: `reports/yjj4Jwcmt68.md` · Video: https://youtu.be/yjj4Jwcmt68 · *GitHub Trending monthly #12（2026.10）*
+- [luigifreda/pyslam](https://github.com/luigifreda/pyslam) — pySLAM is a hybrid Python/C++ Visual SLAM pipeline supporting monocular, stereo, and RGB-D cameras. It provides a broad set of modern local and global feature extractors, multiple 
+  - Report: `reports/J8fZ_pF-ZQE.md` · Video: https://youtu.be/J8fZ_pF-ZQE · *GitHub Trending Today - zotero-mcp, RT-DETR, workers-sdk & More | #187*
 - [luka0x12/Lyra](https://github.com/luka0x12/Lyra) — A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.
   - Report: `reports/OQSoyClWaAs.md` · Video: https://youtu.be/OQSoyClWaAs · *GitHub Trending Weekly #63: keystone, scarlet, tui, vibeOS, Lyra, pixelcore, weavon, gora, walle*
 - [lyramakesmusic/neuron-explorer](https://github.com/lyramakesmusic/neuron-explorer) — Steering-first neuron explorer for Qwen3.5-4B: push every MLP neuron, keep every rollout, browse the results
@@ -3188,7 +3258,7 @@ Totals are report/repo/verdict entries from 309 per-video reports; repeated eval
   - Report: `reports/RuhuvsofJg8.md` · Video: https://youtu.be/RuhuvsofJg8 · *GitHub Trending Today #61: MROffice, Kernarium, opencomputer, riemann-hypothesis, airhand, songe*
 - [nikgrbn/finder-menu](https://github.com/nikgrbn/finder-menu) — Right-click menu for macOS Finder: New File, Open Terminal Here, Copy Path, Go to Parent Folder
   - Report: `reports/FDnll3ityJg.md` · Video: https://youtu.be/FDnll3ityJg · *GitHub Trending Weekly #53: anatomy, talorys, DeepSeek-Bot, mailcheap, manimgx, Husk, doory, DigUp*
-- [Niko1221/Strata](https://github.com/Niko1221/Strata) — Qwen3.8-Flash-Next on any consumer hardware: one-click install for Windows / Linux. Strata inference engine, OpenAI/Anthropic API on localhost, optional image input. · also INCLUDE elsewhere
+- [Niko1221/Strata](https://github.com/Niko1221/Strata) — Qwen3.8-Flash-Next on any consumer hardware: one-click install for Windows / Linux. Strata inference engine, OpenAI/Anthropic API on localhost, optional image input. · also INCLUDE, TRIAL elsewhere
   - Report: `reports/S8g5nwZN9as.md` · Video: https://youtu.be/S8g5nwZN9as · *GitHub Trending Weekly #56: Kero, ub-mode, dossier, OXR, Strata, motty, floorplan, OpenDuet, bygga*
 - [nikoksr/notify](https://github.com/nikoksr/notify) — A dead simple Go library for sending notifications to various messaging services.
   - Report: `reports/8g2SIPuk9xM.md` · Video: https://youtu.be/8g2SIPuk9xM · *GitHub Trending Today - openGym, oh-my-opencode-slim, rolldown & More | #166*
@@ -3370,6 +3440,8 @@ Totals are report/repo/verdict entries from 309 per-video reports; repeated eval
   - Report: `reports/0n9wH-crdNg.md` · Video: https://youtu.be/0n9wH-crdNg · *35 Self-hosted Projects on Github: jcorp-nomad, HolyArrs, agentes-chat, SoduWork, PrintGuard, kyoo*
 - [openvla/openvla](https://github.com/openvla/openvla) — OpenVLA: An open-source vision-language-action model for robotic manipulation.
   - Report: `reports/PSWm7roiKic.md` · Video: https://youtu.be/PSWm7roiKic · *GitHub Trending Today - YuE, nvidia-docker, television, openvla & More | #170*
+- [orbholdings/plainplayer](https://github.com/orbholdings/plainplayer) — (no description)
+  - Report: `reports/bDYtjHJbGGo.md` · Video: https://youtu.be/bDYtjHJbGGo · *Easy local AI on any computer*
 - [OrgoAI/bops](https://github.com/OrgoAI/bops) — Bops: a team of AI bots that run your business ops, each with its own computer, email and phone number. bops.bot
   - Report: `reports/yn2abf29vAw.md` · Video: https://youtu.be/yn2abf29vAw · *GitHub Trending Weekly #52: shaders, RemoveMacAI, SCSKiller, bloodborne_pc, gdp-ts, open-instinct*
 - [orhun/binsider](https://github.com/orhun/binsider) — Analyze ELF binaries like a boss 😼🕵️‍♂️
@@ -3392,6 +3464,8 @@ Totals are report/repo/verdict entries from 309 per-video reports; repeated eval
   - Report: `reports/atPmaHnJzNY.md` · Video: https://youtu.be/atPmaHnJzNY · *GitHub Trending Today - Agenta, Open-Shell-Menu, ChatUI & More | #156*
 - [osspakistan/outbidwatch-lol](https://github.com/osspakistan/outbidwatch-lol)
   - Report: `reports/qr7Zwjx-nWU.md` · Video: https://youtu.be/qr7Zwjx-nWU · *He Made $236K in a Week... From a 3-Hour Website*
+- [OSSystems/Zoomies](https://github.com/OSSystems/Zoomies) — A playful NixOS-based desktop for kids, packed with open-source games and tuned for old hardware
+  - Report: `reports/bDYtjHJbGGo.md` · Video: https://youtu.be/bDYtjHJbGGo · *Easy local AI on any computer*
 - [outcrawlai/scout](https://github.com/outcrawlai/scout) — Scout: the open-source browser agent, by Outcrawl. Mirrored automatically from Outcrawl's own repository.
   - Report: `reports/auAbwspHNnU.md` · Video: https://youtu.be/auAbwspHNnU · *GitHub Trending Today #54: scout, freellmapi, AnyPS5, desigma, yobiru, sgrep, indra, BRUTAL, armada*
 - [owu/wsl-dashboard](https://github.com/owu/wsl-dashboard) — A GUI manager for WSL featuring a modern UI — a lightweight, low‑memory, high‑performance dashboard to manage WSL instances.  Install, list, start, stop, unregister, and configure 
@@ -3638,6 +3712,8 @@ Totals are report/repo/verdict entries from 309 per-video reports; repeated eval
   - Report: `reports/MUsKsEQMz94.md` · Video: https://youtu.be/MUsKsEQMz94 · *GitHub Trending Today - apkstart, openbot, twikit, SkillEvaluator & More | #182*
 - [RoversX/LaunchNext](https://github.com/RoversX/LaunchNext) — Bring your Launchpad back in MacOS26+ ,highly customizable, powerful, free.
   - Report: `reports/MUsKsEQMz94.md` · Video: https://youtu.be/MUsKsEQMz94 · *GitHub Trending Today - apkstart, openbot, twikit, SkillEvaluator & More | #182*
+- [Ruben2776/PicView](https://github.com/Ruben2776/PicView) — Fast, free and customizable picture viewer
+  - Report: `reports/J8fZ_pF-ZQE.md` · Video: https://youtu.be/J8fZ_pF-ZQE · *GitHub Trending Today - zotero-mcp, RT-DETR, workers-sdk & More | #187*
 - [rubenhassid1/remake](https://github.com/rubenhassid1/remake) — Remake any website pixel for pixel with Claude Code, then make it yours.
   - Report: `reports/PeJqgL1NW0c.md` · Video: https://youtu.be/PeJqgL1NW0c · *GitHub Trending Today #57: unslop, tv-detox, TwinDesk, florilegium, global-law, switch, Venture*
 - [RUC-NLPIR/CoworkOS](https://github.com/RUC-NLPIR/CoworkOS) — CoworkOS: a cowork harness for long-horizon and human-in-the-loop task execution
@@ -3746,6 +3822,8 @@ Totals are report/repo/verdict entries from 309 per-video reports; repeated eval
   - Report: `reports/nXxM1lrr6o4.md` · Video: https://youtu.be/nXxM1lrr6o4 · *GitHub Trending Today #58: herdr-app, Raven, rerun, cinecode, terminal-mac, latch, gputaskman*
 - [shanselman/opencalendarcompanion](https://github.com/shanselman/opencalendarcompanion) — An open-source homage to the Microsoft 365 Calendar companion: a tiny read-only taskbar calendar with Join buttons
   - Report: `reports/9aQR0JD-lVA.md` · Video: https://youtu.be/9aQR0JD-lVA · *GitHub Trending Today #63: Editroom, h3-ncnn-vulkan, vsrustium, anymachine, forma, Unlimited-SVG*
+- [shaoanlu/faceswap-GAN](https://github.com/shaoanlu/faceswap-GAN) — A denoising autoencoder + adversarial losses and attention mechanisms for face swapping.
+  - Report: `reports/J8fZ_pF-ZQE.md` · Video: https://youtu.be/J8fZ_pF-ZQE · *GitHub Trending Today - zotero-mcp, RT-DETR, workers-sdk & More | #187*
 - [shaongitbd/doory](https://github.com/shaongitbd/doory) — Open source canva alternative
   - Report: `reports/FDnll3ityJg.md` · Video: https://youtu.be/FDnll3ityJg · *GitHub Trending Weekly #53: anatomy, talorys, DeepSeek-Bot, mailcheap, manimgx, Husk, doory, DigUp*
 - [sharetribe/sharetribe](https://github.com/sharetribe/sharetribe) — Sharetribe Go is Sharetribe's old source-available marketplace software, which was also available as a hosted SaaS product. Sharetribe Go is no longer actively maintained.
@@ -3832,6 +3910,8 @@ Totals are report/repo/verdict entries from 309 per-video reports; repeated eval
   - Report: `reports/WzrekAqDBP4.md` · Video: https://youtu.be/WzrekAqDBP4 · *GitHub Trending Today #53: omarchy-apple-dev, replica-skill, big-arrow-on-the-screen, fsearch, once*
 - [Spearmintai/mintocode](https://github.com/Spearmintai/mintocode) — (no description)
   - Report: `reports/yn2abf29vAw.md` · Video: https://youtu.be/yn2abf29vAw · *GitHub Trending Weekly #52: shaders, RemoveMacAI, SCSKiller, bloodborne_pc, gdp-ts, open-instinct*
+- [SpecterOps/BloodHound](https://github.com/SpecterOps/BloodHound) — Six Degrees of Domain Admin
+  - Report: `reports/J8fZ_pF-ZQE.md` · Video: https://youtu.be/J8fZ_pF-ZQE · *GitHub Trending Today - zotero-mcp, RT-DETR, workers-sdk & More | #187*
 - [speridlabs/idol-sdk](https://github.com/speridlabs/idol-sdk) — Idol: a single image to 3D Gaussians. Inference SDK and demo.
   - Report: `reports/PeJqgL1NW0c.md` · Video: https://youtu.be/PeJqgL1NW0c · *GitHub Trending Today #57: unslop, tv-detox, TwinDesk, florilegium, global-law, switch, Venture*
 - [speridlabs/iris-3b](https://github.com/speridlabs/iris-3b) — Iris-3B: pixel-space generation & general vision learner. A 3B diffusion transformer that generates every pixel directly (no VAE); the same prior, fine-tuned, does monocular depth 
@@ -4024,6 +4104,8 @@ Totals are report/repo/verdict entries from 309 per-video reports; repeated eval
   - Report: `reports/Uk_gHHUPidU.md` · Video: https://youtu.be/Uk_gHHUPidU · *GitHub Trending Today - agentsview, opentalking, Pixal3D & More | #142*
 - [THUROI0787/absent-author](https://github.com/THUROI0787/absent-author) — Research and writing can be automated. Authorship cannot. Evidence list + agent skills for spotting AI-produced papers no human stood behind.
   - Report: `reports/WzrekAqDBP4.md` · Video: https://youtu.be/WzrekAqDBP4 · *GitHub Trending Today #53: omarchy-apple-dev, replica-skill, big-arrow-on-the-screen, fsearch, once*
+- [tiann/iDroid](https://github.com/tiann/iDroid) — Open an app. You're in iOS.
+  - Report: `reports/J8fZ_pF-ZQE.md` · Video: https://youtu.be/J8fZ_pF-ZQE · *GitHub Trending Today - zotero-mcp, RT-DETR, workers-sdk & More | #187*
 - [TIGER-AI-Lab/WebsiteBench](https://github.com/TIGER-AI-Lab/WebsiteBench) — Can AI agents rebuild websites through browser exploration?
   - Report: `reports/i5OYXeCUHwY.md` · Video: https://youtu.be/i5OYXeCUHwY · *GitHub Trending Today #59: raea, exact, phonebox, cracked, line-art-animation, cleanyourtv, sakutto*
 - [Tikam02/DevOps-Guide](https://github.com/Tikam02/DevOps-Guide) — DevOps Guide - Development to Production all configurations with basic notes to debug efficiently.
@@ -4204,6 +4286,8 @@ Totals are report/repo/verdict entries from 309 per-video reports; repeated eval
   - Report: `reports/-Jxf0YkTGbA.md` · Video: https://youtu.be/-Jxf0YkTGbA · *GitHub Trending Today - crm, artemis, Spider_XHS & More | #168*
 - [wbh604/UZI-Skill](https://github.com/wbh604/UZI-Skill) — 冰冷的钱就这样流进我温暖的口袋-游资（UZI）Skills — 让我们欢迎，股海贼王！66位投资大佬帮你看盘 · 22维数据 × 180条量化规则 × 17种机构分析方法 · A股/港股/美股
   - Report: `reports/LEn0T77_-RU.md` · Video: https://youtu.be/LEn0T77_-RU · *UZI-Skill - GitHub Trending Today*
+- [web-scrobbler/web-scrobbler](https://github.com/web-scrobbler/web-scrobbler) — Scrobble music all around the web!
+  - Report: `reports/J8fZ_pF-ZQE.md` · Video: https://youtu.be/J8fZ_pF-ZQE · *GitHub Trending Today - zotero-mcp, RT-DETR, workers-sdk & More | #187*
 - [WebODM/WebODM](https://github.com/WebODM/WebODM) — User-friendly, commercial-grade software for processing aerial imagery. ✈️ Download it for free!
   - Report: `reports/21xCNskON2M.md` · Video: https://youtu.be/21xCNskON2M · *GitHub Trending Today - flashinfer, PixiEditor, TypeWords & More | #143*
 - [Weft-Rust/Weft](https://github.com/Weft-Rust/Weft) — (no description)
