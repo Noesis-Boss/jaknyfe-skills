@@ -4872,6 +4872,88 @@
         "dgunning/edgartools",
         "dulaiduwang003/Pavise-Game"
       ]
+    },
+    "Sh9VNH5FL78": {
+      "title": "See how each one works",
+      "published": "2026-12-12T15:00:19+00:00",
+      "channel": "The Next New Thing (Andrew Warner)",
+      "processed_at": "2026-12-13T12:31:42.710274+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/Sh9VNH5FL78.md",
+      "auto_repos": []
+    },
+    "i0-i7EGjsGg": {
+      "title": "RT-DETR - GitHub Trending Today",
+      "published": "2026-12-12T17:00:22+00:00",
+      "channel": "GitHub Trending Digest (@GitHubTrendingDigest)",
+      "processed_at": "2026-12-13T12:31:43.995388+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/i0-i7EGjsGg.md",
+      "auto_repos": [
+        "lyuwenyu/RT-DETR"
+      ]
+    },
+    "HddRh6it7Vc": {
+      "title": "zotero-mcp - GitHub Trending Today",
+      "published": "2026-12-12T15:00:01+00:00",
+      "channel": "GitHub Trending Digest (@GitHubTrendingDigest)",
+      "processed_at": "2026-12-13T12:31:45.337337+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/HddRh6it7Vc.md",
+      "auto_repos": [
+        "54yyyu/zotero-mcp"
+      ]
+    },
+    "cIhi37hYX7s": {
+      "title": "Probable-Wordlists - GitHub Trending Today",
+      "published": "2026-12-12T13:00:28+00:00",
+      "channel": "GitHub Trending Digest (@GitHubTrendingDigest)",
+      "processed_at": "2026-12-13T12:31:46.658126+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/cIhi37hYX7s.md",
+      "auto_repos": [
+        "berzerk0/Probable-Wordlists"
+      ]
+    },
+    "oGUWnkaTMX4": {
+      "title": "GitHub Trending Weekly #64: tear, liquid-glass, anneal, quant-trading-math, PixelPerch,  ohmyGO",
+      "published": "2026-12-12T12:41:26+00:00",
+      "channel": "Github Awesome (@GithubAwesome)",
+      "processed_at": "2026-12-13T12:32:02.561439+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/oGUWnkaTMX4.md",
+      "auto_repos": [
+        "anomalyco/tear",
+        "bilalgursen/liquid-glass",
+        "google/anneal",
+        "51bodila/quant-trading-math",
+        "Rover1218/PixelPerch",
+        "facebookresearch/universal-brain",
+        "freedns-my/freedns",
+        "petergpt/cpp-3d-styles",
+        "ACE-Music/ACE-Music-V1-Flash",
+        "ProtonLumo/lumo-code",
+        "papapitufo/atlas",
+        "antfu/sketch-svg-match",
+        "boracomet/ohmyGO",
+        "xikhar/playbanana3",
+        "marselnenaj/tachyon",
+        "blosmo/holodisc",
+        "gogoymh/ontology-anything",
+        "lxe/inference-optimization",
+        "EH-bitcoin/true-story-video",
+        "egoist/motionscript",
+        "ThinkOffApp/tensorfold-iphone",
+        "xikhar/terrabanana",
+        "egeozin/open-scenes",
+        "DeepNeuron/open-recursion",
+        "LucasLuchetta/GeoMeshy",
+        "Jaksenc/icon-design",
+        "Kuberwastaken/leanvidhan",
+        "AdityaKodez/winkfold",
+        "savefimvasil/segsmith",
+        "therandomsecurityguy/aperture",
+        "scottstts/NeDO-Web-Sim",
+        "sybil-solutions/canvi",
+        "0xSero/claude-exit",
+        "seg6/underlay",
+        "hurrell87/family-locator"
+      ]
     }
   }
 }
