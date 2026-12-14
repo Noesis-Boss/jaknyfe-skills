@@ -582,3 +582,73 @@ Hermes agent version 1.0 is finally out and it is incredible. It is fully open s
 
 ---
 *This report features repos identified from the Hermes Agent 1.0 transcript. Auto-extracted: none. All repos evaluated above are directly relevant to the target environment: Bun/TS + Python stack, Zo automations, trading bot, and publishing pipeline.*
+
+## Agent eval
+
+### ComposioHQ/composio
+- **Functionality**: 1000+ toolkits, tool search, context management, authentication, sandboxed workbench for AI agents. Turns intent into action.
+- **Signals**: 31,595★ · TypeScript · MIT · pushed 2026-12-14
+- **Recommendation**: **INCLUDE** — Core connector layer for Zo automations, Skills repo, trading bot. Install/adapt now.
+
+### agentmail-to/agentmail-toolkit
+- **Functionality**: Give agents email inboxes (TypeScript toolkit). Agents can send/receive email like humans.
+- **Signals**: 112★ · TypeScript · MIT · pushed 2026-11-29
+- **Recommendation**: **INCLUDE** — Direct plug-in for Zo automations email-based agent comms.
+
+### agentmail-to/agentmail-python
+- **Functionality**: Python SDK for AgentMail. Create inboxes, send/receive, webhook handling.
+- **Signals**: 75★ · Python · MIT · pushed 2026-11-26
+- **Recommendation**: **TRIAL** — Test in trading bot for agent notification pipelines. ~2h effort.
+
+### agentmail-to/agentmail-mcp
+- **Functionality**: MCP server exposing AgentMail tools to any MCP-compatible agent.
+- **Signals**: 73★ · TypeScript · MIT · pushed 2026-11-13
+- **Recommendation**: **TRIAL** — Test in Zo automations via MCP integration. ~2h effort.
+
+### superdesigndev/treg
+- **Functionality**: OpenRouter for agent tools — pay-per-use access to 1000+ tools (Hickfield, etc.) without subscriptions.
+- **Signals**: 10,889★ · Python · Other · pushed 2026-12-14
+- **Recommendation**: **TRIAL** — Test in Skills repo for on-demand tool access. ~3h effort.
+
+### fathah/hermes-desktop
+- **Functionality**: Desktop companion for Hermes Agent (Electron/TypeScript).
+- **Signals**: 14,689★ · TypeScript · MIT · pushed 2026-12-14
+- **Recommendation**: **SKIP** — Electron app, Hermes-specific, not our Bun/TS stack.
+
+### nesquena/hermes-webui
+- **Functionality**: WebUI for Hermes Agent (Python/FastAPI + React).
+- **Signals**: 19,833★ · Python · MIT · pushed 2026-12-14
+- **Recommendation**: **SKIP** — Python stack, Hermes-specific, not our stack.
+
+### rlaope/oh-my-hermes
+- **Functionality**: Agentic coding framework built for Hermes Agent.
+- **Signals**: 6,675★ · Python · MIT · pushed 2026-12-14
+- **Recommendation**: **SKIP** — Python, Hermes-specific, not our stack.
+
+### garrytan/gbrain
+- **Functionality**: Opinionated Hermes brain/config by Garry Tan.
+- **Signals**: 34,330★ · TypeScript · MIT · pushed 2026-12-14
+- **Recommendation**: **SKIP** — Personal config, not reusable library.
+
+### nickvasilescu/orgo-teammates
+- **Functionality**: Self-hosted AI teammates on Orgo cloud computers (Grok API).
+- **Signals**: 323★ · TypeScript · MIT · pushed 2026-12-10
+- **Recommendation**: **SKIP** — Tied to Orgo platform, not portable.
+
+### nickvasilescu/hermes-desktop-os1
+- **Functionality**: Native macOS workspace for Hermes on Orgo/SSH (Swift).
+- **Signals**: 541★ · Swift · MIT · pushed 2026-12-10
+- **Recommendation**: **SKIP** — Swift, platform-specific (Orgo/macOS).
+
+### nickvasilescu/openman
+- **Functionality**: Autonomous AI agent workspace on Orgo cloud computers.
+- **Signals**: 122★ · TypeScript · MIT · pushed 2026-12-07
+- **Recommendation**: **SKIP** — Tied to Orgo platform.
+
+### nickvasilescu/parallax
+- **Functionality**: AI image/video/audio studio with agent chat on Hermes/Orgo.
+- **Signals**: 266★ · TypeScript · MIT · pushed 2026-12-14
+- **Recommendation**: **SKIP** — Tied to Orgo/Hermes platform.
+
+---
+*Auto-extracted repos: (none — identified conversationally from transcript)*

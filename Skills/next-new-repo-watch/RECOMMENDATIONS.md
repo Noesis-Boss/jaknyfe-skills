@@ -2,9 +2,9 @@
 
 Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-12-14.
 
-**Totals**: 185 INCLUDE · 583 TRIAL · 1542 SKIP · 82 pending eval
+**Totals**: 185 INCLUDE · 584 TRIAL · 1548 SKIP · 82 pending eval
 
-Totals are report/repo/verdict entries from 324 per-video reports; repeated eval blocks are deduplicated. Unique repos: 143 INCLUDE · 473 TRIAL · 1363 SKIP. A repo can appear under more than one verdict when reports disagreed; those entries are flagged. Digests are summaries, not a second source of truth. Pending means auto-extracted with no explicit verdict in that report.
+Totals are report/repo/verdict entries from 324 per-video reports; repeated eval blocks are deduplicated. Unique repos: 143 INCLUDE · 474 TRIAL · 1369 SKIP. A repo can appear under more than one verdict when reports disagreed; those entries are flagged. Digests are summaries, not a second source of truth. Pending means auto-extracted with no explicit verdict in that report.
 
 ## INCLUDE
 
@@ -24,7 +24,7 @@ Totals are report/repo/verdict entries from 324 per-video reports; repeated eval
   - Report: `reports/syeXwIpcnvE.md` · Video: https://youtu.be/syeXwIpcnvE · *GitHub Trending Today - camoufox, co-tracker, sqlalchemy & More | #180*
 - [agentmail-to/agentmail-mcp](https://github.com/agentmail-to/agentmail-mcp) · also TRIAL elsewhere
   - Report: `reports/JEO8pwZVDmw.md` · Video: https://youtu.be/JEO8pwZVDmw · *What it can do. How to set it up.*
-- [agentmail-to/agentmail-python](https://github.com/agentmail-to/agentmail-python) · also SKIP elsewhere
+- [agentmail-to/agentmail-python](https://github.com/agentmail-to/agentmail-python) · also SKIP, TRIAL elsewhere
   - Report: `reports/JEO8pwZVDmw.md` · Video: https://youtu.be/JEO8pwZVDmw · *What it can do. How to set it up.*
 - [agentmail-to/agentmail-toolkit](https://github.com/agentmail-to/agentmail-toolkit) · also TRIAL elsewhere
   - Report: `reports/JEO8pwZVDmw.md` · Video: https://youtu.be/JEO8pwZVDmw · *What it can do. How to set it up.*
@@ -126,7 +126,7 @@ Totals are report/repo/verdict entries from 324 per-video reports; repeated eval
   - Report: `reports/35BfZ2nhPVE.md` · Video: https://youtu.be/35BfZ2nhPVE · *GitHub Trending Today - evidence, Integuru, tdesign, pymobiledevice3 & More | #176*
 - [evidence-dev/evidence](https://github.com/evidence-dev/evidence) — Business intelligence as code: build fast, interactive data visualizations in SQL and markdown · also TRIAL elsewhere
   - Report: `reports/tusLsOflWfI.md` · Video: https://youtu.be/tusLsOflWfI · *evidence - GitHub Trending Today*
-- [fathah/hermes-desktop](https://github.com/fathah/hermes-desktop) · also TRIAL elsewhere
+- [fathah/hermes-desktop](https://github.com/fathah/hermes-desktop) · also SKIP, TRIAL elsewhere
   - Report: `reports/JEO8pwZVDmw.md` · Video: https://youtu.be/JEO8pwZVDmw · *What it can do. How to set it up.*
 - [finiteloop/truss](https://github.com/finiteloop/truss) — Truss is a programming language designed for agent-written software
   - Report: `reports/KNv3RZgBJEo.md` · Video: https://youtu.be/KNv3RZgBJEo · *GitHub Trending Weekly #62: unprompted, opencode-rune, yoji, Arke, clara, img-auto-parallax, cpui*
@@ -134,7 +134,7 @@ Totals are report/repo/verdict entries from 324 per-video reports; repeated eval
   - Report: `reports/YgHMkevKpMc.md` · Video: https://youtu.be/YgHMkevKpMc · *GitHub Trending Today - llm.asm, strawberry, curl-impersonate & More | #188*
 - [FrigadeHQ/yogurt](https://github.com/FrigadeHQ/yogurt) — Private AI meeting notes that stay on your computer. No meeting bot. Free and open source for Mac, Windows and Linux. An alternative to Granola, Otter and Fireflies. · also SKIP, TRIAL elsewhere
   - Report: `reports/L5yuFZNE1aU.md` · Video: https://youtu.be/L5yuFZNE1aU · *GitHub Trending monthly #13（2026.11）*
-- [garrytan/gbrain](https://github.com/garrytan/gbrain) · also TRIAL elsewhere
+- [garrytan/gbrain](https://github.com/garrytan/gbrain) · also SKIP, TRIAL elsewhere
   - Report: `reports/JEO8pwZVDmw.md` · Video: https://youtu.be/JEO8pwZVDmw · *What it can do. How to set it up.*
 - [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) — f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. · also SKIP, TRIAL elsewhere
   - Report: `reports/L5yuFZNE1aU.md` · Video: https://youtu.be/L5yuFZNE1aU · *GitHub Trending monthly #13（2026.11）*
@@ -218,7 +218,7 @@ Totals are report/repo/verdict entries from 324 per-video reports; repeated eval
   - Report: `reports/55DdYzVJrdg.md` · Video: https://youtu.be/55DdYzVJrdg · *Free local AI, Google design, email with your agent, and the top 10 repos of the week*
 - [nagisanzenin/nonhuman](https://github.com/nagisanzenin/nonhuman) — Agent-first coding mode for any coding agent: -18% billed tokens on Claude Opus 5.5 and -23% on Gemini 4 Neon XHigh (16/16 SWE-Bench Pro, zero security loss, pre-registered).
   - Report: `reports/KNv3RZgBJEo.md` · Video: https://youtu.be/KNv3RZgBJEo · *GitHub Trending Weekly #62: unprompted, opencode-rune, yoji, Arke, clara, img-auto-parallax, cpui*
-- [nesquena/hermes-webui](https://github.com/nesquena/hermes-webui) · also TRIAL elsewhere
+- [nesquena/hermes-webui](https://github.com/nesquena/hermes-webui) · also SKIP, TRIAL elsewhere
   - Report: `reports/JEO8pwZVDmw.md` · Video: https://youtu.be/JEO8pwZVDmw · *What it can do. How to set it up.*
 - [nexu-io/open-design](https://github.com/nexu-io/open-design) — The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your tea · also TRIAL elsewhere
   - Report: `reports/qM7dlXtgZwU.md` · Video: https://youtu.be/qM7dlXtgZwU · *Open Source: Adobe, browser gets past blocks, Apple’s design style, and more*
@@ -226,7 +226,7 @@ Totals are report/repo/verdict entries from 324 per-video reports; repeated eval
   - Report: `reports/L5yuFZNE1aU.md` · Video: https://youtu.be/L5yuFZNE1aU · *GitHub Trending monthly #13（2026.11）*
 - [nexu-io/opengame](https://github.com/nexu-io/opengame) · also SKIP, TRIAL elsewhere
   - Report: `reports/LNfNSnFnFJo.md` · Video: https://youtu.be/LNfNSnFnFJo · *GitHub Trending Today #62: WinRust, openset-llm, opengame, agy-fast, clipy, tdl-next, kido, swarm*
-- [nickvasilescu/orgo-teammates](https://github.com/nickvasilescu/orgo-teammates) · also TRIAL elsewhere
+- [nickvasilescu/orgo-teammates](https://github.com/nickvasilescu/orgo-teammates) · also SKIP, TRIAL elsewhere
   - Report: `reports/JEO8pwZVDmw.md` · Video: https://youtu.be/JEO8pwZVDmw · *What it can do. How to set it up.*
 - [nightly-labs/openbot](https://github.com/nightly-labs/openbot) — A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent c · also TRIAL elsewhere
   - Report: `reports/MUsKsEQMz94.md` · Video: https://youtu.be/MUsKsEQMz94 · *GitHub Trending Today - apkstart, openbot, twikit, SkillEvaluator & More | #182*
@@ -419,6 +419,8 @@ Totals are report/repo/verdict entries from 324 per-video reports; repeated eval
   - Report: `reports/0n9wH-crdNg.md` · Video: https://youtu.be/0n9wH-crdNg · *35 Self-hosted Projects on Github: jcorp-nomad, HolyArrs, agentes-chat, SoduWork, PrintGuard, kyoo*
 - [agentmail-to/agentmail-mcp](https://github.com/agentmail-to/agentmail-mcp) · also INCLUDE elsewhere
   - Report: `reports/JEO8pwZVDmw.md` · Video: https://youtu.be/JEO8pwZVDmw · *What it can do. How to set it up.*
+- [agentmail-to/agentmail-python](https://github.com/agentmail-to/agentmail-python) · also INCLUDE, SKIP elsewhere
+  - Report: `reports/JEO8pwZVDmw.md` · Video: https://youtu.be/JEO8pwZVDmw · *What it can do. How to set it up.*
 - [agentmail-to/agentmail-toolkit](https://github.com/agentmail-to/agentmail-toolkit) · also INCLUDE elsewhere
   - Report: `reports/JEO8pwZVDmw.md` · Video: https://youtu.be/JEO8pwZVDmw · *What it can do. How to set it up.*
 - [AgentPhone-AI/agentphone-mcp](https://github.com/AgentPhone-AI/agentphone-mcp)
@@ -521,7 +523,7 @@ Totals are report/repo/verdict entries from 324 per-video reports; repeated eval
   - Report: `reports/35BfZ2nhPVE.md` · Video: https://youtu.be/35BfZ2nhPVE · *GitHub Trending Today - evidence, Integuru, tdesign, pymobiledevice3 & More | #176*
 - [archid21/rightsize](https://github.com/archid21/rightsize) — Make every Claude token count. A Claude Code plugin that picks the model and effort for every prompt.
   - Report: `reports/pnZh5PAF3VE.md` · Video: https://youtu.be/pnZh5PAF3VE · *Open Source Grok Bot, copy any YouTube video, find anyone online.*
-- [arman-bd/guppylm](https://github.com/arman-bd/guppylm) — A ~9M parameter LLM that talks like a small fish.
+- [arman-bd/guppylm](https://github.com/arman-bd/guppylm) — A ~9M parameter LLM that talks like a small fish. · also SKIP elsewhere
   - Report: `reports/YgHMkevKpMc.md` · Video: https://youtu.be/YgHMkevKpMc · *GitHub Trending Today - llm.asm, strawberry, curl-impersonate & More | #188*
 - [Armur-Ai/Pentest-Swarm-AI](https://github.com/Armur-Ai/Pentest-Swarm-AI) — Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-L
   - Report: `reports/yognjGAgsDQ.md` · Video: https://youtu.be/yognjGAgsDQ · *GitHub Trending Today - firefox, video-subtitle-remover, FreeHand & More | #186*
@@ -759,7 +761,7 @@ Totals are report/repo/verdict entries from 324 per-video reports; repeated eval
   - Report: `reports/L5yuFZNE1aU.md` · Video: https://youtu.be/L5yuFZNE1aU · *GitHub Trending monthly #13（2026.11）*
 - [facebookresearch/HyperAgents](https://github.com/facebookresearch/HyperAgents) — Self-referential self-improving agents that can optimize for any computable task
   - Report: `reports/MUsKsEQMz94.md` · Video: https://youtu.be/MUsKsEQMz94 · *GitHub Trending Today - apkstart, openbot, twikit, SkillEvaluator & More | #182*
-- [fathah/hermes-desktop](https://github.com/fathah/hermes-desktop) · also INCLUDE elsewhere
+- [fathah/hermes-desktop](https://github.com/fathah/hermes-desktop) · also INCLUDE, SKIP elsewhere
   - Report: `reports/JEO8pwZVDmw.md` · Video: https://youtu.be/JEO8pwZVDmw · *What it can do. How to set it up.*
 - [FB208/OpenBidKit_Yibiao](https://github.com/FB208/OpenBidKit_Yibiao) — 开箱即用的AI标书编写工具，标书AI生成工具，投标工具箱、知识库、标书查重、废标项检查，完全开源免费，欢迎使用
   - Report: `reports/yognjGAgsDQ.md` · Video: https://youtu.be/yognjGAgsDQ · *GitHub Trending Today - firefox, video-subtitle-remover, FreeHand & More | #186*
@@ -793,7 +795,7 @@ Totals are report/repo/verdict entries from 324 per-video reports; repeated eval
   - Report: `reports/1Ck0WaDi6vQ.md` · Video: https://youtu.be/1Ck0WaDi6vQ · *GitHub Trending Today - windmill, MalwareSourceCode, rx & More | #183*
 - [garinasset/leak-check](https://github.com/garinasset/leak-check) — 厘查 API © 嘉林数据 · also SKIP elsewhere
   - Report: `reports/UvB2XpnCzUI.md` · Video: https://youtu.be/UvB2XpnCzUI · *leak-check - GitHub Trending Today*
-- [garrytan/gbrain](https://github.com/garrytan/gbrain) · also INCLUDE elsewhere
+- [garrytan/gbrain](https://github.com/garrytan/gbrain) · also INCLUDE, SKIP elsewhere
   - Report: `reports/JEO8pwZVDmw.md` · Video: https://youtu.be/JEO8pwZVDmw · *What it can do. How to set it up.*
 - [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) — f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. · also INCLUDE, SKIP elsewhere
   - Report: `reports/L5yuFZNE1aU.md` · Video: https://youtu.be/L5yuFZNE1aU · *GitHub Trending monthly #13（2026.11）*
@@ -1123,7 +1125,7 @@ Totals are report/repo/verdict entries from 324 per-video reports; repeated eval
   - Report: `reports/avZKjaaD2Zo.md` · Video: https://youtu.be/avZKjaaD2Zo · *Ghidra  — AI Agents Can Now Use the NSA’s Ghidra to Open a Vault*
 - [neavo/LinguaGacha](https://github.com/neavo/LinguaGacha) — 全能翻译 AGENT Harness · 漫画 游戏 音视频 电子书 · PDF EPUB ASMR MANGA COMIC RPGGAME GALGAME · 一键 · 高质量 · 全格式 · also SKIP elsewhere
   - Report: `reports/YgHMkevKpMc.md` · Video: https://youtu.be/YgHMkevKpMc · *GitHub Trending Today - llm.asm, strawberry, curl-impersonate & More | #188*
-- [nesquena/hermes-webui](https://github.com/nesquena/hermes-webui) · also INCLUDE elsewhere
+- [nesquena/hermes-webui](https://github.com/nesquena/hermes-webui) · also INCLUDE, SKIP elsewhere
   - Report: `reports/JEO8pwZVDmw.md` · Video: https://youtu.be/JEO8pwZVDmw · *What it can do. How to set it up.*
 - [nextest-rs/nextest](https://github.com/nextest-rs/nextest) — A next-generation test runner for Rust.
   - Report: `reports/J8fZ_pF-ZQE.md` · Video: https://youtu.be/J8fZ_pF-ZQE · *GitHub Trending Today - zotero-mcp, RT-DETR, workers-sdk & More | #187*
@@ -1137,7 +1139,7 @@ Totals are report/repo/verdict entries from 324 per-video reports; repeated eval
   - Report: `reports/JEO8pwZVDmw.md` · Video: https://youtu.be/JEO8pwZVDmw · *What it can do. How to set it up.*
 - [nickvasilescu/openman](https://github.com/nickvasilescu/openman) · also SKIP elsewhere
   - Report: `reports/JEO8pwZVDmw.md` · Video: https://youtu.be/JEO8pwZVDmw · *What it can do. How to set it up.*
-- [nickvasilescu/orgo-teammates](https://github.com/nickvasilescu/orgo-teammates) · also INCLUDE elsewhere
+- [nickvasilescu/orgo-teammates](https://github.com/nickvasilescu/orgo-teammates) · also INCLUDE, SKIP elsewhere
   - Report: `reports/JEO8pwZVDmw.md` · Video: https://youtu.be/JEO8pwZVDmw · *What it can do. How to set it up.*
 - [nickvasilescu/parallax](https://github.com/nickvasilescu/parallax) · also SKIP elsewhere
   - Report: `reports/JEO8pwZVDmw.md` · Video: https://youtu.be/JEO8pwZVDmw · *What it can do. How to set it up.*
@@ -1287,9 +1289,9 @@ Totals are report/repo/verdict entries from 324 per-video reports; repeated eval
   - Report: `reports/uZHMYykJMAw.md` · Video: https://youtu.be/uZHMYykJMAw · *GitHub Trending Weekly #60: rust-anything, trnrt, datacat, obscura, tamserve, zigzag, openwren*
 - [RinNguyens/vnlogos](https://github.com/RinNguyens/vnlogos) — Logos of Vietnamese banks and merchant brands, with colours, statement spellings and MCCs. npx CLI, npm package, React components and a shadcn registry.
   - Report: `reports/KNv3RZgBJEo.md` · Video: https://youtu.be/KNv3RZgBJEo · *GitHub Trending Weekly #62: unprompted, opencode-rune, yoji, Arke, clara, img-auto-parallax, cpui*
-- [rlaope/oh-my-hermes](https://github.com/rlaope/oh-my-hermes)
+- [rlaope/oh-my-hermes](https://github.com/rlaope/oh-my-hermes) · also SKIP elsewhere
   - Report: `reports/JEO8pwZVDmw.md` · Video: https://youtu.be/JEO8pwZVDmw · *What it can do. How to set it up.*
-- [rlaope/oh-my-hermes](https://github.com/rlaope/oh-my-hermes) — All in one plugin for Hermes Agent ⚚ the coding intelligence, a long-term memory system and model optimized workflow packages
+- [rlaope/oh-my-hermes](https://github.com/rlaope/oh-my-hermes) — All in one plugin for Hermes Agent ⚚ the coding intelligence, a long-term memory system and model optimized workflow packages · also SKIP elsewhere
   - Report: `reports/PSWm7roiKic.md` · Video: https://youtu.be/PSWm7roiKic · *GitHub Trending Today - YuE, nvidia-docker, television, openvla & More | #170*
 - [robbietilton/Compositor](https://github.com/robbietilton/Compositor) — The Photoshop alternative for Mac · also SKIP elsewhere
   - Report: `reports/2gvR78LndJs.md` · Video: https://youtu.be/2gvR78LndJs · *Compositor - GitHub Trending Today*
@@ -1644,7 +1646,7 @@ Totals are report/repo/verdict entries from 324 per-video reports; repeated eval
   - Report: `reports/atPmaHnJzNY.md` · Video: https://youtu.be/atPmaHnJzNY · *GitHub Trending Today - Agenta, Open-Shell-Menu, ChatUI & More | #156*
 - [agentes-chat/agentes-chat](https://github.com/agentes-chat/agentes-chat) — Open-source, self-hosted Slack alternative where your team and AI agents work together in channels and DMs. Agents run on Claude, ChatGPT/Codex, Gemini or Grok, with MCP tools, the · also TRIAL elsewhere
   - Report: `reports/vnq7Gq2ZxzY.md` · Video: https://youtu.be/vnq7Gq2ZxzY · *GitHub Trending Weekly #59: open-orange, obsidian-skills, sand3d, yogurt, agentes-chat, zigzag*
-- [agentmail-to/agentmail-python](https://github.com/agentmail-to/agentmail-python) · also INCLUDE elsewhere
+- [agentmail-to/agentmail-python](https://github.com/agentmail-to/agentmail-python) · also INCLUDE, TRIAL elsewhere
   - Report: `reports/JEO8pwZVDmw.md` · Video: https://youtu.be/JEO8pwZVDmw · *What it can do. How to set it up.*
 - [AgentMemoryRepo/agentmemoryrepo](https://github.com/AgentMemoryRepo/agentmemoryrepo) — Spec for Agent Memory Repo
   - Report: `reports/yn2abf29vAw.md` · Video: https://youtu.be/yn2abf29vAw · *GitHub Trending Weekly #52: shaders, RemoveMacAI, SCSKiller, bloodborne_pc, gdp-ts, open-instinct*
@@ -1840,6 +1842,8 @@ Totals are report/repo/verdict entries from 324 per-video reports; repeated eval
   - Report: `reports/20tIkdPmhgQ.md` · Video: https://youtu.be/20tIkdPmhgQ · *GitHub Trending Weekly #57: hop, coop-anything, nectarlink, omnidiff, t3code, blaze, DuoDesk, shim*
 - [arkenforge/arken-core](https://github.com/arkenforge/arken-core) — Passwordless authentication via DID signatures. No passwords. No sessions. Nothing to breach.
   - Report: `reports/20tIkdPmhgQ.md` · Video: https://youtu.be/20tIkdPmhgQ · *GitHub Trending Weekly #57: hop, coop-anything, nectarlink, omnidiff, t3code, blaze, DuoDesk, shim*
+- [arman-bd/guppylm](https://github.com/arman-bd/guppylm) — A ~9M parameter LLM that talks like a small fish. · also TRIAL elsewhere
+  - Report: `reports/YgHMkevKpMc.md` · Video: https://youtu.be/YgHMkevKpMc · *GitHub Trending Today - llm.asm, strawberry, curl-impersonate & More | #188*
 - [armory3d/armorpaint](https://github.com/armory3d/armorpaint) — Graphics Creation Tools
   - Report: `reports/7u3JT66vZh4.md` · Video: https://youtu.be/7u3JT66vZh4 · *GitHub Trending Today - OmniVoice, AndroidNote, CloudSaver & More | #158*
 - [artemnovitckii/claude-animation-skills](https://github.com/artemnovitckii/claude-animation-skills) — Six Claude Code skills that make animations for reels, no footage needed: 3D cartoon explainer, stick figure, minimal line art, 3D map route, exploded view, line graph.
@@ -2486,6 +2490,8 @@ Totals are report/repo/verdict entries from 324 per-video reports; repeated eval
   - Report: `reports/NurkrP-touo.md` · Video: https://youtu.be/NurkrP-touo · *fail2ban - GitHub Trending Today*
 - [faizfahmi77/ScanDot](https://github.com/faizfahmi77/ScanDot) — Experimental Android 3D scanning and point-cloud viewer
   - Report: `reports/vnq7Gq2ZxzY.md` · Video: https://youtu.be/vnq7Gq2ZxzY · *GitHub Trending Weekly #59: open-orange, obsidian-skills, sand3d, yogurt, agentes-chat, zigzag*
+- [fathah/hermes-desktop](https://github.com/fathah/hermes-desktop) · also INCLUDE, TRIAL elsewhere
+  - Report: `reports/JEO8pwZVDmw.md` · Video: https://youtu.be/JEO8pwZVDmw · *What it can do. How to set it up.*
 - [FavioVazquez/showtime](https://github.com/FavioVazquez/showtime) — A local video studio for your coding agent. Describe a video in one sentence: your agent directs, your machine renders. Claude Code, Codex, Cursor, Devin and more. No API keys, no 
   - Report: `reports/yn2abf29vAw.md` · Video: https://youtu.be/yn2abf29vAw · *GitHub Trending Weekly #52: shaders, RemoveMacAI, SCSKiller, bloodborne_pc, gdp-ts, open-instinct*
 - [fayazara/Lotion](https://github.com/fayazara/Lotion) — A local notes app
@@ -2576,6 +2582,8 @@ Totals are report/repo/verdict entries from 324 per-video reports; repeated eval
   - Report: `reports/MUsKsEQMz94.md` · Video: https://youtu.be/MUsKsEQMz94 · *GitHub Trending Today - apkstart, openbot, twikit, SkillEvaluator & More | #182*
 - [Garinmckayl/anima](https://github.com/Garinmckayl/anima) — Anima: a Claude Code skill that turns a biology idea into an interactive, sourced, isometric figure. Dopamine receptors, stimulants, addiction circuits, semaglutide.
   - Report: `reports/auAbwspHNnU.md` · Video: https://youtu.be/auAbwspHNnU · *GitHub Trending Today #54: scout, freellmapi, AnyPS5, desigma, yobiru, sgrep, indra, BRUTAL, armada*
+- [garrytan/gbrain](https://github.com/garrytan/gbrain) · also INCLUDE, TRIAL elsewhere
+  - Report: `reports/JEO8pwZVDmw.md` · Video: https://youtu.be/JEO8pwZVDmw · *What it can do. How to set it up.*
 - [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) — f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. · also INCLUDE, TRIAL elsewhere
   - Report: `reports/L5yuFZNE1aU.md` · Video: https://youtu.be/L5yuFZNE1aU · *GitHub Trending monthly #13（2026.11）*
 - [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv) — Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.
@@ -3378,6 +3386,8 @@ Totals are report/repo/verdict entries from 324 per-video reports; repeated eval
   - Report: `reports/PYgTElh4CSk.md` · Video: https://youtu.be/PYgTElh4CSk · *GitHub Trending Weekly #54: git-ai, sill, Filee, Tracely-ai, Snitch, web-ocean, earshot, net-merge*
 - [neondeex/atlas-filemanager](https://github.com/neondeex/atlas-filemanager) — Atlas — a native, GPU-accelerated, local-first file manager for Windows. Built with Rust and GPUI.
   - Report: `reports/nXxM1lrr6o4.md` · Video: https://youtu.be/nXxM1lrr6o4 · *GitHub Trending Today #58: herdr-app, Raven, rerun, cinecode, terminal-mac, latch, gputaskman*
+- [nesquena/hermes-webui](https://github.com/nesquena/hermes-webui) · also INCLUDE, TRIAL elsewhere
+  - Report: `reports/JEO8pwZVDmw.md` · Video: https://youtu.be/JEO8pwZVDmw · *What it can do. How to set it up.*
 - [nestybox/sysbox](https://github.com/nestybox/sysbox) — An open-source, next-generation "runc" that empowers rootless containers to run workloads such as Systemd, Docker, Kubernetes, just like VMs.
   - Report: `reports/vjWCfBPGy3Y.md` · Video: https://youtu.be/vjWCfBPGy3Y · *GitHub Trending Today - from-java-to-kotlin, QuantsPlaybook, sysbox & More | #159*
 - [net-merge/net-merge](https://github.com/net-merge/net-merge) — Use all your internet connections at once on Windows, macOS, Linux and Android: per-connection load balancing over Wi-Fi, Ethernet, mobile data and phone tethers
@@ -3405,6 +3415,8 @@ Totals are report/repo/verdict entries from 324 per-video reports; repeated eval
 - [nickvasilescu/hermes-desktop-os1](https://github.com/nickvasilescu/hermes-desktop-os1) · also TRIAL elsewhere
   - Report: `reports/JEO8pwZVDmw.md` · Video: https://youtu.be/JEO8pwZVDmw · *What it can do. How to set it up.*
 - [nickvasilescu/openman](https://github.com/nickvasilescu/openman) · also TRIAL elsewhere
+  - Report: `reports/JEO8pwZVDmw.md` · Video: https://youtu.be/JEO8pwZVDmw · *What it can do. How to set it up.*
+- [nickvasilescu/orgo-teammates](https://github.com/nickvasilescu/orgo-teammates) · also INCLUDE, TRIAL elsewhere
   - Report: `reports/JEO8pwZVDmw.md` · Video: https://youtu.be/JEO8pwZVDmw · *What it can do. How to set it up.*
 - [nickvasilescu/os1-her](https://github.com/nickvasilescu/os1-her) — A Her-inspired, voice-first personal operating system built on Hermes, Fish Audio Drama 3, LiveKit, Jev, Composio, and Three.js
   - Report: `reports/KNv3RZgBJEo.md` · Video: https://youtu.be/KNv3RZgBJEo · *GitHub Trending Weekly #62: unprompted, opencode-rune, yoji, Arke, clara, img-auto-parallax, cpui*
@@ -3834,6 +3846,8 @@ Totals are report/repo/verdict entries from 324 per-video reports; repeated eval
   - Report: `reports/BNHeFv31HNA.md` · Video: https://youtu.be/BNHeFv31HNA · *GitHub Trending Today - PhysX, ShortGPT, docker-agent & More | #171*
 - [rivet-dev/open-orange](https://github.com/rivet-dev/open-orange) — Run Cloudflare Workers and Durable Objects unchanged on AWS, GCP, Azure or your own servers.
   - Report: `reports/vnq7Gq2ZxzY.md` · Video: https://youtu.be/vnq7Gq2ZxzY · *GitHub Trending Weekly #59: open-orange, obsidian-skills, sand3d, yogurt, agentes-chat, zigzag*
+- [rlaope/oh-my-hermes](https://github.com/rlaope/oh-my-hermes) · also TRIAL elsewhere
+  - Report: `reports/JEO8pwZVDmw.md` · Video: https://youtu.be/JEO8pwZVDmw · *What it can do. How to set it up.*
 - [RMvdesi/obsidian-prism](https://github.com/RMvdesi/obsidian-prism) — Optical UI, damped-spring choreography, 512K shallow-water vial, pixel mascots & dual-mode thought suite for Antigravity (GPL-3.0)
   - Report: `reports/L5yuFZNE1aU.md` · Video: https://youtu.be/L5yuFZNE1aU · *GitHub Trending monthly #13（2026.11）*
 - [robbietilton/Compositor](https://github.com/robbietilton/Compositor) — The Photoshop alternative for Mac · also TRIAL elsewhere

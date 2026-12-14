@@ -180,3 +180,13 @@ Trending repos you should know. >> Ever wanted to run multiple AI coding agents 
 
 ---
 *Auto-extracted repo: stablyai/orca*
+
+## Agent eval
+
+### stablyai/orca
+- **Functionality**: Fleet of AI coding agents (Claude Code, Codex, Grok, etc.) on desktop, mobile, Slack, remote VMs. Orchestrate multiple agents to split big tasks. Bring your own subscriptions.
+- **Signals**: 181,831★ · TypeScript · MIT · pushed 2026-12-14
+- **Recommendation**: **INCLUDE** — Direct plug-in for Zo automations, trading bot, Skills repo. Orchestrate agents via own subscriptions. Install/adapt now.
+
+---
+*Auto-extracted repo: stablyai/orca*
