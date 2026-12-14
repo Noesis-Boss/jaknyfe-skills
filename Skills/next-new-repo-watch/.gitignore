@@ -1,0 +1,77 @@
+
+# Secret-bearing trees: never commit, never push (gitleaks guard 2026-09-06)
+recovered-2026-08-27/
+poly-bot/
+void_daily_no_s.sh
+.superpowers/
+Archive/stash-recovery-2026-09-06/
+
+# env files (key-leak 2026-09-06)
+*.env
+freellmapi/server/.env
+
+# Large local backup archives (kept on disk, never pushed)
+saas-mailer/backups/
+Archive/snapshots/
+Archive/restore-points/*.tar.gz
+Archive/stash-recovery-2026-09-06.tar.gz
+heartbeat.sh
+Skills/x-browser-reply/cookies*.json
+
+# X session cookies (secrets - never commit)
+Skills/x-browser-reply/f4f_state.json
+__pycache__/
+.secrets/
+
+# Vendored third-party plugin bundles (OpenAI Codex trial installs, 2026-09-27)
+# These are upstream code, not ours. Do not commit or redistribute:
+#   - openai/plugins ships NO LICENSE file at repo root
+#   - plugins/data-analytics/.codex-plugin/plugin.json declares "license": "Proprietary"
+#   - plugins/plugin-eval/package.json is "private": true
+# Re-vendor with: git clone --depth 1 https://github.com/openai/plugins.git
+# The Zo routers (SKILL.md) and Skills/TRIAL-openai-plugins.md ARE committed.
+Skills/hyperframes/plugin/
+Skills/public-equity-investing/plugin/
+Skills/plugin-eval/plugin/
+Skills/data-analytics/plugin/
+Skills/postgres-best-practices/plugin/
+Skills/react-best-practices/plugin/
+Skills/stripe-best-practices/plugin/
+Skills/shadcn-best-practices/plugin/
+
+# --- 2026-09-30 hygiene: generated churn, runtime state, and credentials ---
+# Build/cache artifacts (were previously tracked; untracked 2026-09-30)
+__pycache__/
+*.pyc
+.pytest_cache/
+*.db-wal
+*.db-shm
+node_modules/
+
+# Credentials and provider secrets - NEVER commit
+Media/credentials.json
+Media/config.toml
+heartbeat.sh.backup
+
+# Runtime/scratch state
+runs/
+tmp/
+.voxwerx-work.*/
+.zo/
+file::memory:
+
+# zobodhi memory stores (grow constantly, machine-local)
+memory.json
+Skills/zobodhi-memory/memory.json
+Skills/zobodhi-memory/scripts/memory.json
+
+# Gmail export scratch files
+gmail-*.eml
+gmail-*.html
+gmail-*.txt
+gmail-*.md
+
+# X account compliance and agent credential files — never commit
+x-authenticity-compliance.md
+Skills/x-browser-reply/x_authenticity_compliance.json
+Email/agent-key.txt

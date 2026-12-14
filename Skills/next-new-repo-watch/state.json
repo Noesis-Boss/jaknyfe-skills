@@ -4954,6 +4954,78 @@
         "seg6/underlay",
         "hurrell87/family-locator"
       ]
+    },
+    "JEO8pwZVDmw": {
+      "title": "What it can do. How to set it up.",
+      "published": "2026-12-13T15:00:12+00:00",
+      "channel": "The Next New Thing (Andrew Warner)",
+      "processed_at": "2026-12-14T12:30:51.055205+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/JEO8pwZVDmw.md",
+      "auto_repos": []
+    },
+    "y7c5BySCKbc": {
+      "title": "iDroid - GitHub Trending Today",
+      "published": "2026-12-14T02:00:07+00:00",
+      "channel": "GitHub Trending Digest (@GitHubTrendingDigest)",
+      "processed_at": "2026-12-14T12:30:52.922450+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/y7c5BySCKbc.md",
+      "auto_repos": [
+        "tiann/iDroid"
+      ]
+    },
+    "reW6XHlm7DE": {
+      "title": "dsh-Go - GitHub Trending Today",
+      "published": "2026-12-14T00:00:00+00:00",
+      "channel": "GitHub Trending Digest (@GitHubTrendingDigest)",
+      "processed_at": "2026-12-14T12:30:54.018939+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/reW6XHlm7DE.md",
+      "auto_repos": [
+        "ccch1mneyyy/dsh-go"
+      ]
+    },
+    "S4DWmBQ8O3s": {
+      "title": "orca - GitHub Trending Today",
+      "published": "2026-12-13T22:00:21+00:00",
+      "channel": "GitHub Trending Digest (@GitHubTrendingDigest)",
+      "processed_at": "2026-12-14T12:30:55.293730+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/S4DWmBQ8O3s.md",
+      "auto_repos": [
+        "stablyai/orca"
+      ]
+    },
+    "YgHMkevKpMc": {
+      "title": "GitHub Trending Today - llm.asm, strawberry, curl-impersonate & More | #188",
+      "published": "2026-12-13T20:00:28+00:00",
+      "channel": "GitHub Trending Digest (@GitHubTrendingDigest)",
+      "processed_at": "2026-12-14T12:31:08.783740+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/YgHMkevKpMc.md",
+      "auto_repos": [
+        "alesha-pro/llm.asm",
+        "strawberrymusicplayer/strawberry",
+        "davidmonterocrespo24/velxio",
+        "Likely7/Veyra-NRVideo",
+        "arman-bd/guppylm",
+        "TheSmallHanCat/flow2api",
+        "connectbot/connectbot",
+        "neavo/LinguaGacha",
+        "ccch1mneyyy/dsh-go",
+        "lexiforest/curl-impersonate",
+        "brianshea2/addr.tools",
+        "cth9191/animate",
+        "hasherezade/pe_to_shellcode",
+        "liweiwei1419/LeetCode-Solutions-in-Good-Style",
+        "Mahanaicoach/google-maps-scraper-kit",
+        "skuza-oss/vodka",
+        "prometheus/OpenMetrics",
+        "tailark/blocks",
+        "Xpl0itU/WiiUDownloader",
+        "Matoking/protontricks",
+        "steebchen/prisma-client-go",
+        "stablyai/orca",
+        "tiann/iDroid",
+        "Downvid/downvid",
+        "franciscop/ola"
+      ]
     }
   }
 }
