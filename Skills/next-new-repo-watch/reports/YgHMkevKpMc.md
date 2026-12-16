@@ -1942,3 +1942,133 @@ Today's list has 25 [music] trending repos, starting with this one. Tired of nee
 
 ---
 *Auto-extracted repos: See list above*
+
+## Agent eval
+
+### alesha-pro/llm.asm
+- **Functionality**: Bare-metal Ring-0 AI OS in pure x86-64 NASM + NVIDIA SASS assembly. Boots from UEFI on RTX 3090, runs Qwen4-35B-A3B at 150 tok/s, 64K context in 22 GB VRAM. Zero Linux, CUDA, drivers, libc. Live frame buffer + hot-reload Ring-0 C apps.
+- **Signals**: 7,869★ · Assembly · MIT · pushed 2026-12-14
+- **Recommendation**: **SKIP** — Assembly/kernel-level project, GPU-specific. Not relevant to Bun/TS + Python stack, Zo automations, trading bot, or publishing pipeline.
+
+### strawberrymusicplayer/strawberry
+- **Functionality**: Cross-platform music player (Linux/Mac/Windows) written in C++/Qt/GStreamer for audiophiles. Local files only, no cloud/subscriptions. Tag editing, album art, CD playback.
+- **Signals**: 4,142★ · C++ · GPL-3.0 · pushed 2026-12-13
+- **Recommendation**: **SKIP** — C++ desktop app, GPL-3.0. Not relevant to our stack.
+
+### davidmonterocrespo24/velxio
+- **Functionality**: Browser-based Arduino/ESP32/Raspberry Pi emulator. 40+ boards across 5 CPU families. Write/compile/run Arduino C++, MicroPython, ESP-IDF, Python against real CPU emulation with 150+ interactive components. No hardware/cloud needed.
+- **Signals**: 4,494★ · TypeScript · NOASSERTION · pushed 2026-12-14
+- **Recommendation**: **TRIAL** — Browser-based embedded dev tool. Test for Zo automations (simulate hardware CI), sandbox effort ~2 hrs. License unclear (NOASSERTION).
+
+### Likely7/Veyra-NRVideo
+- **Functionality**: Windows video player/capture enhancer with AI super-resolution, DLSS 5, frame generation. Boost PS5/Xbox/PC capture to 120 FPS. Real-time preview, denoising, HDR, smooth slow-mo.
+- **Signals**: 7,184★ · C++ · GPL-3.0 · pushed 2026-12-13
+- **Recommendation**: **SKIP** — C++ Windows-only media tool, GPL-3.0. Not relevant.
+
+### arman-bd/guppylm
+- **Functionality**: ~9M parameter LLM built from scratch in one Colab notebook (5 min). Generates data, trains tokenizer, defines architecture, runs training loop, chat interface. Educational demystification of LLM internals.
+- **Signals**: 4,142★ · Python · no license · pushed 2026-12-09
+- **Recommendation**: **TRIAL** — Educational LLM-from-scratch. Sandbox in Colab (~30 min). Useful for trading bot model understanding. No license = risk.
+
+### TheSmallHanCat/flow2api
+- **Functionality**: OpenAI-compatible API for reverse-engineered Flow accounts. Unlimited Banana Pro via load balancing, auto token refresh, caching, proxy. Chinese README.
+- **Signals**: 3,266★ · Python · MIT · pushed 2026-12-11
+- **Recommendation**: **SKIP** — Reverse-engineered API (ToS risk), Chinese docs. Not for production use.
+
+### connectbot/connectbot
+- **Functionality**: Original SSH client for Android with post-quantum crypto (MLKEM768 + X25519, MLSA44 Ed25519). Terminal access, command execution, file editing from phone. Google Play + GitHub releases.
+- **Signals**: 3,668★ · Kotlin · Apache-2.0 · pushed 2026-12-13
+- **Recommendation**: **SKIP** — Android SSH client. Not relevant to server-side stack.
+
+### neavo/LinguaGacha
+- **Functionality**: Translation agent harness for manga/games/ebooks (PDF, EPUB, ASMR, Ren'Py, RPG Maker). One-click, preserves layouts, smart term adjustment. Chinese docs.
+- **Signals**: 3,148★ · TypeScript · no license · pushed 2026-12-14
+- **Recommendation**: **SKIP** — No license, Chinese-only docs. Not for production.
+
+### ccch1mneyyy/dsh-Go
+- **Functionality**: Android app with DeepSeek Harness + built-in Linux (no root). Install Ubuntu/Node.js, switch desktop DSH, interrupt replies, toggle native/web. Encrypted sharing, replay, AI companions.
+- **Signals**: 53,004★ · Dart · AGPL-3.0 · pushed 2026-12-14
+- **Recommendation**: **SKIP** — AGPL-3.0, Dart/Flutter mobile app. Already evaluated in reW6XHlm7DE.
+
+### lexiforest/curl-impersonate
+- **Functionality**: Active curl fork patching TLS/HTTP2/HTTP3 to mimic Chrome/Firefox/Safari. ECH, ZSTD, X25519, Kyber768, TLS extension reordering. Single binary + Python/Node bindings. Pre-built for Windows/ARM/RISC-V.
+- **Signals**: 2,945★ · Python · MIT · pushed 2026-12-13
+- **Recommendation**: **INCLUDE** — Drop-in curl replacement for scraping. Plug into publishing pipeline, Zo automations, trading bot data collection. Install/adapt now.
+
+### brianshea2/addr.tools
+- **Functionality**: Internet utilities — dynamic DNS (no account), DNS-01 ACME helper, domain/IP exploration, my-IP, DNSSEC validation. Go, self-hostable DNS server. Public at mipp.iter.tools.
+- **Signals**: 2,952★ · Go · AGPL-3.0 · pushed 2026-12-05
+- **Recommendation**: **SKIP** — AGPL-3.0. Self-host if needed but viral license.
+
+### cth9191/animate
+- **Functionality**: Procedural animation skill for Claude Code. 7 built-in styles (cut paper, pixel art, etc.) or match reference. Beat-map music, story/hero/storyboard check-ins. Deterministic MP4 frames.
+- **Signals**: 2,965★ · JavaScript · MIT · pushed 2026-10-05
+- **Recommendation**: **TRIAL** — Claude Code skill for video generation. Test in sandbox (~1 hr). Could enhance publishing pipeline video assets.
+
+### hasherezade/pe_to_shellcode
+- **Functionality**: Convert Windows PE to shellcode while keeping valid PE structure. 32/64-bit, reflective DLL injection inspired. Auto import/relocation handling. Reverse engineering/exploit dev tool.
+- **Signals**: 2,806★ · C++ · BSD-2-Clause · pushed 2025-08-30
+- **Recommendation**: **SKIP** — Security/reverse engineering niche. Not relevant.
+
+### liweiwei1419/LeetCode-Solutions-in-Good-Style
+- **Functionality**: Beginner-friendly LeetCode solutions in Java. Clean, consistent code style, video explanations. Teaching good habits over solving hard problems. Chinese content.
+- **Signals**: 2,807★ · Java · Apache-2.0 · pushed 2022-01-07
+- **Recommendation**: **SKIP** — Educational archive, stale (2022). Not relevant.
+
+### Mahanaicoach/google-maps-scraper-kit
+- **Functionality**: Free local Google Maps scraper for leads. Business type + city → CSV with contacts, emails, phones, websites, social links, ad flags. 2,068 leads in 19 min from home IP. No API key. AI-agent controllable.
+- **Signals**: 2,814★ · Python · AGPL-3.0 · pushed 2026-12-04
+- **Recommendation**: **TRIAL** — Lead gen for trading bot outreach? AGPL-3.0 blocks production use. Sandbox test (~1 hr) to assess data quality.
+
+### skuza-oss/vodka
+- **Functionality**: High-perf Windows D3D12 Xbox Series compatibility layer. Hand-written HLSL shaders, desktop launcher. Tested on RTX + AMD RDNA2. No game files included.
+- **Signals**: 9,054★ · HLSL · GPL-3.0 · pushed 2026-12-14
+- **Recommendation**: **SKIP** — Windows gaming compat layer, GPL-3.0. Not relevant.
+
+### prometheus/OpenMetrics
+- **Functionality**: Standardize Prometheus exposition format into universal standard. Backward compatible, CNCF, v2.0 in development. Spec + proto definitions.
+- **Signals**: 2,546★ · Go · Apache-2.0 · pushed 2026-12-09
+- **Recommendation**: **SKIP** — Spec/standardization project. Use Prometheus client libs directly.
+
+### tailark/blocks
+- **Functionality**: Pre-built Shadcn UI marketing blocks registry. Two base styles (Base UI, Radix UI). Install by name via components.json. No copy-paste from old projects.
+- **Signals**: 2,358★ · TypeScript · MIT · pushed 2026-07-29
+- **Recommendation**: **INCLUDE** — Direct plug-in for Zo Space/Sites marketing pages. Install via shadcn registry. Saves design time.
+
+### Xpl0itU/WiiUDownloader
+- **Functionality**: Cross-platform Wii U NUS downloader (Win/macOS/Linux). Games, updates, DLC, demos from Nintendo CDN. No title keys. Full library browser.
+- **Signals**: 2,463★ · Go · GPL-3.0 · pushed 2026-12-06
+- **Recommendation**: **SKIP** — Nintendo game downloader, GPL-3.0. Not relevant.
+
+### Matoking/protontricks
+- **Functionality**: Winetricks wrapper targeting Steam Proton game prefixes. Provide app ID + verb (vcredist2022, corefonts). Flatpak/pip/package manager. GUI with YAD. Linux only.
+- **Signals**: 2,358★ · Python · GPL-3.0 · pushed 2026-12-07
+- **Recommendation**: **SKIP** — Linux gaming utility, GPL-3.0. Not relevant.
+
+### steebchen/prisma-client-go
+- **Functionality**: Auto-generated type-safe Go database client from Prisma schema. Full IDE autocomplete, compile-time checks. Alternative to Gorm/SQLBoiler. Prisma ecosystem integration.
+- **Signals**: 2,268★ · Go · Apache-2.0 · ARCHIVED · pushed 2025-07-28
+- **Recommendation**: **SKIP** — Archived, Go-only. Use Prisma Client (TS) instead.
+
+### stablyai/orca
+- **Functionality**: Fleet of AI coding agents (Claude Code, Codex, Grok) on desktop, mobile, Slack, remote VMs. Orchestrate multi-agent tasks. Bring your own subs.
+- **Signals**: 181,831★ · TypeScript · MIT · pushed 2026-12-14
+- **Recommendation**: **INCLUDE** — Direct plug-in for Zo automations, trading bot, Skills repo. Already evaluated in S4DWmBQ8O3s.
+
+### tiann/iDroid
+- **Functionality**: Run unmodified iOS on Android ARM64 natively. iKernel replaces Apple kernel, downloads firmware from Apple. Home screen + apps at native speed.
+- **Signals**: 12,420★ · C++ · GPL-3.0 · pushed 2026-12-14
+- **Recommendation**: **SKIP** — GPL-3.0, C++ kernel. Already evaluated in y7c5BySCKbc.
+
+### Downvid/downvid
+- **Functionality**: Cross-platform GUI for yt-dlp + FFmpeg. Paste link → best quality download, no watermark. Aria2 multi-thread, resume, subtitles, plugins. Local only.
+- **Signals**: 2,040★ · Go · MIT · pushed 2026-12-14
+- **Recommendation**: **TRIAL** — Video downloader for content pipeline. Test for publishing pipeline asset collection (~30 min).
+
+### franciscop/ola
+- **Functionality**: Smooth number animation library (JS). Create Ola object, set targets, handles interpolation. Multi-dim (X/Y), hundreds of independent instances. Lightweight, NPM install.
+- **Signals**: 1,996★ · JavaScript · MIT · pushed 2026-10-24
+- **Recommendation**: **TRIAL** — UI animation primitive. Test for Zo Space page transitions (~30 min). MIT, tiny.
+
+---
+*Auto-extracted repos: 25 evaluated*
