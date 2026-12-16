@@ -41,3 +41,12 @@ If you are sure that the described cause is not responsible for this error and t
      INCLUDE (install/adapt now) / TRIAL (worth testing) / SKIP (with reason). 
      Tie recommendations to this environment: Bun/TS + Python stack, Zo automations, 
      trading bot, publishing pipeline. -->
+
+## Agent eval
+
+- **Repo**: aircrack-ng/aircrack-ng
+  - **Functionality**: WiFi security auditing tools suite. Covers packet capture, replay and deauthentication attacks, fake access point creation, and cracking WEP and WPA PSK. Command-line toolkit for security testing.
+  - **Signals**: 8069★ · C · pushed 2026-10-09 · license GPL-2.0
+  - **Recommendation**: SKIP: Unrelated to Bun/TS + Python stack, Zo automations, trading bot, or publishing pipeline. Security tool for penetration testing.
+
+---

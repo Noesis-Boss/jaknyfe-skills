@@ -37,3 +37,12 @@ If you are sure that the described cause is not responsible for this error and t
      INCLUDE (install/adapt now) / TRIAL (worth testing) / SKIP (with reason). 
      Tie recommendations to this environment: Bun/TS + Python stack, Zo automations, 
      trading bot, publishing pipeline. -->
+
+## Agent eval
+
+- **Repo**: walidboulanouar/freefall
+  - **Functionality**: Voice-controlled AI agent for macOS. Hold Control and Space, describe what you want, and it works while you're still talking. Connects to Claude, Gemini, or local models. Background mode works inside other apps.
+  - **Signals**: 13475★ · Python · pushed 2026-12-16 · license MIT
+  - **Recommendation**: INCLUDE: Directly relevant to Zo automations and agent workflows. MCP server lets other agents watch screen and send commands.
+
+---

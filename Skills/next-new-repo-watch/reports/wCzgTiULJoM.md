@@ -67,3 +67,12 @@ If you are sure that the described cause is not responsible for this error and t
      INCLUDE (install/adapt now) / TRIAL (worth testing) / SKIP (with reason). 
      Tie recommendations to this environment: Bun/TS + Python stack, Zo automations, 
      trading bot, publishing pipeline. -->
+
+## Agent eval
+
+- **Repo**: Hyperagent
+  - **Functionality**: No clear open-source GitHub repo presented; video promotes commercial Hyperagent product at hyperagent.com. Transcript unavailable; description references Hyperagent as a platform, not a GitHub repository.
+  - **Signals**: N/A — no GitHub repo auto-extracted; transcript unavailable
+  - **Recommendation**: SKIP: commercial product with no clear GitHub integration; not compatible with Bun/TS + Python Zo environment
+
+---

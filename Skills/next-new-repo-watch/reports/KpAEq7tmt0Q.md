@@ -41,3 +41,12 @@ If you are sure that the described cause is not responsible for this error and t
      INCLUDE (install/adapt now) / TRIAL (worth testing) / SKIP (with reason). 
      Tie recommendations to this environment: Bun/TS + Python stack, Zo automations, 
      trading bot, publishing pipeline. -->
+
+## Agent eval
+
+- **Repo**: getopenscreen/openscreen
+  - **Functionality**: GPU-accelerated desktop screen recorder for Windows, macOS, Linux. No watermarks, no subscriptions. Integrates with AI agents via npx command. Polish demo videos for publishing.
+  - **Signals**: 9571★ · TypeScript · pushed 2026-12-16 · license MIT
+  - **Recommendation**: TRIAL: Worth testing for publishing pipeline — integrate with Zo sites for polished product demo videos. ~1 hr sandbox test.
+
+---
