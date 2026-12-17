@@ -4685,6 +4685,472 @@
       "auto_repos": [
         "permissionlesstech/bitchat-android"
       ]
+    },
+    "F9t77K4ujwA": {
+      "title": "Replace Photoshop, Notion & ElevenLabs With These GitHub Repos",
+      "published": "2026-12-16T22:25:16+00:00",
+      "channel": "The Next New Thing (Andrew Warner)",
+      "processed_at": "2026-12-17T12:34:01.516216+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/F9t77K4ujwA.md",
+      "auto_repos": [
+        "kyutai-labs/pocket-tts",
+        "agentnativeinc/v2",
+        "storytold/photocraft",
+        "altic-dev/FluidVoice",
+        "walidboulanouar/freefall",
+        "toeverything/AFFiNE",
+        "nyllon-software/SignuDoc"
+      ]
+    },
+    "SqY3LIERSYU": {
+      "title": "MuJoCo \u2014 DeepMind's Free Robot Simulator Lets You Test Robots in Software",
+      "published": "2026-12-16T16:30:02+00:00",
+      "channel": "The Next New Thing (Andrew Warner)",
+      "processed_at": "2026-12-17T12:34:02.998174+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/SqY3LIERSYU.md",
+      "auto_repos": [
+        "google-deepmind/mujoco"
+      ]
+    },
+    "wCzgTiULJoM": {
+      "title": "My AI agents joined our iMessage chat",
+      "published": "2026-12-15T19:08:00+00:00",
+      "channel": "The Next New Thing (Andrew Warner)",
+      "processed_at": "2026-12-17T12:34:03.920895+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/wCzgTiULJoM.md",
+      "auto_repos": []
+    },
+    "kkR1yVkDmvs": {
+      "title": "GPT Astra 6.3: What It Can Really Do",
+      "published": "2026-12-14T22:50:02+00:00",
+      "channel": "The Next New Thing (Andrew Warner)",
+      "processed_at": "2026-12-17T12:34:04.860117+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/kkR1yVkDmvs.md",
+      "auto_repos": []
+    },
+    "EoM5UX9KQ_c": {
+      "title": "SecurityAudit \u2014 Cloudflare's AI Security Audit Only Flags Real Risks",
+      "published": "2026-12-14T16:30:22+00:00",
+      "channel": "The Next New Thing (Andrew Warner)",
+      "processed_at": "2026-12-17T12:34:06.104731+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/EoM5UX9KQ_c.md",
+      "auto_repos": [
+        "cloudflare/security-audit-skill"
+      ]
+    },
+    "JEO8pwZVDmw": {
+      "title": "What it can do. How to set it up.",
+      "published": "2026-12-13T15:00:12+00:00",
+      "channel": "The Next New Thing (Andrew Warner)",
+      "processed_at": "2026-12-17T12:34:06.837067+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/JEO8pwZVDmw.md",
+      "auto_repos": []
+    },
+    "Sh9VNH5FL78": {
+      "title": "See how each one works",
+      "published": "2026-12-12T15:00:19+00:00",
+      "channel": "The Next New Thing (Andrew Warner)",
+      "processed_at": "2026-12-17T12:34:10.325059+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/Sh9VNH5FL78.md",
+      "auto_repos": [
+        "agent0ai/agent-zero",
+        "NousResearch/hermes-agent",
+        "block/buzz",
+        "elie222/rakazo",
+        "milind-soni/OpenMausBot"
+      ]
+    },
+    "bDYtjHJbGGo": {
+      "title": "Easy local AI on any computer",
+      "published": "2026-12-11T21:59:58+00:00",
+      "channel": "The Next New Thing (Andrew Warner)",
+      "processed_at": "2026-12-17T12:34:19.478210+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/bDYtjHJbGGo.md",
+      "auto_repos": [
+        "magnitudedev/magnitude",
+        "jesdga95/basalt",
+        "thesysdev/openui",
+        "Niko1221/Strata",
+        "andrewyng/openworker",
+        "VoltAgent/awesome-design-md",
+        "BitterSecurity/Decepticon",
+        "jundot/omlx",
+        "Infisical/infisical",
+        "langbot-app/LangBot",
+        "DistinctZA/patina",
+        "vshulcz/deja-vu",
+        "OSSystems/Zoomies",
+        "jacobcowanr/InfinityKeys",
+        "drdavis/b2b-author-toolkit",
+        "drdavis/ProjectKanban",
+        "orbholdings/plainplayer"
+      ]
+    },
+    "ShKiG5yIlos": {
+      "title": "Claude\u2019s new free app store, free Grok, copy any video, and more",
+      "published": "2026-12-10T20:47:47+00:00",
+      "channel": "The Next New Thing (Andrew Warner)",
+      "processed_at": "2026-12-17T12:34:20.973610+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/ShKiG5yIlos.md",
+      "auto_repos": [
+        "JuneYaooo/rea-video"
+      ]
+    },
+    "sZQ-hpnrBQw": {
+      "title": "7 killer examples",
+      "published": "2026-12-09T22:23:45+00:00",
+      "channel": "The Next New Thing (Andrew Warner)",
+      "processed_at": "2026-12-17T12:34:22.158517+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/sZQ-hpnrBQw.md",
+      "auto_repos": []
+    },
+    "89iC9dFxOuo": {
+      "title": "pstack - GitHub Trending Today",
+      "published": "2026-12-15T17:00:14+00:00",
+      "channel": "GitHub Trending Digest (@GitHubTrendingDigest)",
+      "processed_at": "2026-12-17T12:34:23.397383+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/89iC9dFxOuo.md",
+      "auto_repos": [
+        "backnotprop/pstack"
+      ]
+    },
+    "-XeWx_DUMDw": {
+      "title": "aircrack-ng - GitHub Trending Today",
+      "published": "2026-12-15T15:00:02+00:00",
+      "channel": "GitHub Trending Digest (@GitHubTrendingDigest)",
+      "processed_at": "2026-12-17T12:34:24.656242+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/-XeWx_DUMDw.md",
+      "auto_repos": [
+        "aircrack-ng/aircrack-ng"
+      ]
+    },
+    "KpAEq7tmt0Q": {
+      "title": "openscreen - GitHub Trending Today",
+      "published": "2026-12-15T13:00:12+00:00",
+      "channel": "GitHub Trending Digest (@GitHubTrendingDigest)",
+      "processed_at": "2026-12-17T12:34:25.948358+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/KpAEq7tmt0Q.md",
+      "auto_repos": [
+        "getopenscreen/openscreen"
+      ]
+    },
+    "pLwJY4GJQYQ": {
+      "title": "Hentai-Park - GitHub Trending Today",
+      "published": "2026-12-15T02:00:01+00:00",
+      "channel": "GitHub Trending Digest (@GitHubTrendingDigest)",
+      "processed_at": "2026-12-17T12:34:27.135217+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/pLwJY4GJQYQ.md",
+      "auto_repos": [
+        "twobirdsfly/Hentai-Park"
+      ]
+    },
+    "cvmUly0k-ZI": {
+      "title": "sculta - GitHub Trending Today",
+      "published": "2026-12-15T00:00:23+00:00",
+      "channel": "GitHub Trending Digest (@GitHubTrendingDigest)",
+      "processed_at": "2026-12-17T12:34:29.765670+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/cvmUly0k-ZI.md",
+      "auto_repos": [
+        "wrong-nebula/sculta"
+      ]
+    },
+    "LI9YH03VA18": {
+      "title": "hyperframes - GitHub Trending Today",
+      "published": "2026-12-14T22:00:28+00:00",
+      "channel": "GitHub Trending Digest (@GitHubTrendingDigest)",
+      "processed_at": "2026-12-17T12:34:31.244315+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/LI9YH03VA18.md",
+      "auto_repos": [
+        "heygen-com/hyperframes"
+      ]
+    },
+    "8k9rtVOPsao": {
+      "title": "GitHub Trending Today - aircrack-ng, ampache & More | #189",
+      "published": "2026-12-14T20:00:13+00:00",
+      "channel": "GitHub Trending Digest (@GitHubTrendingDigest)",
+      "processed_at": "2026-12-17T12:34:43.837010+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/8k9rtVOPsao.md",
+      "auto_repos": [
+        "dimthink/PriceAI",
+        "getopenscreen/openscreen",
+        "backnotprop/pstack",
+        "aircrack-ng/aircrack-ng",
+        "WhiteBr1ck/agy-powertools",
+        "jay3-yy/BiliPai",
+        "CloudAI-X/threejs-skills",
+        "wrong-nebula/sculta",
+        "bcefghj/ai-agent-interview-guide",
+        "openspeedtest/Speed-Test",
+        "ampache/ampache",
+        "puncsky/system-design-and-architecture",
+        "alchaincyf/huashu-motion",
+        "lijiejie/subDomainsBrute",
+        "rokartur/rscode",
+        "heygen-com/hyperframes",
+        "waylau/books-collection",
+        "sorrycc/roadhog",
+        "youlaitech/vue3-element-admin",
+        "abrahamjuliot/creepjs",
+        "vercel/workflow",
+        "twobirdsfly/Hentai-Park",
+        "xiufengsun/TokenTracker",
+        "jm33-m0/emp3r0r",
+        "hykilpikonna/hyfetch"
+      ]
+    },
+    "klf7qPjj4Yg": {
+      "title": "vodka - GitHub Trending Today",
+      "published": "2026-12-14T17:00:29+00:00",
+      "channel": "GitHub Trending Digest (@GitHubTrendingDigest)",
+      "processed_at": "2026-12-17T12:34:45.352041+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/klf7qPjj4Yg.md",
+      "auto_repos": [
+        "skuza-oss/vodka"
+      ]
+    },
+    "-mbBWIVH_z8": {
+      "title": "Veyra-NRVideo - GitHub Trending Today",
+      "published": "2026-12-14T15:00:08+00:00",
+      "channel": "GitHub Trending Digest (@GitHubTrendingDigest)",
+      "processed_at": "2026-12-17T12:34:46.667976+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/-mbBWIVH_z8.md",
+      "auto_repos": [
+        "Likely7/Veyra-NRVideo"
+      ]
+    },
+    "JPwParPQlzQ": {
+      "title": "llm.asm - GitHub Trending Today",
+      "published": "2026-12-14T13:00:10+00:00",
+      "channel": "GitHub Trending Digest (@GitHubTrendingDigest)",
+      "processed_at": "2026-12-17T12:34:48.066988+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/JPwParPQlzQ.md",
+      "auto_repos": [
+        "alesha-pro/llm.asm"
+      ]
+    },
+    "y7c5BySCKbc": {
+      "title": "iDroid - GitHub Trending Today",
+      "published": "2026-12-14T02:00:07+00:00",
+      "channel": "GitHub Trending Digest (@GitHubTrendingDigest)",
+      "processed_at": "2026-12-17T12:34:49.166064+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/y7c5BySCKbc.md",
+      "auto_repos": [
+        "tiann/iDroid"
+      ]
+    },
+    "reW6XHlm7DE": {
+      "title": "dsh-Go - GitHub Trending Today",
+      "published": "2026-12-14T00:00:00+00:00",
+      "channel": "GitHub Trending Digest (@GitHubTrendingDigest)",
+      "processed_at": "2026-12-17T12:34:50.273875+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/reW6XHlm7DE.md",
+      "auto_repos": [
+        "ccch1mneyyy/dsh-go"
+      ]
+    },
+    "S4DWmBQ8O3s": {
+      "title": "orca - GitHub Trending Today",
+      "published": "2026-12-13T22:00:21+00:00",
+      "channel": "GitHub Trending Digest (@GitHubTrendingDigest)",
+      "processed_at": "2026-12-17T12:34:51.691543+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/S4DWmBQ8O3s.md",
+      "auto_repos": [
+        "stablyai/orca"
+      ]
+    },
+    "YgHMkevKpMc": {
+      "title": "GitHub Trending Today - llm.asm, strawberry, curl-impersonate & More | #188",
+      "published": "2026-12-13T20:00:28+00:00",
+      "channel": "GitHub Trending Digest (@GitHubTrendingDigest)",
+      "processed_at": "2026-12-17T12:35:04.211696+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/YgHMkevKpMc.md",
+      "auto_repos": [
+        "alesha-pro/llm.asm",
+        "strawberrymusicplayer/strawberry",
+        "davidmonterocrespo24/velxio",
+        "Likely7/Veyra-NRVideo",
+        "arman-bd/guppylm",
+        "TheSmallHanCat/flow2api",
+        "connectbot/connectbot",
+        "neavo/LinguaGacha",
+        "ccch1mneyyy/dsh-go",
+        "lexiforest/curl-impersonate",
+        "brianshea2/addr.tools",
+        "cth9191/animate",
+        "hasherezade/pe_to_shellcode",
+        "liweiwei1419/LeetCode-Solutions-in-Good-Style",
+        "Mahanaicoach/google-maps-scraper-kit",
+        "skuza-oss/vodka",
+        "prometheus/OpenMetrics",
+        "tailark/blocks",
+        "Xpl0itU/WiiUDownloader",
+        "Matoking/protontricks",
+        "steebchen/prisma-client-go",
+        "stablyai/orca",
+        "tiann/iDroid",
+        "Downvid/downvid",
+        "franciscop/ola"
+      ]
+    },
+    "i0-i7EGjsGg": {
+      "title": "RT-DETR - GitHub Trending Today",
+      "published": "2026-12-12T17:00:22+00:00",
+      "channel": "GitHub Trending Digest (@GitHubTrendingDigest)",
+      "processed_at": "2026-12-17T12:35:05.486421+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/i0-i7EGjsGg.md",
+      "auto_repos": [
+        "lyuwenyu/RT-DETR"
+      ]
+    },
+    "oMKiau-iB_E": {
+      "title": "Freefall: A Voice-Controlled Mac Agent Where It Acts Before You Finish Talking",
+      "published": "2026-12-15T13:55:42+00:00",
+      "channel": "Github Awesome (@GithubAwesome)",
+      "processed_at": "2026-12-17T12:35:06.765289+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/oMKiau-iB_E.md",
+      "auto_repos": [
+        "walidboulanouar/freefall"
+      ]
+    },
+    "dJ0jGkzyATg": {
+      "title": "GitHub Trending Today #65: context-mode, ProcThreeTree, baku, lumos-ar, VoxAuth, cloud-lab, owlr-ai",
+      "published": "2026-12-15T10:57:54+00:00",
+      "channel": "Github Awesome (@GithubAwesome)",
+      "processed_at": "2026-12-17T12:35:24.125633+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/dJ0jGkzyATg.md",
+      "auto_repos": [
+        "mksglu/context-mode",
+        "SamG-Coder/ProcThreeTree",
+        "anomalyco/baku",
+        "ardov/lumos-ar",
+        "Falknat/VoxAuth",
+        "lovisdotio/cloud-lab",
+        "JJordan0C/owlr-ai",
+        "cr545l/offidia",
+        "HyunSeob/droidpod",
+        "codepawl/foil",
+        "sahenjp/RustXNG",
+        "portable-markdown/pmd-rs",
+        "adam0307a/freemux",
+        "soflomart/proof-of-humanity",
+        "aidenybai/fast-justify",
+        "Scorp1o117/plinth",
+        "raspy135/Tsuki",
+        "stefanpenner/git-mq",
+        "Leonxlnx/watershed",
+        "Setups-Works/getfoss",
+        "Sujar-Henry/pitch-replay",
+        "dextune/mov2rig",
+        "yrlmz14/MacOS-on-Raspberry-Pi",
+        "Lunarion31/Sweep",
+        "krishnerkar/sagrada-familia",
+        "tinyhumansai/problems-of-life",
+        "jaytel0/direct-screen-sharing",
+        "cth9191/cpp-motion-guide",
+        "amElnagdy/design-hillclimb",
+        "grahamhelton/atel",
+        "agent0ai/a0lite",
+        "Generated-Computers/GCPU",
+        "browser-use/ui-harness",
+        "RustJX/rustjx",
+        "antirez/cohere-asr.c"
+      ]
+    },
+    "oGUWnkaTMX4": {
+      "title": "GitHub Trending Weekly #64: tear, liquid-glass, anneal, quant-trading-math, PixelPerch,  ohmyGO",
+      "published": "2026-12-12T12:41:26+00:00",
+      "channel": "Github Awesome (@GithubAwesome)",
+      "processed_at": "2026-12-17T12:35:41.924635+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/oGUWnkaTMX4.md",
+      "auto_repos": [
+        "anomalyco/tear",
+        "bilalgursen/liquid-glass",
+        "google/anneal",
+        "51bodila/quant-trading-math",
+        "Rover1218/PixelPerch",
+        "facebookresearch/universal-brain",
+        "freedns-my/freedns",
+        "petergpt/cpp-3d-styles",
+        "ACE-Music/ACE-Music-V1-Flash",
+        "ProtonLumo/lumo-code",
+        "papapitufo/atlas",
+        "antfu/sketch-svg-match",
+        "boracomet/ohmyGO",
+        "xikhar/playbanana3",
+        "marselnenaj/tachyon",
+        "blosmo/holodisc",
+        "gogoymh/ontology-anything",
+        "lxe/inference-optimization",
+        "EH-bitcoin/true-story-video",
+        "egoist/motionscript",
+        "ThinkOffApp/tensorfold-iphone",
+        "xikhar/terrabanana",
+        "egeozin/open-scenes",
+        "DeepNeuron/open-recursion",
+        "LucasLuchetta/GeoMeshy",
+        "Jaksenc/icon-design",
+        "Kuberwastaken/leanvidhan",
+        "AdityaKodez/winkfold",
+        "savefimvasil/segsmith",
+        "therandomsecurityguy/aperture",
+        "scottstts/NeDO-Web-Sim",
+        "sybil-solutions/canvi",
+        "0xSero/claude-exit",
+        "seg6/underlay",
+        "hurrell87/family-locator"
+      ]
+    },
+    "WYsS71fY-yY": {
+      "title": "30 Amazon Keyboards for Gamers, Coders & Anyone Who Types All Day",
+      "published": "2026-12-10T13:30:58+00:00",
+      "channel": "Github Awesome (@GithubAwesome)",
+      "processed_at": "2026-12-17T12:35:42.858783+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/WYsS71fY-yY.md",
+      "auto_repos": []
+    },
+    "i8VAbArMi8Y": {
+      "title": "GitHub Trending Today #64: Visualize, Game-Anything, mimvox, OpenUU, formal-papers, sleepytoken",
+      "published": "2026-12-09T13:46:35+00:00",
+      "channel": "Github Awesome (@GithubAwesome)",
+      "processed_at": "2026-12-17T12:36:00.529832+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/i8VAbArMi8Y.md",
+      "auto_repos": [
+        "Aaryan1524/Visualize",
+        "HKUDS/Game-Anything",
+        "tarpetos/mimvox",
+        "onekb/OpenUU",
+        "google-deepmind/formal-papers",
+        "erkamyaman/sleepytoken",
+        "DominikScholz/walzer",
+        "LewisOrton/tailremote",
+        "weightspacelabs/theta",
+        "boraiks/circuitplan.com",
+        "computer-agent-labs/dew",
+        "remi-kailli/blender-procedural-animation-skill",
+        "spelabs-ai/tstt",
+        "dialectmaterial/extensa",
+        "sai2fast/zword",
+        "agnogad/ohmyrust",
+        "chingswy/unrender",
+        "QwinkleTee/fastsh",
+        "dmitrykurash/vhs-productions",
+        "lxe/ferrite",
+        "k7airos/PastePlus",
+        "NVlabs/nanolize",
+        "sfumato-ai/seppia",
+        "michaelrubloff/splat-walkthrough",
+        "qiayuanl/roto",
+        "vornoff/neogeo-launcher",
+        "iduuck/systomic",
+        "kaomei/explainer-video",
+        "alexanderchen/paper-terrain",
+        "michaelheina/threejs-cinematic-skill-for-agents",
+        "sungkue/FormFrame",
+        "lurkar/just-add-z",
+        "thebigseadev/shanflow",
+        "gfire-sigs/gvx",
+        "riseandignite/minimail"
+      ]
     }
   }
 }
