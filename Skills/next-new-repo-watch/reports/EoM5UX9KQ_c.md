@@ -21,23 +21,26 @@ AI security review helps catch issues, but it doesn't guarantee your code is sec
 
 ## Transcript
 
-This is from Cloudflare. It's the security audit skill. You've actually I think used this and you liked it because it wasn't too verbose. >> Listen, I really don't want to change everything. I want to know what's actually important. What is the actual risk? And even better, if this was breached, what would the impact be? And a lot of them don't cover that. They just say, oh, this is open to the public. I don't care that it's open to the public. It's a public document. You don't have to tell me that. What's the actual risk? Oh, if this is open, there is some access to your database. You can run unlimited searches. You say, oh, I think I do want to I do want to fix that. So I think this one is a pretty good smart one that kind of takes all that into account. And and security is not a game where you can do it perfectly. And so it makes it hard. It's gray. It's always a tradeoff of a little more security usually means a little bit more work and a little bit more frustration for users, right? So how do you blend that well? I think this one just gets it. >> Download it in the link in the bio.
+[transcript unavailable: 
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=EoM5UX9KQ_c! This is most likely caused by:
+
+YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
+- You have done too many requests and your IP has been blocked by YouTube
+- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
+
+There are two things you can do to work around this:
+1. Use proxies to hide your IP address, as explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
+2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!
+
+If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!]
 
 ## Auto-extracted repos
 
-- **cloudflare/security-audit-skill** — 87841★ · JavaScript · pushed 2026-12-15 · license MIT
+- **cloudflare/security-audit-skill** — 88432★ · JavaScript · pushed 2026-12-16 · license MIT
   - A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings
   - https://github.com/cloudflare/security-audit-skill
 
 ## Agent eval
-
-### Repos identified from description / transcript
-
-- **cloudflare/security-audit-skill** — 87841★ · JavaScript · pushed 2026-12-15 · license MIT
-  - A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings
-  - https://github.com/cloudflare/security-audit-skill
-
-**Recommendation: INCLUDE** — This is a purpose-built security audit skill that plugs directly into Zo automations and Bun/TS stacks. It provides machine-readable findings that your agent can act on. Install/adapt now for any coding agent workflow that needs security validation.
 
 <!-- For each repo: functionality (1-2 sentences), stats, and a recommendation: 
      INCLUDE (install/adapt now) / TRIAL (worth testing) / SKIP (with reason). 

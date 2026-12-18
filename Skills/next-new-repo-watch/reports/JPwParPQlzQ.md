@@ -16,11 +16,22 @@ Tired of needing an entire Linux stack just to run a large language model on you
 
 ## Transcript
 
-Trending repos you should know. Tired of needing an entire Linux stack just to run a large language model on your GPU? Llama-zim with almost 7,200 stars throws all that away. [music] It is a bare metal Ring Zero AI operating system and inference engine written entirely in pure X86 to 64 assembly and Nvidia SAS. It boots directly from UEFI onto an RTX 3090 running QN4 to 35 billion A3B with a 64,000 context in 22 GB VRAM at 150 tokens per second. There is zero Linux, zero CUDA, zero drivers, and zero Libc. Plus, it includes a live frame buffer for writing and hot reloading Ring Zero C apps while the model runs. This is the most minimal AI inference stack you will ever see.
+[transcript unavailable: 
+Could not retrieve a transcript for the video https://www.youtube.com/watch?v=JPwParPQlzQ! This is most likely caused by:
+
+YouTube is blocking requests from your IP. This usually is due to one of the following reasons:
+- You have done too many requests and your IP has been blocked by YouTube
+- You are doing requests from an IP belonging to a cloud provider (like AWS, Google Cloud Platform, Azure, etc.). Unfortunately, most IPs from cloud providers are blocked by YouTube.
+
+There are two things you can do to work around this:
+1. Use proxies to hide your IP address, as explained in the "Working around IP bans" section of the README (https://github.com/jdepoix/youtube-transcript-api?tab=readme-ov-file#working-around-ip-bans-requestblocked-or-ipblocked-exception).
+2. (NOT RECOMMENDED) If you authenticate your requests using cookies, you will be able to continue doing requests for a while. However, YouTube will eventually permanently ban the account that you have used to authenticate with! So only do this if you don't mind your account being banned!
+
+If you are sure that the described cause is not responsible for this error and that a transcript should be retrievable, please create an issue at https://github.com/jdepoix/youtube-transcript-api/issues. Please add which version of youtube_transcript_api you are using and provide the information needed to replicate the error. Also make sure that there are no open issues which already describe your problem!]
 
 ## Auto-extracted repos
 
-- **alesha-pro/llm.asm** — 8433★ · Assembly · pushed 2026-12-15 · license MIT
+- **alesha-pro/llm.asm** — 8800★ · Assembly · pushed 2026-12-17 · license MIT
   - Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).
   - https://github.com/alesha-pro/llm.asm
 
