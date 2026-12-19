@@ -1,8 +1,8 @@
 # Next New Thing — Repo Recommendations
 
-Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-12-18.
+Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-12-19.
 
-**Totals**: 102 INCLUDE · 416 TRIAL · 1365 SKIP · 427 pending eval
+**Totals**: 102 INCLUDE · 416 TRIAL · 1365 SKIP · 477 pending eval
 
 ## INCLUDE
 
@@ -2418,6 +2418,7 @@ Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-12-18.
 
 - `reports/-XeWx_DUMDw.md` — aircrack-ng - GitHub Trending Today (1 unevaled)
 - `reports/-mbBWIVH_z8.md` — Veyra-NRVideo - GitHub Trending Today (1 unevaled)
+- `reports/07nIkv31Uc0.md` — I gave 10 AI agents real jobs. Here's what they did (12 unevaled)
 - `reports/1Ck0WaDi6vQ.md` — GitHub Trending Today - windmill, MalwareSourceCode, rx & More | #183 (3 unevaled)
 - `reports/1wPkJWjJ8fI.md` — Gemini can see, Claude on your wrist, and all the top ai launches (7 unevaled)
 - `reports/28gGnfuX9Mk.md` — flashtext - GitHub Trending Today (1 unevaled)
@@ -2429,6 +2430,7 @@ Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-12-18.
 - `reports/8k9rtVOPsao.md` — GitHub Trending Today - aircrack-ng, ampache & More | #189 (25 unevaled)
 - `reports/9VcHlNOthAI.md` — bitchat-android - GitHub Trending Today (1 unevaled)
 - `reports/9e-R6wRFfrI.md` — tart - GitHub Trending Today (1 unevaled)
+- `reports/BWnXfLq4URo.md` — GitHub Trending Weekly #65: humanoit, explainer-video, infinitary, omega, opensky, nanolize, popost (35 unevaled)
 - `reports/CWYTiYLCDx4.md` — GitHub Trending Today - HAMi, gpt4o-image-prompts, OpenLineage & More | #181 (25 unevaled)
 - `reports/DCJXGX-ow9Y.md` — pytorch-seq2seq - GitHub Trending Today (1 unevaled)
 - `reports/ERFoCtECkfQ.md` — SkillEvaluator - GitHub Trending Today (1 unevaled)
@@ -2455,6 +2457,7 @@ Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-12-18.
 - `reports/ShKiG5yIlos.md` — Claude’s new free app store, free Grok, copy any video, and more (1 unevaled)
 - `reports/SqY3LIERSYU.md` — MuJoCo — DeepMind's Free Robot Simulator Lets You Test Robots in Software (1 unevaled)
 - `reports/TGIcQrdjiwI.md` — fiora - GitHub Trending Today (1 unevaled)
+- `reports/U0e3NT4gEAs.md` — Netcatty - GitHub Trending Today (1 unevaled)
 - `reports/Ugx44MYyZ44.md` — GitHub Trending Today - linuxpdf, ableton-mcp, DiffSinger & More | #175 (25 unevaled)
 - `reports/UvB2XpnCzUI.md` — leak-check - GitHub Trending Today (1 unevaled)
 - `reports/YgHMkevKpMc.md` — GitHub Trending Today - llm.asm, strawberry, curl-impersonate & More | #188 (25 unevaled)
@@ -2472,9 +2475,11 @@ Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-12-18.
 - `reports/lDRE5EtY2hs.md` — snow-shot - GitHub Trending Today (1 unevaled)
 - `reports/lb_dPpamEIM.md` — SoduWork - GitHub Trending Today (1 unevaled)
 - `reports/llbuIUcT_Mw.md` — Claude Security — Run This Scan Before You Deploy (1 unevaled)
+- `reports/mlctiZJlaLM.md` — gopl.io - GitHub Trending Today (1 unevaled)
 - `reports/oFNw3cOGRUg.md` — forma - GitHub Trending Today (1 unevaled)
 - `reports/oGUWnkaTMX4.md` — GitHub Trending Weekly #64: tear, liquid-glass, anneal, quant-trading-math, PixelPerch,  ohmyGO (35 unevaled)
 - `reports/oMKiau-iB_E.md` — Freefall: A Voice-Controlled Mac Agent Where It Acts Before You Finish Talking (1 unevaled)
+- `reports/p7EZZyOp_YI.md` — dux-shell - GitHub Trending Today (1 unevaled)
 - `reports/pLwJY4GJQYQ.md` — Hentai-Park - GitHub Trending Today (1 unevaled)
 - `reports/qF9BcF-4S3c.md` — Several-Coding-Patterns-for-Solving-Data-Structures-and-Algorithms-Problems-during-Interviews - GitH (1 unevaled)
 - `reports/qozW7U24DK0.md` — academic-humanizer - GitHub Trending Today (1 unevaled)

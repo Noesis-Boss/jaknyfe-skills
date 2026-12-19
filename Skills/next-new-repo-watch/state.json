@@ -5227,6 +5227,103 @@
         "haierkeys/obsidian-fast-note-sync",
         "MaxMiksa/Autonomous-Company"
       ]
+    },
+    "07nIkv31Uc0": {
+      "title": "Skydive open source + AI coding tools + top 10 repos of the week",
+      "published": "2026-12-18T22:24:31+00:00",
+      "channel": "The Next New Thing (Andrew Warner)",
+      "processed_at": "2026-12-19T12:31:44.073665+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/07nIkv31Uc0.md",
+      "auto_repos": [
+        "BitterSecurity/Decepticon",
+        "twobirdsfly/Hentai-Park",
+        "mksglu/context-mode",
+        "openai/plugins",
+        "langbot-app/LangBot",
+        "Ray-lea/Argus",
+        "zed-industries/gpui",
+        "shanraisshan/claude-code-best-practice",
+        "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+        "magnitudedev/magnitude",
+        "intiquesoftware/vet-this",
+        "SakanaAI/SakanaCode",
+        "anshpay/simbox",
+        "rokartur/rscode"
+      ]
+    },
+    "mlctiZJlaLM": {
+      "title": "gopl.io - GitHub Trending Today",
+      "published": "2026-12-18T17:00:13+00:00",
+      "channel": "GitHub Trending Digest (@GitHubTrendingDigest)",
+      "processed_at": "2026-12-19T12:31:45.231817+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/mlctiZJlaLM.md",
+      "auto_repos": [
+        "adonovan/gopl.io"
+      ]
+    },
+    "U0e3NT4gEAs": {
+      "title": "Netcatty - GitHub Trending Today",
+      "published": "2026-12-18T15:00:02+00:00",
+      "channel": "GitHub Trending Digest (@GitHubTrendingDigest)",
+      "processed_at": "2026-12-19T12:31:46.584117+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/U0e3NT4gEAs.md",
+      "auto_repos": [
+        "binaricat/Netcatty"
+      ]
+    },
+    "p7EZZyOp_YI": {
+      "title": "dux-shell - GitHub Trending Today",
+      "published": "2026-12-18T13:00:04+00:00",
+      "channel": "GitHub Trending Digest (@GitHubTrendingDigest)",
+      "processed_at": "2026-12-19T12:31:47.834653+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/p7EZZyOp_YI.md",
+      "auto_repos": [
+        "duxlabs-dev/dux-shell"
+      ]
+    },
+    "BWnXfLq4URo": {
+      "title": "GitHub Trending Weekly #65: humanoit, explainer-video, infinitary, omega, opensky, nanolize, popost",
+      "published": "2026-12-18T13:52:26+00:00",
+      "channel": "Github Awesome (@GithubAwesome)",
+      "processed_at": "2026-12-19T12:32:02.054402+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/BWnXfLq4URo.md",
+      "auto_repos": [
+        "azakhary/humanoit",
+        "doorlessai/explainer-video",
+        "infinitary-labs/infinitary-apps",
+        "future-agi/omega",
+        "saadkamal/opensky",
+        "NVlabs/nanolize",
+        "PopostAI/popost",
+        "wespreadjam/openaeo",
+        "lymvista/DeskDive",
+        "naklecha/caramel-2",
+        "walidboulanouar/freefall",
+        "TiElixir/blender-anything",
+        "xzx34/PaperDraw",
+        "os6/nocamera",
+        "openwaka/openwaka",
+        "51bodila/101-percent-of-astra-6.3",
+        "DanielOu1208/stardive",
+        "voyager-so/physika",
+        "PostHog/tastelab",
+        "SakanaAI/SakanaCode",
+        "rfgplk/fibmalloc",
+        "joshkim456/visi",
+        "rustyardorg/rustyard",
+        "qiao/openpiano",
+        "crateosai/warehouse-twin",
+        "inspatio/InSpatio-R2S2R",
+        "hoff-dot-world/headerphant",
+        "Prithvi-Web/cinematic-city-blender",
+        "vibegameengine/mesh-2-hair",
+        "stuible/disbar",
+        "castor639/airglide",
+        "alesha-pro/weird-silicon",
+        "facebookresearch/code-proof",
+        "jonathanmuller/NoModem",
+        "lcoutodemos/figOS"
+      ]
     }
   }
 }
