@@ -5324,6 +5324,16 @@
         "jonathanmuller/NoModem",
         "lcoutodemos/figOS"
       ]
+    },
+    "wNBQTGQ4Px8": {
+      "title": "What Happens When ChatGPT Takes Over Your Mac?",
+      "published": "2026-12-19T14:03:44+00:00",
+      "channel": "The Next New Thing (Andrew Warner)",
+      "processed_at": "2026-12-20T12:32:34.168748+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/wNBQTGQ4Px8.md",
+      "auto_repos": [
+        "Samraaj/Pocketdive"
+      ]
     }
   }
 }

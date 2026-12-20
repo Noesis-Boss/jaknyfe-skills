@@ -1,8 +1,8 @@
 # Next New Thing — Repo Recommendations
 
-Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-12-19.
+Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-12-20.
 
-**Totals**: 102 INCLUDE · 416 TRIAL · 1365 SKIP · 477 pending eval
+**Totals**: 102 INCLUDE · 416 TRIAL · 1365 SKIP · 478 pending eval
 
 ## INCLUDE
 
@@ -2487,6 +2487,7 @@ Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-12-19.
 - `reports/syeXwIpcnvE.md` — GitHub Trending Today - camoufox, co-tracker, sqlalchemy & More | #180 (23 unevaled)
 - `reports/tUDMRFyo3js.md` — musicdl - GitHub Trending Today (1 unevaled)
 - `reports/txPhteoDQJU.md` — no-ai-slop - GitHub Trending Today (1 unevaled)
+- `reports/wNBQTGQ4Px8.md` — What Happens When ChatGPT Takes Over Your Mac? (1 unevaled)
 - `reports/xQq-l6MkUcs.md` — awesome-developer-streams - GitHub Trending Today (1 unevaled)
 - `reports/y7c5BySCKbc.md` — iDroid - GitHub Trending Today (1 unevaled)
 - `reports/yCBeC1q9j28.md` — misterdownloadmanager - GitHub Trending Today (1 unevaled)
