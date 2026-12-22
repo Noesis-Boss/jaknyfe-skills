@@ -5334,6 +5334,58 @@
       "auto_repos": [
         "Samraaj/Pocketdive"
       ]
+    },
+    "JNBKeaPDIk8": {
+      "title": "Gemini Agent: Can It Really Do Your Work?",
+      "published": "2026-12-20T13:34:25+00:00",
+      "channel": "The Next New Thing (Andrew Warner)",
+      "processed_at": "2026-12-22T12:31:21.556613+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/JNBKeaPDIk8.md",
+      "auto_repos": []
+    },
+    "GW63LfA_qtw": {
+      "title": "GitHub Trending Today #66: tern, bob, OpenUltron, frame-rust, grad, re-pixel, opentick, susuki",
+      "published": "2026-12-21T14:57:33+00:00",
+      "channel": "Github Awesome (@GithubAwesome)",
+      "processed_at": "2026-12-22T12:31:38.981898+00:00",
+      "report": "/home/workspace/Skills/next-new-repo-watch/reports/GW63LfA_qtw.md",
+      "auto_repos": [
+        "stencil-hq/tern",
+        "Bndrwe/bob",
+        "codeWithNitish01/OpenUltron",
+        "aliumutidiz/frame-rust",
+        "Gradiated/grad",
+        "juansebsol/re-pixel",
+        "Sudhendra/pretrain-index",
+        "RitOnchain/opentick",
+        "Baylel-Games/susuki",
+        "anthropics/rattle",
+        "HarukiExplorer/TsubuNova",
+        "Souravdey777/notchling",
+        "jordanful/supergif",
+        "3merillon/mote",
+        "GudevPatrik/BarkLM",
+        "voice-cursor/open-voice-cursor",
+        "erkamyaman/rustify",
+        "tt-a1i/html-canvas",
+        "Zicore/swash",
+        "shark2385/DiskShelf",
+        "ftooling/fcode",
+        "JLSteenwyk/iris",
+        "LambdaTest/embody",
+        "kevintngo/nightglass-afterstrike",
+        "noclipepe/poseidons-kiss",
+        "M1ck0/halcyon",
+        "ubaada/kimodo-qwen-adapter",
+        "nocodehack/animation-engine",
+        "maravillalabs/mazat",
+        "Leonxlnx/Strada",
+        "etoilee-ai/openhoot",
+        "kenveroworks/benson",
+        "OskarGroth/ZeroKit",
+        "elreco/opendive",
+        "ZeeMaicee/project-blueprint"
+      ]
     }
   }
 }

@@ -1,8 +1,8 @@
 # Next New Thing — Repo Recommendations
 
-Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-12-20.
+Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-12-22.
 
-**Totals**: 102 INCLUDE · 416 TRIAL · 1365 SKIP · 478 pending eval
+**Totals**: 102 INCLUDE · 416 TRIAL · 1365 SKIP · 552 pending eval
 
 ## INCLUDE
 
@@ -2437,7 +2437,9 @@ Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-12-20.
 - `reports/EoM5UX9KQ_c.md` — SecurityAudit — Cloudflare's AI Security Audit Only Flags Real Risks (1 unevaled)
 - `reports/EzkR9kgjabc.md` — GitHub Trending Today - gravitino, gpui, monero-gui & More | #184 (7 unevaled)
 - `reports/F9t77K4ujwA.md` — Replace Photoshop, Notion & ElevenLabs With These GitHub Repos (7 unevaled)
+- `reports/GW63LfA_qtw.md` — GitHub Trending Today #66: tern, bob, OpenUltron, frame-rust, grad, re-pixel, opentick, susuki (70 unevaled)
 - `reports/Hzx5FVnGq0c.md` — video-subtitle-remover - GitHub Trending Today (1 unevaled)
+- `reports/JNBKeaPDIk8.md` — Gemini Agent: Can It Really Do Your Work? (1 unevaled)
 - `reports/JO7ACa4eGYg.md` — rust-anything - GitHub Trending Today (1 unevaled)
 - `reports/JPwParPQlzQ.md` — llm.asm - GitHub Trending Today (1 unevaled)
 - `reports/JqcIRHKElMc.md` — iodine - GitHub Trending Today (1 unevaled)
@@ -2466,6 +2468,7 @@ Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-12-20.
 - `reports/cvmUly0k-ZI.md` — sculta - GitHub Trending Today (1 unevaled)
 - `reports/dJ0jGkzyATg.md` — GitHub Trending Today #65: context-mode, ProcThreeTree, baku, lumos-ar, VoxAuth, cloud-lab, owlr-ai (35 unevaled)
 - `reports/eAQ2sDyVHTE.md` — dsh-market - GitHub Trending Today (1 unevaled)
+- `reports/evaluations.md` — Repo Evaluations: Gemini Agent video + GitHub Trending Today #66 (3 unevaled)
 - `reports/g019p6TKQEk.md` — Playbook: Profit from Open Source (4 unevaled)
 - `reports/hjjDyRagVzQ.md` — Strata - GitHub Trending Today (1 unevaled)
 - `reports/i0-i7EGjsGg.md` — RT-DETR - GitHub Trending Today (1 unevaled)
