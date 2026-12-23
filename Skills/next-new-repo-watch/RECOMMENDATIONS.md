@@ -1,6 +1,6 @@
 # Next New Thing — Repo Recommendations
 
-Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-12-22.
+Auto-generated from `reports/` by `scripts/summary.py`. Last run: 2026-12-23.
 
 **Totals**: 102 INCLUDE · 416 TRIAL · 1365 SKIP · 552 pending eval
 
